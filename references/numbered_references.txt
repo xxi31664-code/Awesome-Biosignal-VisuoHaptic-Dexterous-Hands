@@ -1,0 +1,287 @@
+[1] E. Biddiss, T. Chau, Upper-Limb Prosthetics: Critical Factors in Device Abandonment, American Journal of Physical Medicine & Rehabilitation 86 (2007) 977-987. https://doi.org/10.1097/phm.0b013e3181587f6c.
+
+[2] F. Cordella, A.L. Ciancio, R. Sacchetti, A. Davalli, A.G. Cutti, E. Guglielmelli, et al., Literature Review on Needs of Upper Limb Prosthesis Users, Frontiers in Neuroscience 10 (2016) 209. https://doi.org/10.3389/fnins.2016.00209.
+
+[3] B. Peerdeman, D. Boere, H. Witteveen, R. Huis in `tVeld, H. Hermens, S. Stramigioli, et al., Myoelectric forearm prostheses: State of the art from a user-centered perspective, The Journal of Rehabilitation Research and Development 48 (2011) 719-738. https://doi.org/10.1682/jrrd.2010.08.0161.
+
+[4] R.S. Dahiya, G. Metta, M. Valle, G. Sandini, Tactile Sensing-From Humans to Humanoids, IEEE Transactions on Robotics 26 (2010) 1-20. https://doi.org/10.1109/tro.2009.2033627.
+
+[5] Z. Kappassov, J.A. Corrales, V. Perdereau, Tactile sensing in dexterous robot hands - Review, Robotics and Autonomous Systems 74 (2015) 195-220. https://doi.org/10.1016/j.robot.2015.07.015.
+
+[6] C. Pacchierotti, S. Sinclair, M. Solazzi, A. Frisoli, V. Hayward, D. Prattichizzo, Wearable Haptic Systems for the Fingertip and the Hand: Taxonomy, Review, and Perspectives, IEEE Transactions on Haptics 10 (2017) 580-600. https://doi.org/10.1109/toh.2017.2689006.
+
+[7] C. Antfolk, M. D’Alonzo, B. Rosén, G. Lundborg, F. Sebelius, C. Cipriani, Sensory feedback in upper limb prosthetics, Expert Review of Medical Devices 10 (2013) 45-54. https://doi.org/10.1586/erd.12.68.
+
+[8] J.T. Belter, J.L. Segil, A.M. Dollar, R.F. Weir, Mechanical design and performance specifications of anthropomorphic prosthetic hands: A review, The Journal of Rehabilitation Research and Development 50 (2013) 599-618. https://doi.org/10.1682/jrrd.2011.10.0188.
+
+[9] Z. Xia, Z. Deng, B. Fang, Y. Yang, F. Sun, A review on sensory perception for dexterous robotic manipulation, International Journal of Advanced Robotic Systems 19 (2022) 17298806221095974. https://doi.org/10.1177/17298806221095974.
+
+[10] S. Gao, Y. Dai, A. Nathan, Tactile and Vision Perception for Intelligent Humanoids, Advanced Intelligent Systems 4 (2022) 2100074. https://doi.org/10.1002/aisy.202100074.
+
+[11] P. Kourtesis, F. Argelaguet, S. Vizcay, M. Marchal, C. Pacchierotti, Electrotactile Feedback Applications for Hand and Arm Interactions: A Systematic Review, Meta-Analysis, and Future Directions, IEEE Transactions on Haptics 15 (2022) 479-496. https://doi.org/10.1109/toh.2022.3189866.
+
+[12] C. Chai, J. Shi, C. Wu, Y. Zhou, W. Zhang, J. Liao, When to use vibrotactile displays? A meta-analysis for the role of vibrotactile displays in human-computer interaction, Applied Ergonomics 103 (2022) 103802. https://doi.org/10.1016/j.apergo.2022.103802.
+
+[13] E. Scheme, K. Englehart, Electromyogram pattern recognition for control of powered upper-limb prostheses: State of the art and challenges for clinical use, The Journal of Rehabilitation Research and Development 48 (2011) 643-660. https://doi.org/10.1682/jrrd.2010.09.0177.
+
+[14] D. Quadrelli, M. Canepa, D. Di Domenico, N. Boccardo, M. Chiappalone, M. Laffranchi, Advances in HD-EMG interfaces and spatial algorithms for upper limb prosthetic control, Frontiers in Neuroscience 19 (2025) 1655257. https://doi.org/10.3389/fnins.2025.1655257.
+
+[15] S.M. Sarhan, M.Z. Al-Faiz, A.M. Takhakh, A review on EMG/EEG based control scheme of upper limb rehabilitation robots for stroke patients, Heliyon 9 (2023) e18308. https://doi.org/10.1016/j.heliyon.2023.e18308.
+
+[16] Y. Ma, Z. Song, Y. Zhuang, J. Hao, I. King, A Survey on Vision-Language-Action Models for Embodied AI, IEEE Transactions on Neural Networks and Learning Systems 37 (2026) 3031-3051. https://doi.org/10.1109/tnnls.2025.3650584.
+
+[17] C. Baethge, S. Goldbeck-Wood, S. Mertens, SANRA-a scale for the quality assessment of narrative review articles, Research Integrity and Peer Review 4 (2019) 5. https://doi.org/10.1186/s41073-019-0064-8.
+
+[18] M.R. Cutkosky, On grasp choice, grasp models, and the design of hands for manufacturing tasks, IEEE Transactions on Robotics and Automation 5 (1989) 269-279. https://doi.org/10.1109/70.34763.
+
+[19] J.L. Pons (ed.), Wearable Robots: Biomechatronic Exoskeletons, John Wiley & Sons (2008). https://doi.org/10.1002/9780470987667.
+
+[20] H. In, B.B. Kang, M. Sin, K.J. Cho, Exo-Glove: A Wearable Robot for the Hand with a Soft Tendon Routing System, IEEE Robotics & Automation Magazine 22 (2015) 97-105. https://doi.org/10.1109/mra.2014.2362863.
+
+[21] H. Liu, K. Wu, P. Meusel, N. Seitz, G. Hirzinger, M.H. Jin, et al., Multisensory five-finger dexterous hand: The DLR/HIT Hand II, 2008 IEEE/RSJ International Conference on Intelligent Robots and Systems (2008) 3692-3697. https://doi.org/10.1109/iros.2008.4650624.
+
+[22] S.B. Godfrey, K.D. Zhao, A. Theuer, M.G. Catalano, M. Bianchi, R. Breighner, et al., The SoftHand Pro: Functional evaluation of a novel, flexible, and robust myoelectric prosthesis, PLOS ONE 13 (2018) e0205653. https://doi.org/10.1371/journal.pone.0205653.
+
+[23] M. Laffranchi, N. Boccardo, S. Traverso, L. Lombardi, M. Canepa, A. Lince, et al., The Hannes hand prosthesis replicates the key biological properties of the human hand, Science Robotics 5 (2020) eabb0467. https://doi.org/10.1126/scirobotics.abb0467.
+
+[24] L. Lin, S. Patel, J. Moon, S. Lazebnik, U. Jain, CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance, Robotics: Science and Systems XXII (2026). https://doi.org/10.15607/rss.2026.xxii.192.
+
+[25] P. Polygerinos, Z. Wang, K.C. Galloway, R.J. Wood, C.J. Walsh, Soft robotic glove for combined assistance and at-home rehabilitation, Robotics and Autonomous Systems 73 (2015) 135-143. https://doi.org/10.1016/j.robot.2014.08.014.
+
+[26] M.J. Ko, Y.C. Chuang, L.J. Ou-Yang, Y.Y. Cheng, Y.L. Tsai, Y.C. Lee, The Application of Soft Robotic Gloves in Stroke Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials, Brain Sciences 13 (2023) 900. https://doi.org/10.3390/brainsci13060900.
+
+[27] K.W.E. Tay, P.K. Tam, Q. Xie, H.S. Lai, W.K. Yuen, X.M.L. Lim, et al., Efficacy of a soft robotic exoskeleton for upper-limb rehabilitation in subacute stroke inpatient rehabilitation: a randomised controlled trial, Journal of NeuroEngineering and Rehabilitation 23 (2026) 275. https://doi.org/10.1186/s12984-026-02133-0.
+
+[28] Q. Xie, Q. Meng, W. Yu, Z. Wu, R. Xu, Q. Zeng, et al., Design of a SMA-based soft composite structure for wearable rehabilitation gloves, Frontiers in Neurorobotics 17 (2023) 1047493. https://doi.org/10.3389/fnbot.2023.1047493.
+
+[29] M. Sadeghi, A. Abbasimoshaei, J.P. Kitajima Borges, T.A. Kern, Numerical and Experimental Study of a Wearable Exo-Glove for Telerehabilitation Application Using Shape Memory Alloy Actuators, Actuators 13 (2024) 409. https://doi.org/10.3390/act13100409.
+
+[30] S.M. Lee, J. Park, A soft wearable exoglove for rehabilitation assistance: a novel application of knitted shape-memory alloy as a flexible actuator, Fashion and Textiles 11 (2024) 14. https://doi.org/10.1186/s40691-024-00377-9.
+
+[31] V. Vellaiyan, A.M. Khan, V. Bijalwan, Y. Singh, B. Shin, Y. Kim, Design of soft glove for stroke patient rehabilitation using pretrained SMA actuators, Sensors and Actuators A: Physical 399 (2026) 117414. https://doi.org/10.1016/j.sna.2025.117414.
+
+[32] H. Yang, Z. Tao, J. Yang, W. Ma, H. Zhang, M. Xu, et al., A lightweight prosthetic hand with 19-DOF dexterity and human-level functions, Nature Communications 16 (2025) 955. https://doi.org/10.1038/s41467-025-56352-5.
+
+[33] Q.Y. Hamid, W.Z. Wan Hasan, M.A. Azmah Hanim, A.A. Nuraini, M.N. Hamidon, H.R. Ramli, Shape memory alloys actuated upper limb devices: A review, Sensors and Actuators Reports 5 (2023) 100160. https://doi.org/10.1016/j.snr.2023.100160.
+
+[34] J. Mohd Jani, M. Leary, A. Subic, M.A. Gibson, A review of shape memory alloy research, applications and opportunities, Materials & Design 56 (2014) 1078-1113. https://doi.org/10.1016/j.matdes.2013.11.084.
+
+[35] L. Jabban, S. Dupan, D. Zhang, B. Ainsworth, K. Nazarpour, B.W. Metcalfe, Sensory Feedback for Upper-Limb Prostheses: Opportunities and Barriers, IEEE Transactions on Neural Systems and Rehabilitation Engineering 30 (2022) 738-747. https://doi.org/10.1109/tnsre.2022.3159186.
+
+[36] F. Vasile, E. Maiettini, G. Pasquale, A. Florio, N. Boccardo, L. Natale, Grasp Pre-shape Selection by Synthetic Training: Eye-in-hand Shared Control on the Hannes Prosthesis, 2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2022) 13112-13119. https://doi.org/10.1109/iros47612.2022.9981035.
+
+[37] C. Sferrazza, Y. Seo, H. Liu, Y. Lee, P. Abbeel, The Power of the Senses: Generalizable Manipulation from Vision and Touch through Masked Multimodal Learning, 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (2024) 9698-9705. https://doi.org/10.1109/iros58592.2024.10802719.
+
+[38] W. Yuan, S. Dong, E. Adelson, GelSight: High-Resolution Robot Tactile Sensors for Estimating Geometry and Force, Sensors 17 (2017) E2762. https://doi.org/10.3390/s17122762.
+
+[39] M. Lambeta, P.W. Chou, S. Tian, B. Yang, B. Maloon, V.R. Most, et al., DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor With Application to In-Hand Manipulation, IEEE Robotics and Automation Letters 5 (2020) 3838-3845. https://doi.org/10.1109/lra.2020.2977257.
+
+[40] Q. Ye, Q. Liu, S. Wang, J. Chen, Y. Cui, K. Jin, et al., Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity, Science Robotics 11 (2026) eady2869. https://doi.org/10.1126/scirobotics.ady2869.
+
+[41] J. Zhao, Y. Ma, L. Wang, E. Adelson, Transferable Tactile Transformers for Representation Learning Across Diverse Sensors and Tasks, Proceedings of the 8th Conference on Robot Learning, Proceedings of Machine Learning Research 270 (2025) 3766-3779. https://proceedings.mlr.press/v270/zhao25c.html.
+
+[42] L. Heng, H. Geng, K. Zhang, P. Abbeel, J. Malik, ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation, Robotics: Science and Systems XXII (2026). https://doi.org/10.15607/rss.2026.xxii.129.
+
+[43] H.J.B. Witteveen, E.A. Droog, J.S. Rietman, P.H. Veltink, Vibro- and Electrotactile User Feedback on Hand Opening for Myoelectric Forearm Prostheses, IEEE Transactions on Biomedical Engineering 59 (2012) 2219-2226. https://doi.org/10.1109/tbme.2012.2200678.
+
+[44] H.J. Witteveen, H.S. Rietman, P.H. Veltink, Vibrotactile grasping force and hand aperture feedback for myoelectric forearm prosthesis users, Prosthetics & Orthotics International 39 (2015) 204-212. https://doi.org/10.1177/0309364614522260.
+
+[45] S. Dosen, M. Markovic, K. Somer, B. Graimann, D. Farina, EMG Biofeedback for online predictive control of grasping force in a myoelectric prosthesis, Journal of NeuroEngineering and Rehabilitation 12 (2015) 55. https://doi.org/10.1186/s12984-015-0047-z.
+
+[46] M.A. Schweisfurth, M. Markovic, S. Dosen, F. Teich, B. Graimann, D. Farina, Electrotactile EMG feedback improves the control of prosthesis grasping force, Journal of Neural Engineering 13 (2016) 056010. https://doi.org/10.1088/1741-2560/13/5/056010.
+
+[47] M. Štrbac, M. Belić, M. Isaković, V. Kojić, G. Bijelić, I. Popović, et al., Integrated and flexible multichannel interface for electrotactile stimulation, Journal of Neural Engineering 13 (2016) 046014. https://doi.org/10.1088/1741-2560/13/4/046014.
+
+[48] S. Dosen, M. Markovic, M. Strbac, M. Belic, V. Kojic, G. Bijelic, et al., Multichannel Electrotactile Feedback With Spatial and Mixed Coding for Closed-Loop Control of Grasping Force in Hand Prostheses, IEEE Transactions on Neural Systems and Rehabilitation Engineering 25 (2017) 183-195. https://doi.org/10.1109/tnsre.2016.2550864.
+
+[49] M. Isaković, M. Belić, M. Štrbac, I. Popović, S. Došen, D. Farina, et al., Electrotactile feedback improves performance and facilitates learning in the routine grasping task, European Journal of Translational Myology 26 (2016) 6069. https://doi.org/10.4081/ejtm.2016.6069.
+
+[50] Y. Han, Y. Lu, Y. Zuo, H. Song, C.H. Chou, X. Wang, et al., Substitutive proprioception feedback of a prosthetic wrist by electrotactile stimulation, Frontiers in Neuroscience 17 (2023) 1135687. https://doi.org/10.3389/fnins.2023.1135687.
+
+[51] M. Isakovic, J. Malesevic, M. Kostic, S. Dosen, M. Strbac, The Impact of Size and Position of Reference Electrode on the Localization of Biphasic Electrotactile Stimulation on the Fingertips, IEEE Transactions on Haptics 15 (2022) 255-266. https://doi.org/10.1109/toh.2022.3141187.
+
+[52] J. Malešević, M. Isaković, M.A. Garenfeld, S. Došen, M. Štrbac, The Impact of Stimulation Intensity on Spatial Discrimination with Multi-Pad Finger Electrode, Applied Sciences 11 (2021) 10231. https://doi.org/10.3390/app112110231.
+
+[53] S. Vizcay, P. Kourtesis, F. Argelaguet, C. Pacchierotti, M. Marchal, Design and Evaluation of Electrotactile Rendering Effects for Finger-Based Interactions in Virtual Reality, Proceedings of the 28th ACM Symposium on Virtual Reality Software and Technology (2022) 1-11. https://doi.org/10.1145/3562939.3565634.
+
+[54] S. Vizcay, P. Kourtesis, F. Argelaguet, C. Pacchierotti, M. Marchal, Design, evaluation and calibration of wearable electrotactile interfaces for enhancing contact information in virtual reality, Computers & Graphics 111 (2023) 199-212. https://doi.org/10.1016/j.cag.2023.01.013.
+
+[55] L.P. Paredes, S. Dosen, F. Rattay, B. Graimann, D. Farina, The impact of the stimulation frequency on closed-loop control with electrotactile feedback, Journal of NeuroEngineering and Rehabilitation 12 (2015) 35. https://doi.org/10.1186/s12984-015-0022-8.
+
+[56] C. Cipriani, J.L. Segil, F. Clemente, R.F. ff. Weir, B. Edin, Humans can integrate feedback of discrete events in their sensorimotor control of a robotic hand, Experimental Brain Research 232 (2014) 3421-3429. https://doi.org/10.1007/s00221-014-4024-8.
+
+[57] F. Clemente, M. D'Alonzo, M. Controzzi, B.B. Edin, C. Cipriani, Non-Invasive, Temporally Discrete Feedback of Object Contact and Release Improves Grasp Control of Closed-Loop Myoelectric Transradial Prostheses, IEEE Transactions on Neural Systems and Rehabilitation Engineering 24 (2016) 1314-1322. https://doi.org/10.1109/tnsre.2015.2500586.
+
+[58] M. Aboseria, F. Clemente, L.F. Engels, C. Cipriani, Discrete Vibro-Tactile Feedback Prevents Object Slippage in Hand Prostheses More Intuitively Than Other Modalities, IEEE Transactions on Neural Systems and Rehabilitation Engineering 26 (2018) 1577-1584. https://doi.org/10.1109/tnsre.2018.2851617.
+
+[59] D. Barone, M. D'Alonzo, M. Controzzi, F. Clemente, C. Cipriani, A cosmetic prosthetic digit with bioinspired embedded touch feedback, 2017 International Conference on Rehabilitation Robotics (ICORR) 2017 (2017) 1136-1141. https://doi.org/10.1109/icorr.2017.8009402.
+
+[60] E.L. Graczyk, M.A. Schiefer, H.P. Saal, B.P. Delhaye, S.J. Bensmaia, D.J. Tyler, The neural basis of perceived intensity in natural and artificial touch, Science Translational Medicine 8 (2016) 362ra142. https://doi.org/10.1126/scitranslmed.aaf5187.
+
+[61] J.A. George, D.T. Kluger, T.S. Davis, S.M. Wendelken, E.V. Okorokova, Q. He, et al., Biomimetic sensory feedback through peripheral nerve stimulation improves dexterous use of a bionic hand, Science Robotics 4 (2019) eaax2352. https://doi.org/10.1126/scirobotics.aax2352.
+
+[62] G.A. Tabot, J.F. Dammann, J.A. Berg, F.V. Tenore, J.L. Boback, R.J. Vogelstein, et al., Restoring the sense of touch with a prosthetic hand through a brain interface, Proceedings of the National Academy of Sciences 110 (2013) 18279-18284. https://doi.org/10.1073/pnas.1221113110.
+
+[63] S.N. Flesher, J.E. Downey, J.M. Weiss, C.L. Hughes, A.J. Herrera, E.C. Tyler-Kabara, et al., A brain-computer interface that evokes tactile sensations improves robotic arm control, Science 372 (2021) 831-836. https://doi.org/10.1126/science.abd0380.
+
+[64] F. Anderson, W.F. Bischof, Augmented reality improves myoelectric prosthesis training, International Journal on Disability and Human Development 13 (2014) 349-354. https://doi.org/10.1515/ijdhd-2014-0327.
+
+[65] L. Inglis, D. Blustein, Development and Assessment of an Augmented Reality Feedback System for Prosthesis Users, MEC24 Symposium (2024). https://doi.org/10.57922/mec.2499.
+
+[66] L. Deus, L. Wohlbach, S.E. D’Andrea, Augmented reality for advanced prosthetic training in non-amputees, PLOS One 21 (2026) e0338607. https://doi.org/10.1371/journal.pone.0338607.
+
+[67] F. Clemente, S. Dosen, L. Lonini, M. Markovic, D. Farina, C. Cipriani, Humans Can Integrate Augmented Reality Feedback in Their Sensorimotor Control of a Robotic Hand, IEEE Transactions on Human-Machine Systems 47 (2017) 583-589. https://doi.org/10.1109/thms.2016.2611998.
+
+[68] S. Dosen, M. Markovic, N. Wille, M. Henkel, M. Koppe, A. Ninu, et al., Building an internal model of a myoelectric prosthesis via closed-loop control for consistent and routine grasping, Experimental Brain Research 233 (2015) 1855-1865. https://doi.org/10.1007/s00221-015-4257-1.
+
+[69] M. Markovic, M.A. Schweisfurth, L.F. Engels, T. Bentz, D. Wüstefeld, D. Farina, et al., The clinical relevance of advanced artificial feedback in the control of a multi-functional myoelectric prosthesis, Journal of NeuroEngineering and Rehabilitation 15 (2018) 28. https://doi.org/10.1186/s12984-018-0371-1.
+
+[70] A. Ninu, S. Dosen, S. Muceli, F. Rattay, H. Dietl, D. Farina, Closed-Loop Control of Grasping With a Myoelectric Hand Prosthesis: Which Are the Relevant Feedback Variables for Force Control?, IEEE Transactions on Neural Systems and Rehabilitation Engineering 22 (2014) 1041-1052. https://doi.org/10.1109/tnsre.2014.2318431.
+
+[71] S. Dosen, M. Markovic, C. Hartmann, D. Farina, Sensory Feedback in Prosthetics: A Standardized Test Bench for Closed-Loop Control, IEEE Transactions on Neural Systems and Rehabilitation Engineering 23 (2015) 267-276. https://doi.org/10.1109/tnsre.2014.2371238.
+
+[72] K.Z. Zhuang, N. Sommer, V. Mendez, S. Aryan, E. Formento, E. D’Anna, et al., Shared human-robot proportional control of a dexterous myoelectric prosthesis, Nature Machine Intelligence 1 (2019) 400-411. https://doi.org/10.1038/s42256-019-0093-5.
+
+[73] J.W. Sensinger, S. Dosen, A Review of Sensory Feedback in Upper-Limb Prostheses From the Perspective of Human Motor Control, Frontiers in Neuroscience 14 (2020) 345. https://doi.org/10.3389/fnins.2020.00345.
+
+[74] B. Hudgins, P. Parker, R.N. Scott, A new strategy for multifunction myoelectric control, IEEE Transactions on Biomedical Engineering 40 (1993) 82-94. https://doi.org/10.1109/10.204774.
+
+[75] K. Englehart, B. Hudgins, A robust, real-time control scheme for multifunction myoelectric control, IEEE Transactions on Biomedical Engineering 50 (2003) 848-854. https://doi.org/10.1109/tbme.2003.813539.
+
+[76] A. Phinyomark, P. Phukpattaranont, C. Limsakul, Feature reduction and selection for EMG signal classification, Expert Systems with Applications 39 (2012) 7420-7431. https://doi.org/10.1016/j.eswa.2012.01.102.
+
+[77] P. Geethanjali, Myoelectric control of prosthetic hands: state-of-the-art review, Medical Devices: Evidence and Research 9 (2016) 247-255. https://doi.org/10.2147/mder.s91102.
+
+[78] Y. ALTAF, A. WAHID, M.M. KIRMANI, A feature-free deep learning approach for midair hand gesture recognition from surface electromyogram (sEMG) data, Turkish Journal of Electrical Engineering and Computer Sciences 33 (2025) 688-705. https://doi.org/10.55730/1300-0632.4152.
+
+[79] C. Castellini, P. van der Smagt, Surface EMG in advanced hand prosthetics, Biological Cybernetics 100 (2009) 35-47. https://doi.org/10.1007/s00422-008-0278-1.
+
+[80] J. Du, Z. Liu, W. Dong, W. Zhang, Z. Miao, A Novel TCN-LSTM Hybrid Model for sEMG-Based Continuous Estimation of Wrist Joint Angles, Sensors 24 (2024) 5631. https://doi.org/10.3390/s24175631.
+
+[81] R.C. Sîmpetru, M. März, A. Del Vecchio, Proportional and Simultaneous Real-Time Control of the Full Human Hand From High-Density Electromyography, IEEE Transactions on Neural Systems and Rehabilitation Engineering 31 (2023) 3118-3131. https://doi.org/10.1109/tnsre.2023.3295060.
+
+[82] C. Chen, Y. Yu, X. Sheng, D. Farina, X. Zhu, Simultaneous and proportional control of wrist and hand movements by decoding motor unit discharges in real time, Journal of Neural Engineering 18 (2021) 056010. https://doi.org/10.1088/1741-2552/abf186.
+
+[83] D. Farina, N. Jiang, H. Rehbaum, A. Holobar, B. Graimann, H. Dietl, et al., The Extraction of Neural Information from the Surface EMG for the Control of Upper-Limb Prostheses: Emerging Avenues and Challenges, IEEE Transactions on Neural Systems and Rehabilitation Engineering 22 (2014) 797-809. https://doi.org/10.1109/tnsre.2014.2305111.
+
+[84] M. Atzori, A. Gijsberts, I. Kuzborskij, S. Elsig, A.G. Mittaz Hager, O. Deriaz, et al., Characterization of a Benchmark Database for Myoelectric Movement Classification, IEEE Transactions on Neural Systems and Rehabilitation Engineering 23 (2015) 73-83. https://doi.org/10.1109/tnsre.2014.2328495.
+
+[85] M. Atzori, A. Gijsberts, S. Heynen, A.G.M. Hager, O. Deriaz, P. van der Smagt, et al., Building the Ninapro database: A resource for the biorobotics community, 2012 4th IEEE RAS & EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob) (2012) 1258-1265. https://doi.org/10.1109/biorob.2012.6290287.
+
+[86] S. Amsuss, L.P. Paredes, N. Rudigkeit, B. Graimann, M.J. Herrmann, D. Farina, Long term stability of surface EMG pattern classification for prosthetic control, 2013 35th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) 2013 (2013) 3622-3625. https://doi.org/10.1109/embc.2013.6610327.
+
+[87] A. Waris, I.K. Niazi, M. Jamil, K. Englehart, W. Jensen, E.N. Kamavuako, Multiday Evaluation of Techniques for EMG-Based Classification of Hand Motions, IEEE Journal of Biomedical and Health Informatics 23 (2019) 1526-1534. https://doi.org/10.1109/jbhi.2018.2864335.
+
+[88] J.W. Sensinger, B.A. Lock, T.A. Kuiken, Adaptive Pattern Recognition of Myoelectric Signals: Exploration of Conceptual Framework and Practical Algorithms, IEEE Transactions on Neural Systems and Rehabilitation Engineering 17 (2009) 270-278. https://doi.org/10.1109/tnsre.2009.2023282.
+
+[89] H. Le, M. in het Panhuis, G. Alici, Reducing user training burden for myoelectric prosthetic hand control with CNN-LDA temporal-spectral transfer learning, Biomimetic Intelligence and Robotics 6 (2026) 100291. https://doi.org/10.1016/j.birob.2026.100291.
+
+[90] S. Abbaspour, A. Naber, M. Ortiz-Catalan, H. GholamHosseini, M. Lindén, Real-Time and Offline Evaluation of Myoelectric Pattern Recognition for the Decoding of Hand Movements, Sensors 21 (2021) 5677. https://doi.org/10.3390/s21165677.
+
+[91] R.M. Hinson, J. Berman, W. Filer, D. Kamper, X. Hu, H. Huang, Offline Evaluation Matters: Investigation of the Influence of Offline Performance on Real-Time Operation of Electromyography-Based Neural-Machine Interfaces, IEEE Transactions on Neural Systems and Rehabilitation Engineering 31 (2023) 680-689. https://doi.org/10.1109/tnsre.2022.3226229.
+
+[92] R.M. Hinson, J. Berman, I.C. Lee, W.G. Filer, H. Huang, Offline Evaluation Matters: Investigation of the Influence of Offline Performance of EMG-Based Neural-Machine Interfaces on User Adaptation, Cognitive Load, and Physical Efforts in a Real-Time Application, IEEE Transactions on Neural Systems and Rehabilitation Engineering 31 (2023) 3055-3063. https://doi.org/10.1109/tnsre.2023.3297448.
+
+[93] E. Eddy, E. Campbell, S. Bateman, E. Scheme, Big data in myoelectric control: large multi-user models enable robust zero-shot EMG-based discrete gesture recognition, Frontiers in Bioengineering and Biotechnology 12 (2024) 1463377. https://doi.org/10.3389/fbioe.2024.1463377.
+
+[94] P. Kaifosh, T.R. Reardon, CTRL-labs at Reality Labs, B.D. Allen, C. Anderson, S. Arnoud, et al., A generic non-invasive neuromotor interface for human-computer interaction, Nature 645 (2025) 702-711. https://doi.org/10.1038/s41586-025-09255-w.
+
+[95] A. Fougner, E. Scheme, A.D.C. Chan, K. Englehart, Ø. Stavdahl, Resolving the Limb Position Effect in Myoelectric Pattern Recognition, IEEE Transactions on Neural Systems and Rehabilitation Engineering 19 (2011) 644-651. https://doi.org/10.1109/tnsre.2011.2163529.
+
+[96] S. Yang, C. Chen, D. Li, X. Zhu, A Consecutive Multi-Day High-Density Surface Electromyography Dataset Comprising 7 Grasps and 11 Gestures, Scientific Data 12 (2025) 1420. https://doi.org/10.1038/s41597-025-05733-y.
+
+[97] H. Shibasaki, M. Hallett, What is the Bereitschaftspotential?, Clinical Neurophysiology 117 (2006) 2341-2356. https://doi.org/10.1016/j.clinph.2006.04.025.
+
+[98] G. Pfurtscheller, F.H. Lopes da Silva, Event-related EEG/MEG synchronization and desynchronization: basic principles, Clinical Neurophysiology 110 (1999) 1842-1857. https://doi.org/10.1016/s1388-2457(99)00141-8.
+
+[99] L. Zhang, L. Chen, Z. Wang, X. Zhang, X. Liu, D. Ming, Enhancing Visual-Guided Motor Imagery Performance via Sensory Threshold Somatosensory Electrical Stimulation Training, IEEE Transactions on Biomedical Engineering 70 (2023) 756-765. https://doi.org/10.1109/tbme.2022.3202189.
+
+[100] J.R. Wolpaw, N. Birbaumer, D.J. McFarland, G. Pfurtscheller, T.M. Vaughan, Brain-computer interfaces for communication and control, Clinical Neurophysiology 113 (2002) 767-791. https://doi.org/10.1016/s1388-2457(02)00057-3.
+
+[101] L.F. Nicolas-Alonso, J. Gomez-Gil, Brain Computer Interfaces, a Review, Sensors 12 (2012) 1211-1279. https://doi.org/10.3390/s120201211.
+
+[102] N. Guo, X. Wang, D. Duanmu, X. Huang, X. Li, Y. Fan, et al., SSVEP-Based Brain Computer Interface Controlled Soft Robotic Glove for Post-Stroke Hand Function Rehabilitation, IEEE Transactions on Neural Systems and Rehabilitation Engineering 30 (2022) 1737-1744. https://doi.org/10.1109/tnsre.2022.3185262.
+
+[103] S.M. Hosseini, V. Shalchyan, State-Based Decoding of Continuous Hand Movements Using EEG Signals, IEEE Access 11 (2023) 42764-42778. https://doi.org/10.1109/access.2023.3270803.
+
+[104] J.D.R. Millán, R. Rupp, G.R. Müller-Putz, R. Murray-Smith, C. Giugliemma, M. Tangermann, et al., Combining brain-computer interfaces and assistive technologies: state-of-the-art and challenges, Frontiers in Neuroscience 4 (2010) 161. https://doi.org/10.3389/fnins.2010.00161.
+
+[105] A. Ramos-Murguialday, D. Broetz, M. Rea, L. Läer, Ö. Yilmaz, F.L. Brasil, et al., Brain-machine interface in chronic stroke rehabilitation: A controlled study, Annals of Neurology 74 (2013) 100-108. https://doi.org/10.1002/ana.23879.
+
+[106] A. Biasiucci, R. Leeb, I. Iturrate, S. Perdikis, A. Al-Khodairy, T. Corbet, et al., Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke, Nature Communications 9 (2018) 2421. https://doi.org/10.1038/s41467-018-04673-z.
+
+[107] J. Cantillo-Negrete, M.E. Rodríguez-García, P. Carrillo-Mora, O. Arias-Carrión, E. Ortega-Robles, M.A. Galicia-Alvarado, et al., The ReHand-BCI trial: a randomized controlled trial of a brain-computer interface for upper extremity stroke neurorehabilitation, Frontiers in Neuroscience 19 (2025) 1579988. https://doi.org/10.3389/fnins.2025.1579988.
+
+[108] N.N. Tun, F. Sanuki, K. Iramina, EEG-EMG Correlation Analysis with Linear and Nonlinear Coupling Methods Across Four Motor Tasks, 2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC) 2021 (2021) 783-786. https://doi.org/10.1109/embc46164.2021.9629969.
+
+[109] C. Chen, J. Zhao, X. Zhang, B. Lu, D. Yao, J. Lu, et al., Fine-Grained Upper Limb Force Control Relies on Distributed Functional Connectivity During Motor Planning: A Scalp EEG Study, IEEE Transactions on Neural Systems and Rehabilitation Engineering 34 (2026) 2428-2437. https://doi.org/10.1109/tnsre.2026.3691778.
+
+[110] K.K. Ang, K.S.G. Chua, K.S. Phua, C. Wang, Z.Y. Chin, C.W.K. Kuah, et al., A Randomized Controlled Trial of EEG-Based Motor Imagery Brain-Computer Interface Robotic Rehabilitation for Stroke, Clinical EEG and Neuroscience 46 (2015) 310-320. https://doi.org/10.1177/1550059414522229.
+
+[111] B. Mao, Y. Xiang, Y. Zhang, Y. Huang, P. Chen, G. Cui, et al., A Function-Structure-Integrated Optical Fingertip with Rigid-Soft Coupling Enabling Self-Decoupled Multimodal Underwater Sensing, Advanced Functional Materials 36 (2026) e22722. https://doi.org/10.1002/adfm.202522722.
+
+[112] Y. Liu, Y. Chen, Z. Liu, H. Qin, J. Guo, A Bioinspired 3D Tactile Force Sensor under Deep-Sea High Hydrostatic Pressure Environments for Underwater Robotic Adaptive Grasping, ACS Applied Materials & Interfaces 18 (2026) 2662-2674. https://doi.org/10.1021/acsami.5c20573.
+
+[113] Z. Chen, B. Li, H. Min, F. Sun, C. Fang, B. Fang, Tactile Sensing Enables Shared Control of Prosthetic Hand with Multi-Stage Grasping and Force Level Switching Functions, Tsinghua Science and Technology 31 (2026) 639-657. https://doi.org/10.26599/tst.2025.9010070.
+
+[114] S. Patwardhan, A. Bashatah, W.M. Joiner, J. Schofield, S. Sikdar, Closed-Loop Shared Proportional Position Control of a Prosthetic Hand Using Sonomyography, 2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob) (2024) 1256-1262. https://doi.org/10.1109/biorob60516.2024.10719773.
+
+[115] J.D. Lee, K.A. See, Trust in Automation: Designing for Appropriate Reliance, Human Factors: The Journal of the Human Factors and Ergonomics Society 46 (2004) 50-80. https://doi.org/10.1518/hfes.46.1.50.30392.
+
+[116] M. Tatasciore, L. Strickland, S. Loft, Transparency improves the accuracy of automation use, but automation confidence information does not, Cognitive Research: Principles and Implications 9 (2024) 67. https://doi.org/10.1186/s41235-024-00599-x.
+
+[117] V. Marliani, T. Mori, M. Anselmi, L. Cappello, E. Mastinu, C. Cipriani, Assessing the Effect of DESC-Feedback on Cognitive Load, Gaze Behavior, and Motor Performance During Manipulation Tasks Performed With Hand Prosthesis, IEEE Transactions on Neural Systems and Rehabilitation Engineering 34 (2026) 3621-3632. https://doi.org/10.1109/tnsre.2026.3719427.
+
+[118] J. Berman, V. Nalam, J. Yin, H. Huang, Autonomous Slip-Prevention Grip Force Control and Its Potential in Shared Control of Robotic Prosthetic Hands, IEEE Transactions on Medical Robotics and Bionics 8 (2026) 430-441. https://doi.org/10.1109/tmrb.2025.3644009.
+
+[119] D. Chappell, Z. Yang, A.B. Clark, A. Berkovic, C. Laganier, W. Baxter, et al., Examining the physical and psychological effects of combining multimodal feedback with continuous control in prosthetic hands, Scientific Reports 15 (2025) 3690. https://doi.org/10.1038/s41598-025-87048-x.
+
+[120] A.J. Young, L.H. Smith, E.J. Rouse, L.J. Hargrove, A comparison of the real-time controllability of pattern recognition to conventional myoelectric control for discrete and simultaneous movements, Journal of NeuroEngineering and Rehabilitation 11 (2014) 5. https://doi.org/10.1186/1743-0003-11-5.
+
+[121] S. Raspopovic, M. Capogrosso, F.M. Petrini, M. Bonizzato, J. Rigosa, G. Di Pino, et al., Restoring Natural Sensory Feedback in Real-Time Bidirectional Hand Prostheses, Science Translational Medicine 6 (2014) 222ra19. https://doi.org/10.1126/scitranslmed.3006820.
+
+[122] D.W. Tan, M.A. Schiefer, M.W. Keith, J.R. Anderson, J. Tyler, D.J. Tyler, A neural interface provides long-term stable natural touch perception, Science Translational Medicine 6 (2014) 257ra138. https://doi.org/10.1126/scitranslmed.3008669.
+
+[123] U. Wijk, I.K. Carlsson, C. Antfolk, A. Björkman, B. Rosén, Sensory Feedback in Hand Prostheses: A Prospective Study of Everyday Use, Frontiers in Neuroscience 14 (2020) 663. https://doi.org/10.3389/fnins.2020.00663.
+
+[124] J.S. Schofield, C.E. Shell, D.T. Beckler, Z.C. Thumser, P.D. Marasco, Long-Term Home-Use of Sensory-Motor-Integrated Bidirectional Bionic Prosthetic Arms Promotes Functional, Perceptual, and Cognitive Changes, Frontiers in Neuroscience 14 (2020) 120. https://doi.org/10.3389/fnins.2020.00120.
+
+[125] E.L. Graczyk, L. Resnik, M.A. Schiefer, M.S. Schmitt, D.J. Tyler, Home Use of a Neural-connected Sensory Prosthesis Provides the Functional and Psychosocial Experience of Having a Hand Again, Scientific Reports 8 (2018) 9866. https://doi.org/10.1038/s41598-018-26952-x.
+
+[126] M. Ortiz-Catalan, E. Mastinu, P. Sassu, O. Aszmann, R. Brånemark, Self-Contained Neuromusculoskeletal Arm Prostheses, New England Journal of Medicine 382 (2020) 1732-1738. https://doi.org/10.1056/nejmoa1917537.
+
+[127] M. Ortiz-Catalan, J. Zbinden, J. Millenaar, D. D’Accolti, M. Controzzi, F. Clemente, et al., A highly integrated bionic hand with neural control and feedback for use in daily life, Science Robotics 8 (2023) eadf7360. https://doi.org/10.1126/scirobotics.adf7360.
+
+[128] N. Rungsirisilp, P. Chaiyawat, S. Techataweesub, A. Meesrisuk, Y. Wongsawat, Applying Action Observation During a Brain-Computer Interface on Upper Limb Recovery in Chronic Stroke Patients, IEEE Access 11 (2023) 4931-4943. https://doi.org/10.1109/access.2023.3236182.
+
+[129] M. Butt, G. Naghdy, F. Naghdy, G. Murray, H. Du, Effect of Robot-Assisted Training on EEG-Derived Movement-Related Cortical Potentials for Post-Stroke Rehabilitation-A Case Series Study, IEEE Access 9 (2021) 154143-154155. https://doi.org/10.1109/access.2021.3127939.
+
+[130] M.A. Cervera, S.R. Soekadar, J. Ushiba, J.d.R. Millán, M. Liu, N. Birbaumer, et al., Brain-computer interfaces for post-stroke motor rehabilitation: a meta-analysis, Annals of Clinical and Translational Neurology 5 (2018) 651-663. https://doi.org/10.1002/acn3.544.
+
+[131] D. O’Flaherty, K. Ali, Recommendations for Upper Limb Motor Recovery: An Overview of the UK and European Rehabilitation after Stroke Guidelines (2023), Healthcare 12 (2024) 1433. https://doi.org/10.3390/healthcare12141433.
+
+[132] X. Ji, X. Lu, Y. Xu, W. Zhang, H. Yang, C. Yin, et al., Effects and neural mechanisms of a brain-computer interface-controlled soft robotic glove on upper limb function in patients with subacute stroke: a randomized controlled fNIRS study, Journal of NeuroEngineering and Rehabilitation 22 (2025) 171. https://doi.org/10.1186/s12984-025-01704-x.
+
+[133] H. Rodgers, H. Bosomworth, H.I. Krebs, F. van Wijck, D. Howel, N. Wilson, et al., Robot assisted training for the upper limb after stroke (RATULS): a multicentre randomised controlled trial, The Lancet 394 (2019) 51-62. https://doi.org/10.1016/s0140-6736(19)31055-4.
+
+[134] A.C. Lo, P.D. Guarino, L.G. Richards, J.K. Haselkorn, G.F. Wittenberg, D.G. Federman, et al., Robot-Assisted Therapy for Long-Term Upper-Limb Impairment after Stroke, New England Journal of Medicine 362 (2010) 1772-1783. https://doi.org/10.1056/nejmoa0911341.
+
+[135] J. Mehrholz, M. Pohl, T. Platz, J. Kugler, B. Elsner, Electromechanical and robot-assisted arm training for improving activities of daily living, arm function, and arm muscle strength after stroke, Cochrane Database of Systematic Reviews 9 (2018) CD006876. https://doi.org/10.1002/14651858.CD006876.pub5.
+
+[136] M. Panzirsch, A. Pereira, H. Singh, B. Weber, E. Ferreira, A. Gherghescu, et al., Exploring planet geology through force-feedback telemanipulation from orbit, Science Robotics 7 (2022) eabl6307. https://doi.org/10.1126/scirobotics.abl6307.
+
+[137] L.G. Hernandez-Rojas, J. Cantillo-Negrete, O. Mendoza-Montoya, R.I. Carino-Escobar, I. Leyva-Martinez, A.V. Aguirre-Guemez, et al., Brain-Computer Interface Controlled Functional Electrical Stimulation: Evaluation With Healthy Subjects and Spinal Cord Injury Patients, IEEE Access 10 (2022) 46834-46852. https://doi.org/10.1109/access.2022.3170906.
+
+[138] S.G. Hart, L.E. Staveland, Development of NASA-TLX (Task Load Index): Results of Empirical and Theoretical Research, Human Mental Workload, Advances in Psychology 52 (1988) 139-183. https://doi.org/10.1016/s0166-4115(08)62386-9.
+
+[139] C.M. Light, P.H. Chappell, P.J. Kyberd, Establishing a standardized clinical assessment tool of pathologic and prosthetic hand function: Normative data, reliability, and validity, Archives of Physical Medicine and Rehabilitation 83 (2002) 776-783. https://doi.org/10.1053/apmr.2002.32737.
+
+[140] V. Mathiowetz, G. Volland, N. Kashman, K. Weber, Adult Norms for the Box and Block Test of Manual Dexterity, American Journal of Occupational Therapy 39 (1985) 386-391. https://doi.org/10.5014/ajot.39.6.386.
+
+[141] A. Fugl-Meyer, L. Jääskö, I. Leyman, S. Olsson, S. Steglind, The post-stroke hemiplegic patient. 1. a method for evaluation of physical performance, Scandinavian Journal of Rehabilitation Medicine 7 (1975) 13-31. https://doi.org/10.2340/1650197771331.
+
+[142] R.C. Lyle, A performance test for assessment of upper limb function in physical rehabilitation treatment and research, International Journal of Rehabilitation Research 4 (1981) 483-492. https://doi.org/10.1097/00004356-198112000-00001.
+
+[143] Q. Li, Y. Liang, Z. Wang, L. Luo, X. Chen, M. Liao, et al., CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation, arXiv preprint arXiv:2411.19650 (2024). https://arxiv.org/abs/2411.19650.
+
+[144] C. Chi, Z. Xu, S. Feng, E. Cousineau, Y. Du, B. Burchfiel, et al., Diffusion policy: Visuomotor policy learning via action diffusion, The International Journal of Robotics Research 44 (2025) 1684-1704. https://doi.org/10.1177/02783649241273668.

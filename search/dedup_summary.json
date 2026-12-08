@@ -1,0 +1,21 @@
+{
+  "raw_records_all_streams": 4379,
+  "unique_after_deduplication": 1886,
+  "duplicates_removed": 2493,
+  "triage": {
+    "other_title_abstract_assessment_required": 1347,
+    "contextual_non_primary": 114,
+    "priority_title_abstract_assessment": 372,
+    "existing_cited_source": 33,
+    "protocol_or_correction": 11,
+    "lower_limb_title": 9
+  },
+  "sources_by_unique_native_id": {
+    "PubMed": 1706,
+    "EuropePMC": 1737,
+    "OpenAlex": 72
+  },
+  "abstracts_available": 1854,
+  "matched_existing_cited_sources": 38,
+  "deduplication_note": "Exact normalized DOI, PMID/PMCID, then normalized title; mapping preserves every stream hit. Triage is not final screening."
+}

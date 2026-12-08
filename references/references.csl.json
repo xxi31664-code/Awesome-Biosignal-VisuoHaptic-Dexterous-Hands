@@ -1,0 +1,7459 @@
+[
+  {
+    "id": "o03",
+    "type": "article-journal",
+    "title": "Upper-Limb Prosthetics: Critical Factors in Device Abandonment",
+    "author": [
+      {
+        "given": "Elaine",
+        "family": "Biddiss"
+      },
+      {
+        "given": "Tom",
+        "family": "Chau"
+      }
+    ],
+    "container-title": "American Journal of Physical Medicine & Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2007
+        ]
+      ]
+    },
+    "volume": "86",
+    "issue": "12",
+    "page": "977-987",
+    "URL": "https://doi.org/10.1097/phm.0b013e3181587f6c",
+    "DOI": "10.1097/phm.0b013e3181587f6c"
+  },
+  {
+    "id": "o04",
+    "type": "article-journal",
+    "title": "Literature Review on Needs of Upper Limb Prosthesis Users",
+    "author": [
+      {
+        "given": "Francesca",
+        "family": "Cordella"
+      },
+      {
+        "given": "Anna Lisa",
+        "family": "Ciancio"
+      },
+      {
+        "given": "Rinaldo",
+        "family": "Sacchetti"
+      },
+      {
+        "given": "Angelo",
+        "family": "Davalli"
+      },
+      {
+        "given": "Andrea Giovanni",
+        "family": "Cutti"
+      },
+      {
+        "given": "Eugenio",
+        "family": "Guglielmelli"
+      },
+      {
+        "given": "Loredana",
+        "family": "Zollo"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "",
+    "page": "209",
+    "URL": "https://doi.org/10.3389/fnins.2016.00209",
+    "DOI": "10.3389/fnins.2016.00209"
+  },
+  {
+    "id": "o28",
+    "type": "article-journal",
+    "title": "Myoelectric forearm prostheses: State of the art from a user-centered perspective",
+    "author": [
+      {
+        "given": "Bart",
+        "family": "Peerdeman"
+      },
+      {
+        "given": "Daphne",
+        "family": "Boere"
+      },
+      {
+        "given": "Heidi",
+        "family": "Witteveen"
+      },
+      {
+        "given": "Rianne",
+        "family": "Huis in `tVeld"
+      },
+      {
+        "given": "Hermie",
+        "family": "Hermens"
+      },
+      {
+        "given": "Stefano",
+        "family": "Stramigioli"
+      },
+      {
+        "given": "Hans",
+        "family": "Rietman"
+      },
+      {
+        "given": "Peter",
+        "family": "Veltink"
+      },
+      {
+        "given": "Sarthak",
+        "family": "Misra"
+      }
+    ],
+    "container-title": "The Journal of Rehabilitation Research and Development",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "48",
+    "issue": "6",
+    "page": "719-738",
+    "URL": "https://doi.org/10.1682/jrrd.2010.08.0161",
+    "DOI": "10.1682/jrrd.2010.08.0161"
+  },
+  {
+    "id": "o20",
+    "type": "article-journal",
+    "title": "Tactile Sensing-From Humans to Humanoids",
+    "author": [
+      {
+        "given": "R.S.",
+        "family": "Dahiya"
+      },
+      {
+        "given": "G.",
+        "family": "Metta"
+      },
+      {
+        "given": "M.",
+        "family": "Valle"
+      },
+      {
+        "given": "G.",
+        "family": "Sandini"
+      }
+    ],
+    "container-title": "IEEE Transactions on Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "26",
+    "issue": "1",
+    "page": "1-20",
+    "URL": "https://doi.org/10.1109/tro.2009.2033627",
+    "DOI": "10.1109/tro.2009.2033627"
+  },
+  {
+    "id": "o21",
+    "type": "article-journal",
+    "title": "Tactile sensing in dexterous robot hands - Review",
+    "author": [
+      {
+        "given": "Zhanat",
+        "family": "Kappassov"
+      },
+      {
+        "given": "Juan-Antonio",
+        "family": "Corrales"
+      },
+      {
+        "given": "Véronique",
+        "family": "Perdereau"
+      }
+    ],
+    "container-title": "Robotics and Autonomous Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "74",
+    "issue": "",
+    "page": "195-220",
+    "URL": "https://doi.org/10.1016/j.robot.2015.07.015",
+    "DOI": "10.1016/j.robot.2015.07.015"
+  },
+  {
+    "id": "o24",
+    "type": "article-journal",
+    "title": "Wearable Haptic Systems for the Fingertip and the Hand: Taxonomy, Review, and Perspectives",
+    "author": [
+      {
+        "given": "Claudio",
+        "family": "Pacchierotti"
+      },
+      {
+        "given": "Stephen",
+        "family": "Sinclair"
+      },
+      {
+        "given": "Massimiliano",
+        "family": "Solazzi"
+      },
+      {
+        "given": "Antonio",
+        "family": "Frisoli"
+      },
+      {
+        "given": "Vincent",
+        "family": "Hayward"
+      },
+      {
+        "given": "Domenico",
+        "family": "Prattichizzo"
+      }
+    ],
+    "container-title": "IEEE Transactions on Haptics",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "4",
+    "page": "580-600",
+    "URL": "https://doi.org/10.1109/toh.2017.2689006",
+    "DOI": "10.1109/toh.2017.2689006"
+  },
+  {
+    "id": "a01",
+    "type": "article-journal",
+    "title": "Sensory feedback in upper limb prosthetics",
+    "author": [
+      {
+        "given": "Christian",
+        "family": "Antfolk"
+      },
+      {
+        "given": "Marco",
+        "family": "D’Alonzo"
+      },
+      {
+        "given": "Birgitta",
+        "family": "Rosén"
+      },
+      {
+        "given": "Göran",
+        "family": "Lundborg"
+      },
+      {
+        "given": "Fredrik",
+        "family": "Sebelius"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      }
+    ],
+    "container-title": "Expert Review of Medical Devices",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "1",
+    "page": "45-54",
+    "URL": "https://doi.org/10.1586/erd.12.68",
+    "DOI": "10.1586/erd.12.68"
+  },
+  {
+    "id": "o08",
+    "type": "article-journal",
+    "title": "Mechanical design and performance specifications of anthropomorphic prosthetic hands: A review",
+    "author": [
+      {
+        "given": "Joseph T.",
+        "family": "Belter"
+      },
+      {
+        "given": "Jacob L.",
+        "family": "Segil"
+      },
+      {
+        "given": "Aaron M.",
+        "family": "Dollar"
+      },
+      {
+        "given": "Richard F.",
+        "family": "Weir"
+      }
+    ],
+    "container-title": "The Journal of Rehabilitation Research and Development",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "50",
+    "issue": "5",
+    "page": "599-618",
+    "URL": "https://doi.org/10.1682/jrrd.2011.10.0188",
+    "DOI": "10.1682/jrrd.2011.10.0188"
+  },
+  {
+    "id": "o22",
+    "type": "article-journal",
+    "title": "A review on sensory perception for dexterous robotic manipulation",
+    "author": [
+      {
+        "given": "Ziwei",
+        "family": "Xia"
+      },
+      {
+        "given": "Zhen",
+        "family": "Deng"
+      },
+      {
+        "given": "Bin",
+        "family": "Fang"
+      },
+      {
+        "given": "Yiyong",
+        "family": "Yang"
+      },
+      {
+        "given": "Fuchun",
+        "family": "Sun"
+      }
+    ],
+    "container-title": "International Journal of Advanced Robotic Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "2",
+    "page": "17298806221095974",
+    "URL": "https://doi.org/10.1177/17298806221095974",
+    "DOI": "10.1177/17298806221095974"
+  },
+  {
+    "id": "o27",
+    "type": "article-journal",
+    "title": "Tactile and Vision Perception for Intelligent Humanoids",
+    "author": [
+      {
+        "given": "Shuo",
+        "family": "Gao"
+      },
+      {
+        "given": "Yanning",
+        "family": "Dai"
+      },
+      {
+        "given": "Arokia",
+        "family": "Nathan"
+      }
+    ],
+    "container-title": "Advanced Intelligent Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "2",
+    "page": "2100074",
+    "URL": "https://doi.org/10.1002/aisy.202100074",
+    "DOI": "10.1002/aisy.202100074"
+  },
+  {
+    "id": "o25",
+    "type": "article-journal",
+    "title": "Electrotactile Feedback Applications for Hand and Arm Interactions: A Systematic Review, Meta-Analysis, and Future Directions",
+    "author": [
+      {
+        "given": "Panagiotis",
+        "family": "Kourtesis"
+      },
+      {
+        "given": "Ferran",
+        "family": "Argelaguet"
+      },
+      {
+        "given": "Sebastian",
+        "family": "Vizcay"
+      },
+      {
+        "given": "Maud",
+        "family": "Marchal"
+      },
+      {
+        "given": "Claudio",
+        "family": "Pacchierotti"
+      }
+    ],
+    "container-title": "IEEE Transactions on Haptics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "3",
+    "page": "479-496",
+    "URL": "https://doi.org/10.1109/toh.2022.3189866",
+    "DOI": "10.1109/toh.2022.3189866"
+  },
+  {
+    "id": "o26",
+    "type": "article-journal",
+    "title": "When to use vibrotactile displays? A meta-analysis for the role of vibrotactile displays in human-computer interaction",
+    "author": [
+      {
+        "given": "Chunlei",
+        "family": "Chai"
+      },
+      {
+        "given": "Jinlei",
+        "family": "Shi"
+      },
+      {
+        "given": "Changxu",
+        "family": "Wu"
+      },
+      {
+        "given": "Youcheng",
+        "family": "Zhou"
+      },
+      {
+        "given": "Wei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jing",
+        "family": "Liao"
+      }
+    ],
+    "container-title": "Applied Ergonomics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "103",
+    "issue": "",
+    "page": "103802",
+    "URL": "https://doi.org/10.1016/j.apergo.2022.103802",
+    "DOI": "10.1016/j.apergo.2022.103802"
+  },
+  {
+    "id": "o36",
+    "type": "article-journal",
+    "title": "Electromyogram pattern recognition for control of powered upper-limb prostheses: State of the art and challenges for clinical use",
+    "author": [
+      {
+        "given": "Erik",
+        "family": "Scheme"
+      },
+      {
+        "given": "Kevin",
+        "family": "Englehart"
+      }
+    ],
+    "container-title": "The Journal of Rehabilitation Research and Development",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "48",
+    "issue": "6",
+    "page": "643-660",
+    "URL": "https://doi.org/10.1682/jrrd.2010.09.0177",
+    "DOI": "10.1682/jrrd.2010.09.0177"
+  },
+  {
+    "id": "o43",
+    "type": "article-journal",
+    "title": "Advances in HD-EMG interfaces and spatial algorithms for upper limb prosthetic control",
+    "author": [
+      {
+        "given": "Debora",
+        "family": "Quadrelli"
+      },
+      {
+        "given": "Michele",
+        "family": "Canepa"
+      },
+      {
+        "given": "Dario",
+        "family": "Di Domenico"
+      },
+      {
+        "given": "Nicolò",
+        "family": "Boccardo"
+      },
+      {
+        "given": "Michela",
+        "family": "Chiappalone"
+      },
+      {
+        "given": "Matteo",
+        "family": "Laffranchi"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "",
+    "page": "1655257",
+    "URL": "https://doi.org/10.3389/fnins.2025.1655257",
+    "DOI": "10.3389/fnins.2025.1655257"
+  },
+  {
+    "id": "o52",
+    "type": "article-journal",
+    "title": "A review on EMG/EEG based control scheme of upper limb rehabilitation robots for stroke patients",
+    "author": [
+      {
+        "given": "Saad M.",
+        "family": "Sarhan"
+      },
+      {
+        "given": "Mohammed Z.",
+        "family": "Al-Faiz"
+      },
+      {
+        "given": "Ayad M.",
+        "family": "Takhakh"
+      }
+    ],
+    "container-title": "Heliyon",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "8",
+    "page": "e18308",
+    "URL": "https://doi.org/10.1016/j.heliyon.2023.e18308",
+    "DOI": "10.1016/j.heliyon.2023.e18308"
+  },
+  {
+    "id": "o62",
+    "type": "article-journal",
+    "title": "A Survey on Vision-Language-Action Models for Embodied AI",
+    "author": [
+      {
+        "given": "Yueen",
+        "family": "Ma"
+      },
+      {
+        "given": "Zixing",
+        "family": "Song"
+      },
+      {
+        "given": "Yuzheng",
+        "family": "Zhuang"
+      },
+      {
+        "given": "Jianye",
+        "family": "Hao"
+      },
+      {
+        "given": "Irwin",
+        "family": "King"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Networks and Learning Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "37",
+    "issue": "7",
+    "page": "3031-3051",
+    "URL": "https://doi.org/10.1109/tnnls.2025.3650584",
+    "DOI": "10.1109/tnnls.2025.3650584"
+  },
+  {
+    "id": "a65",
+    "type": "article-journal",
+    "title": "SANRA-a scale for the quality assessment of narrative review articles",
+    "author": [
+      {
+        "given": "Christopher",
+        "family": "Baethge"
+      },
+      {
+        "given": "Sandra",
+        "family": "Goldbeck-Wood"
+      },
+      {
+        "given": "Stephan",
+        "family": "Mertens"
+      }
+    ],
+    "container-title": "Research Integrity and Peer Review",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "1",
+    "page": "5",
+    "URL": "https://doi.org/10.1186/s41073-019-0064-8",
+    "DOI": "10.1186/s41073-019-0064-8"
+  },
+  {
+    "id": "o02",
+    "type": "article-journal",
+    "title": "On grasp choice, grasp models, and the design of hands for manufacturing tasks",
+    "author": [
+      {
+        "given": "M.R.",
+        "family": "Cutkosky"
+      }
+    ],
+    "container-title": "IEEE Transactions on Robotics and Automation",
+    "issued": {
+      "date-parts": [
+        [
+          1989
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "3",
+    "page": "269-279",
+    "URL": "https://doi.org/10.1109/70.34763",
+    "DOI": "10.1109/70.34763"
+  },
+  {
+    "id": "o05",
+    "type": "book",
+    "title": "Wearable Robots: Biomechatronic Exoskeletons",
+    "editor": [
+      {
+        "given": "José L.",
+        "family": "Pons"
+      }
+    ],
+    "container-title": "",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "URL": "https://doi.org/10.1002/9780470987667",
+    "DOI": "10.1002/9780470987667"
+  },
+  {
+    "id": "o06",
+    "type": "article-journal",
+    "title": "Exo-Glove: A Wearable Robot for the Hand with a Soft Tendon Routing System",
+    "author": [
+      {
+        "given": "Hyunki",
+        "family": "In"
+      },
+      {
+        "given": "Brian Byunghyun",
+        "family": "Kang"
+      },
+      {
+        "given": "MinKi",
+        "family": "Sin"
+      },
+      {
+        "given": "Kyu-Jin",
+        "family": "Cho"
+      }
+    ],
+    "container-title": "IEEE Robotics & Automation Magazine",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "1",
+    "page": "97-105",
+    "URL": "https://doi.org/10.1109/mra.2014.2362863",
+    "DOI": "10.1109/mra.2014.2362863"
+  },
+  {
+    "id": "o07",
+    "type": "paper-conference",
+    "title": "Multisensory five-finger dexterous hand: The DLR/HIT Hand II",
+    "author": [
+      {
+        "given": "H.",
+        "family": "Liu"
+      },
+      {
+        "given": "K.",
+        "family": "Wu"
+      },
+      {
+        "given": "P.",
+        "family": "Meusel"
+      },
+      {
+        "given": "N.",
+        "family": "Seitz"
+      },
+      {
+        "given": "G.",
+        "family": "Hirzinger"
+      },
+      {
+        "given": "M.H.",
+        "family": "Jin"
+      },
+      {
+        "given": "Y.W.",
+        "family": "Liu"
+      },
+      {
+        "given": "S.W.",
+        "family": "Fan"
+      },
+      {
+        "given": "T.",
+        "family": "Lan"
+      },
+      {
+        "given": "Z.P.",
+        "family": "Chen"
+      }
+    ],
+    "container-title": "2008 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "3692-3697",
+    "URL": "https://doi.org/10.1109/iros.2008.4650624",
+    "DOI": "10.1109/iros.2008.4650624"
+  },
+  {
+    "id": "a71",
+    "type": "article-journal",
+    "title": "The SoftHand Pro: Functional evaluation of a novel, flexible, and robust myoelectric prosthesis",
+    "author": [
+      {
+        "given": "Sasha Blue",
+        "family": "Godfrey"
+      },
+      {
+        "given": "Kristin D.",
+        "family": "Zhao"
+      },
+      {
+        "given": "Amanda",
+        "family": "Theuer"
+      },
+      {
+        "given": "Manuel G.",
+        "family": "Catalano"
+      },
+      {
+        "given": "Matteo",
+        "family": "Bianchi"
+      },
+      {
+        "given": "Ryan",
+        "family": "Breighner"
+      },
+      {
+        "given": "Divya",
+        "family": "Bhaskaran"
+      },
+      {
+        "given": "Ryan",
+        "family": "Lennon"
+      },
+      {
+        "given": "Giorgio",
+        "family": "Grioli"
+      },
+      {
+        "given": "Marco",
+        "family": "Santello"
+      },
+      {
+        "given": "Antonio",
+        "family": "Bicchi"
+      },
+      {
+        "given": "Karen",
+        "family": "Andrews"
+      }
+    ],
+    "container-title": "PLOS ONE",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "10",
+    "page": "e0205653",
+    "URL": "https://doi.org/10.1371/journal.pone.0205653",
+    "DOI": "10.1371/journal.pone.0205653"
+  },
+  {
+    "id": "a99",
+    "type": "article-journal",
+    "title": "The Hannes hand prosthesis replicates the key biological properties of the human hand",
+    "author": [
+      {
+        "given": "M.",
+        "family": "Laffranchi"
+      },
+      {
+        "given": "N.",
+        "family": "Boccardo"
+      },
+      {
+        "given": "S.",
+        "family": "Traverso"
+      },
+      {
+        "given": "L.",
+        "family": "Lombardi"
+      },
+      {
+        "given": "M.",
+        "family": "Canepa"
+      },
+      {
+        "given": "A.",
+        "family": "Lince"
+      },
+      {
+        "given": "M.",
+        "family": "Semprini"
+      },
+      {
+        "given": "J. A.",
+        "family": "Saglia"
+      },
+      {
+        "given": "A.",
+        "family": "Naceri"
+      },
+      {
+        "given": "R.",
+        "family": "Sacchetti"
+      },
+      {
+        "given": "E.",
+        "family": "Gruppioni"
+      },
+      {
+        "given": "L.",
+        "family": "De Michieli"
+      }
+    ],
+    "container-title": "Science Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "46",
+    "page": "eabb0467",
+    "URL": "https://doi.org/10.1126/scirobotics.abb0467",
+    "DOI": "10.1126/scirobotics.abb0467"
+  },
+  {
+    "id": "o01",
+    "type": "paper-conference",
+    "title": "CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance",
+    "author": [
+      {
+        "given": "Leo",
+        "family": "Lin"
+      },
+      {
+        "given": "Shivansh",
+        "family": "Patel"
+      },
+      {
+        "given": "Jay",
+        "family": "Moon"
+      },
+      {
+        "given": "Svetlana",
+        "family": "Lazebnik"
+      },
+      {
+        "given": "Unnat",
+        "family": "Jain"
+      }
+    ],
+    "container-title": "Robotics: Science and Systems XXII",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "URL": "https://doi.org/10.15607/rss.2026.xxii.192",
+    "DOI": "10.15607/rss.2026.xxii.192"
+  },
+  {
+    "id": "o09",
+    "type": "article-journal",
+    "title": "Soft robotic glove for combined assistance and at-home rehabilitation",
+    "author": [
+      {
+        "given": "Panagiotis",
+        "family": "Polygerinos"
+      },
+      {
+        "given": "Zheng",
+        "family": "Wang"
+      },
+      {
+        "given": "Kevin C.",
+        "family": "Galloway"
+      },
+      {
+        "given": "Robert J.",
+        "family": "Wood"
+      },
+      {
+        "given": "Conor J.",
+        "family": "Walsh"
+      }
+    ],
+    "container-title": "Robotics and Autonomous Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "73",
+    "issue": "",
+    "page": "135-143",
+    "URL": "https://doi.org/10.1016/j.robot.2014.08.014",
+    "DOI": "10.1016/j.robot.2014.08.014"
+  },
+  {
+    "id": "a104",
+    "type": "article-journal",
+    "title": "The Application of Soft Robotic Gloves in Stroke Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+    "author": [
+      {
+        "given": "Ming-Jian",
+        "family": "Ko"
+      },
+      {
+        "given": "Ya-Chi",
+        "family": "Chuang"
+      },
+      {
+        "given": "Liang-Jun",
+        "family": "Ou-Yang"
+      },
+      {
+        "given": "Yuan-Yang",
+        "family": "Cheng"
+      },
+      {
+        "given": "Yu-Lin",
+        "family": "Tsai"
+      },
+      {
+        "given": "Yu-Chun",
+        "family": "Lee"
+      }
+    ],
+    "container-title": "Brain Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "6",
+    "page": "900",
+    "URL": "https://doi.org/10.3390/brainsci13060900",
+    "DOI": "10.3390/brainsci13060900"
+  },
+  {
+    "id": "a106",
+    "type": "article-journal",
+    "title": "Efficacy of a soft robotic exoskeleton for upper-limb rehabilitation in subacute stroke inpatient rehabilitation: a randomised controlled trial",
+    "author": [
+      {
+        "given": "Kai Wen Elvina",
+        "family": "Tay"
+      },
+      {
+        "given": "Pui Kit",
+        "family": "Tam"
+      },
+      {
+        "given": "Qi",
+        "family": "Xie"
+      },
+      {
+        "given": "Hwa Sen",
+        "family": "Lai"
+      },
+      {
+        "given": "Wai Kin",
+        "family": "Yuen"
+      },
+      {
+        "given": "Xiao Min Lilian",
+        "family": "Lim"
+      },
+      {
+        "given": "Shu Ling",
+        "family": "Ng"
+      },
+      {
+        "given": "Max",
+        "family": "Lim"
+      },
+      {
+        "given": "Lee Mei",
+        "family": "Ong"
+      },
+      {
+        "given": "Weiying Amelia",
+        "family": "Tan"
+      },
+      {
+        "given": "Syamil",
+        "family": "Rosli"
+      },
+      {
+        "given": "Jeong Hoon",
+        "family": "Lim"
+      }
+    ],
+    "container-title": "Journal of NeuroEngineering and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "1",
+    "page": "275",
+    "URL": "https://doi.org/10.1186/s12984-026-02133-0",
+    "DOI": "10.1186/s12984-026-02133-0"
+  },
+  {
+    "id": "o10",
+    "type": "article-journal",
+    "title": "Design of a SMA-based soft composite structure for wearable rehabilitation gloves",
+    "author": [
+      {
+        "given": "Qiaolian",
+        "family": "Xie"
+      },
+      {
+        "given": "Qiaoling",
+        "family": "Meng"
+      },
+      {
+        "given": "Wenwei",
+        "family": "Yu"
+      },
+      {
+        "given": "Zhiyu",
+        "family": "Wu"
+      },
+      {
+        "given": "Rongna",
+        "family": "Xu"
+      },
+      {
+        "given": "Qingxin",
+        "family": "Zeng"
+      },
+      {
+        "given": "Zhongchao",
+        "family": "Zhou"
+      },
+      {
+        "given": "Tianyi",
+        "family": "Yang"
+      },
+      {
+        "given": "Hongliu",
+        "family": "Yu"
+      }
+    ],
+    "container-title": "Frontiers in Neurorobotics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "",
+    "page": "1047493",
+    "URL": "https://doi.org/10.3389/fnbot.2023.1047493",
+    "DOI": "10.3389/fnbot.2023.1047493"
+  },
+  {
+    "id": "o11",
+    "type": "article-journal",
+    "title": "Numerical and Experimental Study of a Wearable Exo-Glove for Telerehabilitation Application Using Shape Memory Alloy Actuators",
+    "author": [
+      {
+        "given": "Mohammad",
+        "family": "Sadeghi"
+      },
+      {
+        "given": "Alireza",
+        "family": "Abbasimoshaei"
+      },
+      {
+        "given": "Jose Pedro",
+        "family": "Kitajima Borges"
+      },
+      {
+        "given": "Thorsten Alexander",
+        "family": "Kern"
+      }
+    ],
+    "container-title": "Actuators",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "10",
+    "page": "409",
+    "URL": "https://doi.org/10.3390/act13100409",
+    "DOI": "10.3390/act13100409"
+  },
+  {
+    "id": "o12",
+    "type": "article-journal",
+    "title": "A soft wearable exoglove for rehabilitation assistance: a novel application of knitted shape-memory alloy as a flexible actuator",
+    "author": [
+      {
+        "given": "Soo-Min",
+        "family": "Lee"
+      },
+      {
+        "given": "Juyeon",
+        "family": "Park"
+      }
+    ],
+    "container-title": "Fashion and Textiles",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "1",
+    "page": "14",
+    "URL": "https://doi.org/10.1186/s40691-024-00377-9",
+    "DOI": "10.1186/s40691-024-00377-9"
+  },
+  {
+    "id": "o13",
+    "type": "article-journal",
+    "title": "Design of soft glove for stroke patient rehabilitation using pretrained SMA actuators",
+    "author": [
+      {
+        "given": "Venkatesan",
+        "family": "Vellaiyan"
+      },
+      {
+        "given": "Abdul Manan",
+        "family": "Khan"
+      },
+      {
+        "given": "Vishwanath",
+        "family": "Bijalwan"
+      },
+      {
+        "given": "Yogesh",
+        "family": "Singh"
+      },
+      {
+        "given": "Buhyun",
+        "family": "Shin"
+      },
+      {
+        "given": "Youngshik",
+        "family": "Kim"
+      }
+    ],
+    "container-title": "Sensors and Actuators A: Physical",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "399",
+    "issue": "",
+    "page": "117414",
+    "URL": "https://doi.org/10.1016/j.sna.2025.117414",
+    "DOI": "10.1016/j.sna.2025.117414"
+  },
+  {
+    "id": "o55",
+    "type": "article-journal",
+    "title": "A lightweight prosthetic hand with 19-DOF dexterity and human-level functions",
+    "author": [
+      {
+        "given": "Hao",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhe",
+        "family": "Tao"
+      },
+      {
+        "given": "Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "Wenpeng",
+        "family": "Ma"
+      },
+      {
+        "given": "Haoyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Min",
+        "family": "Xu"
+      },
+      {
+        "given": "Ming",
+        "family": "Wu"
+      },
+      {
+        "given": "Shuaishuai",
+        "family": "Sun"
+      },
+      {
+        "given": "Hu",
+        "family": "Jin"
+      },
+      {
+        "given": "Weihua",
+        "family": "Li"
+      },
+      {
+        "given": "Liu",
+        "family": "Wang"
+      },
+      {
+        "given": "Shiwu",
+        "family": "Zhang"
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "16",
+    "issue": "1",
+    "page": "955",
+    "URL": "https://doi.org/10.1038/s41467-025-56352-5",
+    "DOI": "10.1038/s41467-025-56352-5"
+  },
+  {
+    "id": "o14",
+    "type": "article-journal",
+    "title": "Shape memory alloys actuated upper limb devices: A review",
+    "author": [
+      {
+        "given": "Q.Y.",
+        "family": "Hamid"
+      },
+      {
+        "given": "W.Z.",
+        "family": "Wan Hasan"
+      },
+      {
+        "given": "M.A.",
+        "family": "Azmah Hanim"
+      },
+      {
+        "given": "A.A.",
+        "family": "Nuraini"
+      },
+      {
+        "given": "M.N.",
+        "family": "Hamidon"
+      },
+      {
+        "given": "H.R.",
+        "family": "Ramli"
+      }
+    ],
+    "container-title": "Sensors and Actuators Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "",
+    "page": "100160",
+    "URL": "https://doi.org/10.1016/j.snr.2023.100160",
+    "DOI": "10.1016/j.snr.2023.100160"
+  },
+  {
+    "id": "o15",
+    "type": "article-journal",
+    "title": "A review of shape memory alloy research, applications and opportunities",
+    "author": [
+      {
+        "given": "Jaronie",
+        "family": "Mohd Jani"
+      },
+      {
+        "given": "Martin",
+        "family": "Leary"
+      },
+      {
+        "given": "Aleksandar",
+        "family": "Subic"
+      },
+      {
+        "given": "Mark A.",
+        "family": "Gibson"
+      }
+    ],
+    "container-title": "Materials & Design",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "56",
+    "issue": "",
+    "page": "1078-1113",
+    "URL": "https://doi.org/10.1016/j.matdes.2013.11.084",
+    "DOI": "10.1016/j.matdes.2013.11.084"
+  },
+  {
+    "id": "a02",
+    "type": "article-journal",
+    "title": "Sensory Feedback for Upper-Limb Prostheses: Opportunities and Barriers",
+    "author": [
+      {
+        "given": "Leen",
+        "family": "Jabban"
+      },
+      {
+        "given": "Sigrid",
+        "family": "Dupan"
+      },
+      {
+        "given": "Dingguo",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ben",
+        "family": "Ainsworth"
+      },
+      {
+        "given": "Kianoush",
+        "family": "Nazarpour"
+      },
+      {
+        "given": "Benjamin W.",
+        "family": "Metcalfe"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "30",
+    "issue": "",
+    "page": "738-747",
+    "URL": "https://doi.org/10.1109/tnsre.2022.3159186",
+    "DOI": "10.1109/tnsre.2022.3159186"
+  },
+  {
+    "id": "a85",
+    "type": "paper-conference",
+    "title": "Grasp Pre-shape Selection by Synthetic Training: Eye-in-hand Shared Control on the Hannes Prosthesis",
+    "author": [
+      {
+        "given": "Federico",
+        "family": "Vasile"
+      },
+      {
+        "given": "Elisa",
+        "family": "Maiettini"
+      },
+      {
+        "given": "Giulia",
+        "family": "Pasquale"
+      },
+      {
+        "given": "Astrid",
+        "family": "Florio"
+      },
+      {
+        "given": "Nicolò",
+        "family": "Boccardo"
+      },
+      {
+        "given": "Lorenzo",
+        "family": "Natale"
+      }
+    ],
+    "container-title": "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "13112-13119",
+    "URL": "https://doi.org/10.1109/iros47612.2022.9981035",
+    "DOI": "10.1109/iros47612.2022.9981035"
+  },
+  {
+    "id": "o17",
+    "type": "paper-conference",
+    "title": "The Power of the Senses: Generalizable Manipulation from Vision and Touch through Masked Multimodal Learning",
+    "author": [
+      {
+        "given": "Carmelo",
+        "family": "Sferrazza"
+      },
+      {
+        "given": "Younggyo",
+        "family": "Seo"
+      },
+      {
+        "given": "Hao",
+        "family": "Liu"
+      },
+      {
+        "given": "Youngwoon",
+        "family": "Lee"
+      },
+      {
+        "given": "Pieter",
+        "family": "Abbeel"
+      }
+    ],
+    "container-title": "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "9698-9705",
+    "URL": "https://doi.org/10.1109/iros58592.2024.10802719",
+    "DOI": "10.1109/iros58592.2024.10802719"
+  },
+  {
+    "id": "o23",
+    "type": "article-journal",
+    "title": "GelSight: High-Resolution Robot Tactile Sensors for Estimating Geometry and Force",
+    "author": [
+      {
+        "given": "Wenzhen",
+        "family": "Yuan"
+      },
+      {
+        "given": "Siyuan",
+        "family": "Dong"
+      },
+      {
+        "given": "Edward",
+        "family": "Adelson"
+      }
+    ],
+    "container-title": "Sensors",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "12",
+    "page": "E2762",
+    "URL": "https://doi.org/10.3390/s17122762",
+    "DOI": "10.3390/s17122762"
+  },
+  {
+    "id": "a70",
+    "type": "article-journal",
+    "title": "DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor With Application to In-Hand Manipulation",
+    "author": [
+      {
+        "given": "Mike",
+        "family": "Lambeta"
+      },
+      {
+        "given": "Po-Wei",
+        "family": "Chou"
+      },
+      {
+        "given": "Stephen",
+        "family": "Tian"
+      },
+      {
+        "given": "Brian",
+        "family": "Yang"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Maloon"
+      },
+      {
+        "given": "Victoria Rose",
+        "family": "Most"
+      },
+      {
+        "given": "Dave",
+        "family": "Stroud"
+      },
+      {
+        "given": "Raymond",
+        "family": "Santos"
+      },
+      {
+        "given": "Ahmad",
+        "family": "Byagowi"
+      },
+      {
+        "given": "Gregg",
+        "family": "Kammerer"
+      },
+      {
+        "given": "Dinesh",
+        "family": "Jayaraman"
+      },
+      {
+        "given": "Roberto",
+        "family": "Calandra"
+      }
+    ],
+    "container-title": "IEEE Robotics and Automation Letters",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "3",
+    "page": "3838-3845",
+    "URL": "https://doi.org/10.1109/lra.2020.2977257",
+    "DOI": "10.1109/lra.2020.2977257"
+  },
+  {
+    "id": "o16",
+    "type": "article-journal",
+    "title": "Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity",
+    "author": [
+      {
+        "given": "Qi",
+        "family": "Ye"
+      },
+      {
+        "given": "Qingtao",
+        "family": "Liu"
+      },
+      {
+        "given": "Siyun",
+        "family": "Wang"
+      },
+      {
+        "given": "Jiaying",
+        "family": "Chen"
+      },
+      {
+        "given": "Yu",
+        "family": "Cui"
+      },
+      {
+        "given": "Ke",
+        "family": "Jin"
+      },
+      {
+        "given": "Huajin",
+        "family": "Chen"
+      },
+      {
+        "given": "Xuan",
+        "family": "Cai"
+      },
+      {
+        "given": "Gaofeng",
+        "family": "Li"
+      },
+      {
+        "given": "Jiming",
+        "family": "Chen"
+      }
+    ],
+    "container-title": "Science Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "110",
+    "page": "eady2869",
+    "URL": "https://doi.org/10.1126/scirobotics.ady2869",
+    "DOI": "10.1126/scirobotics.ady2869"
+  },
+  {
+    "id": "o19",
+    "type": "paper-conference",
+    "title": "Transferable Tactile Transformers for Representation Learning Across Diverse Sensors and Tasks",
+    "author": [
+      {
+        "given": "Jialiang",
+        "family": "Zhao"
+      },
+      {
+        "given": "Yuxiang",
+        "family": "Ma"
+      },
+      {
+        "given": "Lirui",
+        "family": "Wang"
+      },
+      {
+        "given": "Edward",
+        "family": "Adelson"
+      }
+    ],
+    "container-title": "Proceedings of the 8th Conference on Robot Learning, Proceedings of Machine Learning Research",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "270",
+    "issue": "",
+    "page": "3766-3779",
+    "URL": "https://proceedings.mlr.press/v270/zhao25c.html"
+  },
+  {
+    "id": "o18",
+    "type": "paper-conference",
+    "title": "ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation",
+    "author": [
+      {
+        "given": "Liang",
+        "family": "Heng"
+      },
+      {
+        "given": "Haoran",
+        "family": "Geng"
+      },
+      {
+        "given": "Kaifeng",
+        "family": "Zhang"
+      },
+      {
+        "given": "Pieter",
+        "family": "Abbeel"
+      },
+      {
+        "given": "Jitendra",
+        "family": "Malik"
+      }
+    ],
+    "container-title": "Robotics: Science and Systems XXII",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "URL": "https://doi.org/10.15607/rss.2026.xxii.129",
+    "DOI": "10.15607/rss.2026.xxii.129"
+  },
+  {
+    "id": "a73",
+    "type": "article-journal",
+    "title": "Vibro- and Electrotactile User Feedback on Hand Opening for Myoelectric Forearm Prostheses",
+    "author": [
+      {
+        "given": "H. J. B.",
+        "family": "Witteveen"
+      },
+      {
+        "given": "E. A.",
+        "family": "Droog"
+      },
+      {
+        "given": "J. S.",
+        "family": "Rietman"
+      },
+      {
+        "given": "P. H.",
+        "family": "Veltink"
+      }
+    ],
+    "container-title": "IEEE Transactions on Biomedical Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "59",
+    "issue": "8",
+    "page": "2219-2226",
+    "URL": "https://doi.org/10.1109/tbme.2012.2200678",
+    "DOI": "10.1109/tbme.2012.2200678"
+  },
+  {
+    "id": "a74",
+    "type": "article-journal",
+    "title": "Vibrotactile grasping force and hand aperture feedback for myoelectric forearm prosthesis users",
+    "author": [
+      {
+        "given": "Heidi JB",
+        "family": "Witteveen"
+      },
+      {
+        "given": "Hans S",
+        "family": "Rietman"
+      },
+      {
+        "given": "Peter H",
+        "family": "Veltink"
+      }
+    ],
+    "container-title": "Prosthetics & Orthotics International",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "39",
+    "issue": "3",
+    "page": "204-212",
+    "URL": "https://doi.org/10.1177/0309364614522260",
+    "DOI": "10.1177/0309364614522260"
+  },
+  {
+    "id": "a77",
+    "type": "article-journal",
+    "title": "EMG Biofeedback for online predictive control of grasping force in a myoelectric prosthesis",
+    "author": [
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Kelef",
+        "family": "Somer"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Graimann"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "Journal of NeuroEngineering and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "page": "55",
+    "URL": "https://doi.org/10.1186/s12984-015-0047-z",
+    "DOI": "10.1186/s12984-015-0047-z"
+  },
+  {
+    "id": "a78",
+    "type": "article-journal",
+    "title": "Electrotactile EMG feedback improves the control of prosthesis grasping force",
+    "author": [
+      {
+        "given": "Meike A",
+        "family": "Schweisfurth"
+      },
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Florian",
+        "family": "Teich"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Graimann"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "Journal of Neural Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "5",
+    "page": "056010",
+    "URL": "https://doi.org/10.1088/1741-2560/13/5/056010",
+    "DOI": "10.1088/1741-2560/13/5/056010"
+  },
+  {
+    "id": "a79",
+    "type": "article-journal",
+    "title": "Integrated and flexible multichannel interface for electrotactile stimulation",
+    "author": [
+      {
+        "given": "Matija",
+        "family": "Štrbac"
+      },
+      {
+        "given": "Minja",
+        "family": "Belić"
+      },
+      {
+        "given": "Milica",
+        "family": "Isaković"
+      },
+      {
+        "given": "Vladimir",
+        "family": "Kojić"
+      },
+      {
+        "given": "Goran",
+        "family": "Bijelić"
+      },
+      {
+        "given": "Igor",
+        "family": "Popović"
+      },
+      {
+        "given": "Milutin",
+        "family": "Radotić"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Došen"
+      },
+      {
+        "given": "Marko",
+        "family": "Marković"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      },
+      {
+        "given": "Thierry",
+        "family": "Keller"
+      }
+    ],
+    "container-title": "Journal of Neural Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "4",
+    "page": "046014",
+    "URL": "https://doi.org/10.1088/1741-2560/13/4/046014",
+    "DOI": "10.1088/1741-2560/13/4/046014"
+  },
+  {
+    "id": "a80",
+    "type": "article-journal",
+    "title": "Multichannel Electrotactile Feedback With Spatial and Mixed Coding for Closed-Loop Control of Grasping Force in Hand Prostheses",
+    "author": [
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Matija",
+        "family": "Strbac"
+      },
+      {
+        "given": "Minja",
+        "family": "Belic"
+      },
+      {
+        "given": "Vladimir",
+        "family": "Kojic"
+      },
+      {
+        "given": "Goran",
+        "family": "Bijelic"
+      },
+      {
+        "given": "Thierry",
+        "family": "Keller"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "25",
+    "issue": "3",
+    "page": "183-195",
+    "URL": "https://doi.org/10.1109/tnsre.2016.2550864",
+    "DOI": "10.1109/tnsre.2016.2550864"
+  },
+  {
+    "id": "a18",
+    "type": "article-journal",
+    "title": "Electrotactile feedback improves performance and facilitates learning in the routine grasping task",
+    "author": [
+      {
+        "given": "Milica",
+        "family": "Isaković"
+      },
+      {
+        "given": "Minja",
+        "family": "Belić"
+      },
+      {
+        "given": "Matija",
+        "family": "Štrbac"
+      },
+      {
+        "given": "Igor",
+        "family": "Popović"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Došen"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      },
+      {
+        "given": "Thierry",
+        "family": "Keller"
+      }
+    ],
+    "container-title": "European Journal of Translational Myology",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "26",
+    "issue": "3",
+    "page": "6069",
+    "URL": "https://doi.org/10.4081/ejtm.2016.6069",
+    "DOI": "10.4081/ejtm.2016.6069"
+  },
+  {
+    "id": "a83",
+    "type": "article-journal",
+    "title": "Substitutive proprioception feedback of a prosthetic wrist by electrotactile stimulation",
+    "author": [
+      {
+        "given": "Yichen",
+        "family": "Han"
+      },
+      {
+        "given": "Yinping",
+        "family": "Lu"
+      },
+      {
+        "given": "Yufeng",
+        "family": "Zuo"
+      },
+      {
+        "given": "Hongliang",
+        "family": "Song"
+      },
+      {
+        "given": "Chih-Hong",
+        "family": "Chou"
+      },
+      {
+        "given": "Xing",
+        "family": "Wang"
+      },
+      {
+        "given": "Xiangxin",
+        "family": "Li"
+      },
+      {
+        "given": "Lei",
+        "family": "Li"
+      },
+      {
+        "given": "Chuanxin M.",
+        "family": "Niu"
+      },
+      {
+        "given": "Wensheng",
+        "family": "Hou"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "",
+    "page": "1135687",
+    "URL": "https://doi.org/10.3389/fnins.2023.1135687",
+    "DOI": "10.3389/fnins.2023.1135687"
+  },
+  {
+    "id": "a113",
+    "type": "article-journal",
+    "title": "The Impact of Size and Position of Reference Electrode on the Localization of Biphasic Electrotactile Stimulation on the Fingertips",
+    "author": [
+      {
+        "given": "Milica",
+        "family": "Isakovic"
+      },
+      {
+        "given": "Jovana",
+        "family": "Malesevic"
+      },
+      {
+        "given": "Milos",
+        "family": "Kostic"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Matija",
+        "family": "Strbac"
+      }
+    ],
+    "container-title": "IEEE Transactions on Haptics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "2",
+    "page": "255-266",
+    "URL": "https://doi.org/10.1109/toh.2022.3141187",
+    "DOI": "10.1109/toh.2022.3141187"
+  },
+  {
+    "id": "a114",
+    "type": "article-journal",
+    "title": "The Impact of Stimulation Intensity on Spatial Discrimination with Multi-Pad Finger Electrode",
+    "author": [
+      {
+        "given": "Jovana",
+        "family": "Malešević"
+      },
+      {
+        "given": "Milica",
+        "family": "Isaković"
+      },
+      {
+        "given": "Martin A.",
+        "family": "Garenfeld"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Došen"
+      },
+      {
+        "given": "Matija",
+        "family": "Štrbac"
+      }
+    ],
+    "container-title": "Applied Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "21",
+    "page": "10231",
+    "URL": "https://doi.org/10.3390/app112110231",
+    "DOI": "10.3390/app112110231"
+  },
+  {
+    "id": "a111",
+    "type": "paper-conference",
+    "title": "Design and Evaluation of Electrotactile Rendering Effects for Finger-Based Interactions in Virtual Reality",
+    "author": [
+      {
+        "given": "Sebastian",
+        "family": "Vizcay"
+      },
+      {
+        "given": "Panagiotis",
+        "family": "Kourtesis"
+      },
+      {
+        "given": "Ferran",
+        "family": "Argelaguet"
+      },
+      {
+        "given": "Claudio",
+        "family": "Pacchierotti"
+      },
+      {
+        "given": "Maud",
+        "family": "Marchal"
+      }
+    ],
+    "container-title": "Proceedings of the 28th ACM Symposium on Virtual Reality Software and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "1-11",
+    "URL": "https://doi.org/10.1145/3562939.3565634",
+    "DOI": "10.1145/3562939.3565634"
+  },
+  {
+    "id": "a112",
+    "type": "article-journal",
+    "title": "Design, evaluation and calibration of wearable electrotactile interfaces for enhancing contact information in virtual reality",
+    "author": [
+      {
+        "given": "Sebastian",
+        "family": "Vizcay"
+      },
+      {
+        "given": "Panagiotis",
+        "family": "Kourtesis"
+      },
+      {
+        "given": "Ferran",
+        "family": "Argelaguet"
+      },
+      {
+        "given": "Claudio",
+        "family": "Pacchierotti"
+      },
+      {
+        "given": "Maud",
+        "family": "Marchal"
+      }
+    ],
+    "container-title": "Computers & Graphics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "111",
+    "issue": "",
+    "page": "199-212",
+    "URL": "https://doi.org/10.1016/j.cag.2023.01.013",
+    "DOI": "10.1016/j.cag.2023.01.013"
+  },
+  {
+    "id": "a84",
+    "type": "article-journal",
+    "title": "The impact of the stimulation frequency on closed-loop control with electrotactile feedback",
+    "author": [
+      {
+        "given": "Liliana P",
+        "family": "Paredes"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Frank",
+        "family": "Rattay"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Graimann"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "Journal of NeuroEngineering and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "page": "35",
+    "URL": "https://doi.org/10.1186/s12984-015-0022-8",
+    "DOI": "10.1186/s12984-015-0022-8"
+  },
+  {
+    "id": "a89",
+    "type": "article-journal",
+    "title": "Humans can integrate feedback of discrete events in their sensorimotor control of a robotic hand",
+    "author": [
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      },
+      {
+        "given": "Jacob L.",
+        "family": "Segil"
+      },
+      {
+        "given": "Francesco",
+        "family": "Clemente"
+      },
+      {
+        "given": "Richard F.",
+        "family": "ff. Weir"
+      },
+      {
+        "given": "Benoni",
+        "family": "Edin"
+      }
+    ],
+    "container-title": "Experimental Brain Research",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "232",
+    "issue": "11",
+    "page": "3421-3429",
+    "URL": "https://doi.org/10.1007/s00221-014-4024-8",
+    "DOI": "10.1007/s00221-014-4024-8"
+  },
+  {
+    "id": "a87",
+    "type": "article-journal",
+    "title": "Non-Invasive, Temporally Discrete Feedback of Object Contact and Release Improves Grasp Control of Closed-Loop Myoelectric Transradial Prostheses",
+    "author": [
+      {
+        "given": "Francesco",
+        "family": "Clemente"
+      },
+      {
+        "given": "Marco",
+        "family": "D'Alonzo"
+      },
+      {
+        "given": "Marco",
+        "family": "Controzzi"
+      },
+      {
+        "given": "Benoni B.",
+        "family": "Edin"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "24",
+    "issue": "12",
+    "page": "1314-1322",
+    "URL": "https://doi.org/10.1109/tnsre.2015.2500586",
+    "DOI": "10.1109/tnsre.2015.2500586"
+  },
+  {
+    "id": "a88",
+    "type": "article-journal",
+    "title": "Discrete Vibro-Tactile Feedback Prevents Object Slippage in Hand Prostheses More Intuitively Than Other Modalities",
+    "author": [
+      {
+        "given": "Mohamed",
+        "family": "Aboseria"
+      },
+      {
+        "given": "Francesco",
+        "family": "Clemente"
+      },
+      {
+        "given": "Leonard F.",
+        "family": "Engels"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "26",
+    "issue": "8",
+    "page": "1577-1584",
+    "URL": "https://doi.org/10.1109/tnsre.2018.2851617",
+    "DOI": "10.1109/tnsre.2018.2851617"
+  },
+  {
+    "id": "a86",
+    "type": "paper-conference",
+    "title": "A cosmetic prosthetic digit with bioinspired embedded touch feedback",
+    "author": [
+      {
+        "given": "Diego",
+        "family": "Barone"
+      },
+      {
+        "given": "Marco",
+        "family": "D'Alonzo"
+      },
+      {
+        "given": "Marco",
+        "family": "Controzzi"
+      },
+      {
+        "given": "Francesco",
+        "family": "Clemente"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      }
+    ],
+    "container-title": "2017 International Conference on Rehabilitation Robotics (ICORR)",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "2017",
+    "issue": "",
+    "page": "1136-1141",
+    "URL": "https://doi.org/10.1109/icorr.2017.8009402",
+    "DOI": "10.1109/icorr.2017.8009402"
+  },
+  {
+    "id": "a06",
+    "type": "article-journal",
+    "title": "The neural basis of perceived intensity in natural and artificial touch",
+    "author": [
+      {
+        "given": "Emily L.",
+        "family": "Graczyk"
+      },
+      {
+        "given": "Matthew A.",
+        "family": "Schiefer"
+      },
+      {
+        "given": "Hannes P.",
+        "family": "Saal"
+      },
+      {
+        "given": "Benoit P.",
+        "family": "Delhaye"
+      },
+      {
+        "given": "Sliman J.",
+        "family": "Bensmaia"
+      },
+      {
+        "given": "Dustin J.",
+        "family": "Tyler"
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "362",
+    "page": "362ra142",
+    "URL": "https://doi.org/10.1126/scitranslmed.aaf5187",
+    "DOI": "10.1126/scitranslmed.aaf5187"
+  },
+  {
+    "id": "a07",
+    "type": "article-journal",
+    "title": "Biomimetic sensory feedback through peripheral nerve stimulation improves dexterous use of a bionic hand",
+    "author": [
+      {
+        "given": "J. A.",
+        "family": "George"
+      },
+      {
+        "given": "D. T.",
+        "family": "Kluger"
+      },
+      {
+        "given": "T. S.",
+        "family": "Davis"
+      },
+      {
+        "given": "S. M.",
+        "family": "Wendelken"
+      },
+      {
+        "given": "E. V.",
+        "family": "Okorokova"
+      },
+      {
+        "given": "Q.",
+        "family": "He"
+      },
+      {
+        "given": "C. C.",
+        "family": "Duncan"
+      },
+      {
+        "given": "D. T.",
+        "family": "Hutchinson"
+      },
+      {
+        "given": "Z. C.",
+        "family": "Thumser"
+      },
+      {
+        "given": "D. T.",
+        "family": "Beckler"
+      },
+      {
+        "given": "P. D.",
+        "family": "Marasco"
+      },
+      {
+        "given": "S. J.",
+        "family": "Bensmaia"
+      },
+      {
+        "given": "G. A.",
+        "family": "Clark"
+      }
+    ],
+    "container-title": "Science Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "32",
+    "page": "eaax2352",
+    "URL": "https://doi.org/10.1126/scirobotics.aax2352",
+    "DOI": "10.1126/scirobotics.aax2352"
+  },
+  {
+    "id": "a08",
+    "type": "article-journal",
+    "title": "Restoring the sense of touch with a prosthetic hand through a brain interface",
+    "author": [
+      {
+        "given": "Gregg A.",
+        "family": "Tabot"
+      },
+      {
+        "given": "John F.",
+        "family": "Dammann"
+      },
+      {
+        "given": "Joshua A.",
+        "family": "Berg"
+      },
+      {
+        "given": "Francesco V.",
+        "family": "Tenore"
+      },
+      {
+        "given": "Jessica L.",
+        "family": "Boback"
+      },
+      {
+        "given": "R. Jacob",
+        "family": "Vogelstein"
+      },
+      {
+        "given": "Sliman J.",
+        "family": "Bensmaia"
+      }
+    ],
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "110",
+    "issue": "45",
+    "page": "18279-18284",
+    "URL": "https://doi.org/10.1073/pnas.1221113110",
+    "DOI": "10.1073/pnas.1221113110"
+  },
+  {
+    "id": "a09",
+    "type": "article-journal",
+    "title": "A brain-computer interface that evokes tactile sensations improves robotic arm control",
+    "author": [
+      {
+        "given": "Sharlene N.",
+        "family": "Flesher"
+      },
+      {
+        "given": "John E.",
+        "family": "Downey"
+      },
+      {
+        "given": "Jeffrey M.",
+        "family": "Weiss"
+      },
+      {
+        "given": "Christopher L.",
+        "family": "Hughes"
+      },
+      {
+        "given": "Angelica J.",
+        "family": "Herrera"
+      },
+      {
+        "given": "Elizabeth C.",
+        "family": "Tyler-Kabara"
+      },
+      {
+        "given": "Michael L.",
+        "family": "Boninger"
+      },
+      {
+        "given": "Jennifer L.",
+        "family": "Collinger"
+      },
+      {
+        "given": "Robert A.",
+        "family": "Gaunt"
+      }
+    ],
+    "container-title": "Science",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "372",
+    "issue": "6544",
+    "page": "831-836",
+    "URL": "https://doi.org/10.1126/science.abd0380",
+    "DOI": "10.1126/science.abd0380"
+  },
+  {
+    "id": "a23",
+    "type": "article-journal",
+    "title": "Augmented reality improves myoelectric prosthesis training",
+    "author": [
+      {
+        "given": "Fraser",
+        "family": "Anderson"
+      },
+      {
+        "given": "Walter F.",
+        "family": "Bischof"
+      }
+    ],
+    "container-title": "International Journal on Disability and Human Development",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "3",
+    "page": "349-354",
+    "URL": "https://doi.org/10.1515/ijdhd-2014-0327",
+    "DOI": "10.1515/ijdhd-2014-0327"
+  },
+  {
+    "id": "a82",
+    "type": "paper-conference",
+    "title": "Development and Assessment of an Augmented Reality Feedback System for Prosthesis Users",
+    "author": [
+      {
+        "given": "Lincoln",
+        "family": "Inglis"
+      },
+      {
+        "given": "Dan",
+        "family": "Blustein"
+      }
+    ],
+    "container-title": "MEC24 Symposium",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "URL": "https://doi.org/10.57922/mec.2499",
+    "DOI": "10.57922/mec.2499"
+  },
+  {
+    "id": "a122",
+    "type": "article-journal",
+    "title": "Augmented reality for advanced prosthetic training in non-amputees",
+    "author": [
+      {
+        "given": "Lauren",
+        "family": "Deus"
+      },
+      {
+        "given": "Leah",
+        "family": "Wohlbach"
+      },
+      {
+        "given": "Susan E.",
+        "family": "D’Andrea"
+      }
+    ],
+    "container-title": "PLOS One",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "2",
+    "page": "e0338607",
+    "URL": "https://doi.org/10.1371/journal.pone.0338607",
+    "DOI": "10.1371/journal.pone.0338607"
+  },
+  {
+    "id": "a115",
+    "type": "article-journal",
+    "title": "Humans Can Integrate Augmented Reality Feedback in Their Sensorimotor Control of a Robotic Hand",
+    "author": [
+      {
+        "given": "Francesco",
+        "family": "Clemente"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Luca",
+        "family": "Lonini"
+      },
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      }
+    ],
+    "container-title": "IEEE Transactions on Human-Machine Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "volume": "47",
+    "issue": "4",
+    "page": "583-589",
+    "URL": "https://doi.org/10.1109/thms.2016.2611998",
+    "DOI": "10.1109/thms.2016.2611998"
+  },
+  {
+    "id": "a76",
+    "type": "article-journal",
+    "title": "Building an internal model of a myoelectric prosthesis via closed-loop control for consistent and routine grasping",
+    "author": [
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Nicola",
+        "family": "Wille"
+      },
+      {
+        "given": "Markus",
+        "family": "Henkel"
+      },
+      {
+        "given": "Mario",
+        "family": "Koppe"
+      },
+      {
+        "given": "Andrei",
+        "family": "Ninu"
+      },
+      {
+        "given": "Cornelius",
+        "family": "Frömmel"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "Experimental Brain Research",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "233",
+    "issue": "6",
+    "page": "1855-1865",
+    "URL": "https://doi.org/10.1007/s00221-015-4257-1",
+    "DOI": "10.1007/s00221-015-4257-1"
+  },
+  {
+    "id": "a16",
+    "type": "article-journal",
+    "title": "The clinical relevance of advanced artificial feedback in the control of a multi-functional myoelectric prosthesis",
+    "author": [
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Meike A.",
+        "family": "Schweisfurth"
+      },
+      {
+        "given": "Leonard F.",
+        "family": "Engels"
+      },
+      {
+        "given": "Tashina",
+        "family": "Bentz"
+      },
+      {
+        "given": "Daniela",
+        "family": "Wüstefeld"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      }
+    ],
+    "container-title": "Journal of NeuroEngineering and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "1",
+    "page": "28",
+    "URL": "https://doi.org/10.1186/s12984-018-0371-1",
+    "DOI": "10.1186/s12984-018-0371-1"
+  },
+  {
+    "id": "a15",
+    "type": "article-journal",
+    "title": "Closed-Loop Control of Grasping With a Myoelectric Hand Prosthesis: Which Are the Relevant Feedback Variables for Force Control?",
+    "author": [
+      {
+        "given": "Andrei",
+        "family": "Ninu"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Silvia",
+        "family": "Muceli"
+      },
+      {
+        "given": "Frank",
+        "family": "Rattay"
+      },
+      {
+        "given": "Hans",
+        "family": "Dietl"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "5",
+    "page": "1041-1052",
+    "URL": "https://doi.org/10.1109/tnsre.2014.2318431",
+    "DOI": "10.1109/tnsre.2014.2318431"
+  },
+  {
+    "id": "a75",
+    "type": "article-journal",
+    "title": "Sensory Feedback in Prosthetics: A Standardized Test Bench for Closed-Loop Control",
+    "author": [
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      },
+      {
+        "given": "Marko",
+        "family": "Markovic"
+      },
+      {
+        "given": "Cornelia",
+        "family": "Hartmann"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "2",
+    "page": "267-276",
+    "URL": "https://doi.org/10.1109/tnsre.2014.2371238",
+    "DOI": "10.1109/tnsre.2014.2371238"
+  },
+  {
+    "id": "a25",
+    "type": "article-journal",
+    "title": "Shared human-robot proportional control of a dexterous myoelectric prosthesis",
+    "author": [
+      {
+        "given": "Katie Z.",
+        "family": "Zhuang"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Sommer"
+      },
+      {
+        "given": "Vincent",
+        "family": "Mendez"
+      },
+      {
+        "given": "Saurav",
+        "family": "Aryan"
+      },
+      {
+        "given": "Emanuele",
+        "family": "Formento"
+      },
+      {
+        "given": "Edoardo",
+        "family": "D’Anna"
+      },
+      {
+        "given": "Fiorenzo",
+        "family": "Artoni"
+      },
+      {
+        "given": "Francesco",
+        "family": "Petrini"
+      },
+      {
+        "given": "Giuseppe",
+        "family": "Granata"
+      },
+      {
+        "given": "Giovanni",
+        "family": "Cannaviello"
+      },
+      {
+        "given": "Wassim",
+        "family": "Raffoul"
+      },
+      {
+        "given": "Aude",
+        "family": "Billard"
+      },
+      {
+        "given": "Silvestro",
+        "family": "Micera"
+      }
+    ],
+    "container-title": "Nature Machine Intelligence",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "9",
+    "page": "400-411",
+    "URL": "https://doi.org/10.1038/s42256-019-0093-5",
+    "DOI": "10.1038/s42256-019-0093-5"
+  },
+  {
+    "id": "a81",
+    "type": "article-journal",
+    "title": "A Review of Sensory Feedback in Upper-Limb Prostheses From the Perspective of Human Motor Control",
+    "author": [
+      {
+        "given": "Jonathon W.",
+        "family": "Sensinger"
+      },
+      {
+        "given": "Strahinja",
+        "family": "Dosen"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "",
+    "page": "345",
+    "URL": "https://doi.org/10.3389/fnins.2020.00345",
+    "DOI": "10.3389/fnins.2020.00345"
+  },
+  {
+    "id": "o34",
+    "type": "article-journal",
+    "title": "A new strategy for multifunction myoelectric control",
+    "author": [
+      {
+        "given": "B.",
+        "family": "Hudgins"
+      },
+      {
+        "given": "P.",
+        "family": "Parker"
+      },
+      {
+        "given": "R.N.",
+        "family": "Scott"
+      }
+    ],
+    "container-title": "IEEE Transactions on Biomedical Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          1993
+        ]
+      ]
+    },
+    "volume": "40",
+    "issue": "1",
+    "page": "82-94",
+    "URL": "https://doi.org/10.1109/10.204774",
+    "DOI": "10.1109/10.204774"
+  },
+  {
+    "id": "o35",
+    "type": "article-journal",
+    "title": "A robust, real-time control scheme for multifunction myoelectric control",
+    "author": [
+      {
+        "given": "K.",
+        "family": "Englehart"
+      },
+      {
+        "given": "B.",
+        "family": "Hudgins"
+      }
+    ],
+    "container-title": "IEEE Transactions on Biomedical Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "volume": "50",
+    "issue": "7",
+    "page": "848-854",
+    "URL": "https://doi.org/10.1109/tbme.2003.813539",
+    "DOI": "10.1109/tbme.2003.813539"
+  },
+  {
+    "id": "o40",
+    "type": "article-journal",
+    "title": "Feature reduction and selection for EMG signal classification",
+    "author": [
+      {
+        "given": "Angkoon",
+        "family": "Phinyomark"
+      },
+      {
+        "given": "Pornchai",
+        "family": "Phukpattaranont"
+      },
+      {
+        "given": "Chusak",
+        "family": "Limsakul"
+      }
+    ],
+    "container-title": "Expert Systems with Applications",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "39",
+    "issue": "8",
+    "page": "7420-7431",
+    "URL": "https://doi.org/10.1016/j.eswa.2012.01.102",
+    "DOI": "10.1016/j.eswa.2012.01.102"
+  },
+  {
+    "id": "o42",
+    "type": "article-journal",
+    "title": "Myoelectric control of prosthetic hands: state-of-the-art review",
+    "author": [
+      {
+        "given": "Purushothaman",
+        "family": "Geethanjali"
+      }
+    ],
+    "container-title": "Medical Devices: Evidence and Research",
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "",
+    "page": "247-255",
+    "URL": "https://doi.org/10.2147/mder.s91102",
+    "DOI": "10.2147/mder.s91102"
+  },
+  {
+    "id": "o33",
+    "type": "article-journal",
+    "title": "A feature-free deep learning approach for midair hand gesture recognition from surface electromyogram (sEMG) data",
+    "author": [
+      {
+        "given": "YASIR",
+        "family": "ALTAF"
+      },
+      {
+        "given": "ABDUL",
+        "family": "WAHID"
+      },
+      {
+        "given": "MUDASIR MANZOOR",
+        "family": "KIRMANI"
+      }
+    ],
+    "container-title": "Turkish Journal of Electrical Engineering and Computer Sciences",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "33",
+    "issue": "6",
+    "page": "688-705",
+    "URL": "https://doi.org/10.55730/1300-0632.4152",
+    "DOI": "10.55730/1300-0632.4152"
+  },
+  {
+    "id": "o41",
+    "type": "article-journal",
+    "title": "Surface EMG in advanced hand prosthetics",
+    "author": [
+      {
+        "given": "Claudio",
+        "family": "Castellini"
+      },
+      {
+        "given": "Patrick",
+        "family": "van der Smagt"
+      }
+    ],
+    "container-title": "Biological Cybernetics",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "100",
+    "issue": "1",
+    "page": "35-47",
+    "URL": "https://doi.org/10.1007/s00422-008-0278-1",
+    "DOI": "10.1007/s00422-008-0278-1"
+  },
+  {
+    "id": "o31",
+    "type": "article-journal",
+    "title": "A Novel TCN-LSTM Hybrid Model for sEMG-Based Continuous Estimation of Wrist Joint Angles",
+    "author": [
+      {
+        "given": "Jiale",
+        "family": "Du"
+      },
+      {
+        "given": "Zunyi",
+        "family": "Liu"
+      },
+      {
+        "given": "Wenyuan",
+        "family": "Dong"
+      },
+      {
+        "given": "Weifeng",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhonghua",
+        "family": "Miao"
+      }
+    ],
+    "container-title": "Sensors",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "24",
+    "issue": "17",
+    "page": "5631",
+    "URL": "https://doi.org/10.3390/s24175631",
+    "DOI": "10.3390/s24175631"
+  },
+  {
+    "id": "o29",
+    "type": "article-journal",
+    "title": "Proportional and Simultaneous Real-Time Control of the Full Human Hand From High-Density Electromyography",
+    "author": [
+      {
+        "given": "Raul C.",
+        "family": "Sîmpetru"
+      },
+      {
+        "given": "Michael",
+        "family": "März"
+      },
+      {
+        "given": "Alessandro",
+        "family": "Del Vecchio"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "31",
+    "issue": "",
+    "page": "3118-3131",
+    "URL": "https://doi.org/10.1109/tnsre.2023.3295060",
+    "DOI": "10.1109/tnsre.2023.3295060"
+  },
+  {
+    "id": "o30",
+    "type": "article-journal",
+    "title": "Simultaneous and proportional control of wrist and hand movements by decoding motor unit discharges in real time",
+    "author": [
+      {
+        "given": "Chen",
+        "family": "Chen"
+      },
+      {
+        "given": "Yang",
+        "family": "Yu"
+      },
+      {
+        "given": "Xinjun",
+        "family": "Sheng"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      },
+      {
+        "given": "Xiangyang",
+        "family": "Zhu"
+      }
+    ],
+    "container-title": "Journal of Neural Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "5",
+    "page": "056010",
+    "URL": "https://doi.org/10.1088/1741-2552/abf186",
+    "DOI": "10.1088/1741-2552/abf186"
+  },
+  {
+    "id": "o37",
+    "type": "article-journal",
+    "title": "The Extraction of Neural Information from the Surface EMG for the Control of Upper-Limb Prostheses: Emerging Avenues and Challenges",
+    "author": [
+      {
+        "given": "Dario",
+        "family": "Farina"
+      },
+      {
+        "given": "Ning",
+        "family": "Jiang"
+      },
+      {
+        "given": "Hubertus",
+        "family": "Rehbaum"
+      },
+      {
+        "given": "Ales",
+        "family": "Holobar"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Graimann"
+      },
+      {
+        "given": "Hans",
+        "family": "Dietl"
+      },
+      {
+        "given": "Oskar C.",
+        "family": "Aszmann"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "4",
+    "page": "797-809",
+    "URL": "https://doi.org/10.1109/tnsre.2014.2305111",
+    "DOI": "10.1109/tnsre.2014.2305111"
+  },
+  {
+    "id": "o38",
+    "type": "article-journal",
+    "title": "Characterization of a Benchmark Database for Myoelectric Movement Classification",
+    "author": [
+      {
+        "given": "Manfredo",
+        "family": "Atzori"
+      },
+      {
+        "given": "Arjan",
+        "family": "Gijsberts"
+      },
+      {
+        "given": "Ilja",
+        "family": "Kuzborskij"
+      },
+      {
+        "given": "Simone",
+        "family": "Elsig"
+      },
+      {
+        "given": "Anne-Gabrielle",
+        "family": "Mittaz Hager"
+      },
+      {
+        "given": "Olivier",
+        "family": "Deriaz"
+      },
+      {
+        "given": "Claudio",
+        "family": "Castellini"
+      },
+      {
+        "given": "Henning",
+        "family": "Muller"
+      },
+      {
+        "given": "Barbara",
+        "family": "Caputo"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "1",
+    "page": "73-83",
+    "URL": "https://doi.org/10.1109/tnsre.2014.2328495",
+    "DOI": "10.1109/tnsre.2014.2328495"
+  },
+  {
+    "id": "o39",
+    "type": "paper-conference",
+    "title": "Building the Ninapro database: A resource for the biorobotics community",
+    "author": [
+      {
+        "given": "Manfredo",
+        "family": "Atzori"
+      },
+      {
+        "given": "Arjan",
+        "family": "Gijsberts"
+      },
+      {
+        "given": "Simone",
+        "family": "Heynen"
+      },
+      {
+        "given": "Anne-Gabrielle Mittaz",
+        "family": "Hager"
+      },
+      {
+        "given": "Olivier",
+        "family": "Deriaz"
+      },
+      {
+        "given": "Patrick",
+        "family": "van der Smagt"
+      },
+      {
+        "given": "Claudio",
+        "family": "Castellini"
+      },
+      {
+        "given": "Barbara",
+        "family": "Caputo"
+      },
+      {
+        "given": "Henning",
+        "family": "Muller"
+      }
+    ],
+    "container-title": "2012 4th IEEE RAS & EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob)",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "1258-1265",
+    "URL": "https://doi.org/10.1109/biorob.2012.6290287",
+    "DOI": "10.1109/biorob.2012.6290287"
+  },
+  {
+    "id": "a41",
+    "type": "paper-conference",
+    "title": "Long term stability of surface EMG pattern classification for prosthetic control",
+    "author": [
+      {
+        "given": "Sebastian",
+        "family": "Amsuss"
+      },
+      {
+        "given": "Liliana P.",
+        "family": "Paredes"
+      },
+      {
+        "given": "Nina",
+        "family": "Rudigkeit"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Graimann"
+      },
+      {
+        "given": "Michael J.",
+        "family": "Herrmann"
+      },
+      {
+        "given": "Dario",
+        "family": "Farina"
+      }
+    ],
+    "container-title": "2013 35th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "2013",
+    "issue": "",
+    "page": "3622-3625",
+    "URL": "https://doi.org/10.1109/embc.2013.6610327",
+    "DOI": "10.1109/embc.2013.6610327"
+  },
+  {
+    "id": "a103",
+    "type": "article-journal",
+    "title": "Multiday Evaluation of Techniques for EMG-Based Classification of Hand Motions",
+    "author": [
+      {
+        "given": "Asim",
+        "family": "Waris"
+      },
+      {
+        "given": "Imran K.",
+        "family": "Niazi"
+      },
+      {
+        "given": "Mohsin",
+        "family": "Jamil"
+      },
+      {
+        "given": "Kevin",
+        "family": "Englehart"
+      },
+      {
+        "given": "Winnie",
+        "family": "Jensen"
+      },
+      {
+        "given": "Ernest Nlandu",
+        "family": "Kamavuako"
+      }
+    ],
+    "container-title": "IEEE Journal of Biomedical and Health Informatics",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "23",
+    "issue": "4",
+    "page": "1526-1534",
+    "URL": "https://doi.org/10.1109/jbhi.2018.2864335",
+    "DOI": "10.1109/jbhi.2018.2864335"
+  },
+  {
+    "id": "a43",
+    "type": "article-journal",
+    "title": "Adaptive Pattern Recognition of Myoelectric Signals: Exploration of Conceptual Framework and Practical Algorithms",
+    "author": [
+      {
+        "given": "Jonathon W.",
+        "family": "Sensinger"
+      },
+      {
+        "given": "Blair A.",
+        "family": "Lock"
+      },
+      {
+        "given": "Todd A.",
+        "family": "Kuiken"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2009
+        ]
+      ]
+    },
+    "volume": "17",
+    "issue": "3",
+    "page": "270-278",
+    "URL": "https://doi.org/10.1109/tnsre.2009.2023282",
+    "DOI": "10.1109/tnsre.2009.2023282"
+  },
+  {
+    "id": "o32",
+    "type": "article-journal",
+    "title": "Reducing user training burden for myoelectric prosthetic hand control with CNN-LDA temporal-spectral transfer learning",
+    "author": [
+      {
+        "given": "Hongquan",
+        "family": "Le"
+      },
+      {
+        "given": "Marc",
+        "family": "in het Panhuis"
+      },
+      {
+        "given": "Gursel",
+        "family": "Alici"
+      }
+    ],
+    "container-title": "Biomimetic Intelligence and Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "100291",
+    "URL": "https://doi.org/10.1016/j.birob.2026.100291",
+    "DOI": "10.1016/j.birob.2026.100291"
+  },
+  {
+    "id": "a38",
+    "type": "article-journal",
+    "title": "Real-Time and Offline Evaluation of Myoelectric Pattern Recognition for the Decoding of Hand Movements",
+    "author": [
+      {
+        "given": "Sara",
+        "family": "Abbaspour"
+      },
+      {
+        "given": "Autumn",
+        "family": "Naber"
+      },
+      {
+        "given": "Max",
+        "family": "Ortiz-Catalan"
+      },
+      {
+        "given": "Hamid",
+        "family": "GholamHosseini"
+      },
+      {
+        "given": "Maria",
+        "family": "Lindén"
+      }
+    ],
+    "container-title": "Sensors",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "21",
+    "issue": "16",
+    "page": "5677",
+    "URL": "https://doi.org/10.3390/s21165677",
+    "DOI": "10.3390/s21165677"
+  },
+  {
+    "id": "a108",
+    "type": "article-journal",
+    "title": "Offline Evaluation Matters: Investigation of the Influence of Offline Performance on Real-Time Operation of Electromyography-Based Neural-Machine Interfaces",
+    "author": [
+      {
+        "given": "Robert M.",
+        "family": "Hinson"
+      },
+      {
+        "given": "Joseph",
+        "family": "Berman"
+      },
+      {
+        "given": "William",
+        "family": "Filer"
+      },
+      {
+        "given": "Derek",
+        "family": "Kamper"
+      },
+      {
+        "given": "Xiaogang",
+        "family": "Hu"
+      },
+      {
+        "given": "He",
+        "family": "Huang"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "31",
+    "issue": "",
+    "page": "680-689",
+    "URL": "https://doi.org/10.1109/tnsre.2022.3226229",
+    "DOI": "10.1109/tnsre.2022.3226229"
+  },
+  {
+    "id": "a110",
+    "type": "article-journal",
+    "title": "Offline Evaluation Matters: Investigation of the Influence of Offline Performance of EMG-Based Neural-Machine Interfaces on User Adaptation, Cognitive Load, and Physical Efforts in a Real-Time Application",
+    "author": [
+      {
+        "given": "Robert M.",
+        "family": "Hinson"
+      },
+      {
+        "given": "Joseph",
+        "family": "Berman"
+      },
+      {
+        "given": "I-Chieh",
+        "family": "Lee"
+      },
+      {
+        "given": "William G.",
+        "family": "Filer"
+      },
+      {
+        "given": "He",
+        "family": "Huang"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "31",
+    "issue": "",
+    "page": "3055-3063",
+    "URL": "https://doi.org/10.1109/tnsre.2023.3297448",
+    "DOI": "10.1109/tnsre.2023.3297448"
+  },
+  {
+    "id": "a47",
+    "type": "article-journal",
+    "title": "Big data in myoelectric control: large multi-user models enable robust zero-shot EMG-based discrete gesture recognition",
+    "author": [
+      {
+        "given": "Ethan",
+        "family": "Eddy"
+      },
+      {
+        "given": "Evan",
+        "family": "Campbell"
+      },
+      {
+        "given": "Scott",
+        "family": "Bateman"
+      },
+      {
+        "given": "Erik",
+        "family": "Scheme"
+      }
+    ],
+    "container-title": "Frontiers in Bioengineering and Biotechnology",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "",
+    "page": "1463377",
+    "URL": "https://doi.org/10.3389/fbioe.2024.1463377",
+    "DOI": "10.3389/fbioe.2024.1463377"
+  },
+  {
+    "id": "a48",
+    "type": "article-journal",
+    "title": "A generic non-invasive neuromotor interface for human-computer interaction",
+    "author": [
+      {
+        "given": "Patrick",
+        "family": "Kaifosh"
+      },
+      {
+        "given": "Thomas R.",
+        "family": "Reardon"
+      },
+      {
+        "literal": "CTRL-labs at Reality Labs"
+      },
+      {
+        "given": "Brian D.",
+        "family": "Allen"
+      },
+      {
+        "given": "Chris",
+        "family": "Anderson"
+      },
+      {
+        "given": "Sacha",
+        "family": "Arnoud"
+      },
+      {
+        "given": "Rahul",
+        "family": "Arora"
+      },
+      {
+        "given": "Mridu",
+        "family": "Atray"
+      },
+      {
+        "given": "Lana",
+        "family": "Awad"
+      },
+      {
+        "given": "Francisco",
+        "family": "Ayerbe"
+      },
+      {
+        "given": "Christopher",
+        "family": "Baker"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Baker"
+      },
+      {
+        "given": "Alexandre",
+        "family": "Barachant"
+      },
+      {
+        "given": "Philip",
+        "family": "Bard"
+      },
+      {
+        "given": "Wilman Pimentel",
+        "family": "Beltran"
+      },
+      {
+        "given": "Adam",
+        "family": "Berenzweig"
+      },
+      {
+        "given": "Rohin",
+        "family": "Bhasin"
+      },
+      {
+        "given": "Joe",
+        "family": "Bienkowski"
+      },
+      {
+        "given": "Sean",
+        "family": "Bittner"
+      },
+      {
+        "given": "Luke",
+        "family": "Boegner"
+      },
+      {
+        "given": "Anu",
+        "family": "Bolarinwa"
+      },
+      {
+        "given": "Don",
+        "family": "Bosley"
+      },
+      {
+        "given": "Matthew",
+        "family": "Bracaglia"
+      },
+      {
+        "given": "Mario",
+        "family": "Bräcklein"
+      },
+      {
+        "given": "Maclyn",
+        "family": "Brandwein"
+      },
+      {
+        "given": "Joe",
+        "family": "Bravate"
+      },
+      {
+        "given": "Matt",
+        "family": "Butler"
+      },
+      {
+        "given": "Adam J.",
+        "family": "Calhoun"
+      },
+      {
+        "given": "Chia-Jung",
+        "family": "Chang"
+      },
+      {
+        "given": "Daniel",
+        "family": "Chenet"
+      },
+      {
+        "given": "Joshua",
+        "family": "Chester"
+      },
+      {
+        "given": "Rudi",
+        "family": "Chiarito"
+      },
+      {
+        "given": "Rohan",
+        "family": "Chitnis"
+      },
+      {
+        "given": "John",
+        "family": "Choi"
+      },
+      {
+        "given": "Won",
+        "family": "Chun"
+      },
+      {
+        "given": "Jeremiah",
+        "family": "Chung"
+      },
+      {
+        "given": "James",
+        "family": "Connors"
+      },
+      {
+        "given": "Jota",
+        "family": "Costa"
+      },
+      {
+        "given": "Mark",
+        "family": "Cramer"
+      },
+      {
+        "given": "Raven",
+        "family": "Cunningham"
+      },
+      {
+        "given": "William F.",
+        "family": "Cusack"
+      },
+      {
+        "given": "Nathan",
+        "family": "Danielson"
+      },
+      {
+        "given": "Thomas J.",
+        "family": "Davidson"
+      },
+      {
+        "given": "Bruno",
+        "family": "De Araujo"
+      },
+      {
+        "given": "Bob",
+        "family": "DiMaiolo"
+      },
+      {
+        "given": "Scott",
+        "family": "Draves"
+      },
+      {
+        "given": "Alan",
+        "family": "Du"
+      },
+      {
+        "given": "Zaina",
+        "family": "Edelson"
+      },
+      {
+        "given": "Phina",
+        "family": "Enemuo"
+      },
+      {
+        "given": "Mina",
+        "family": "Fahmi"
+      },
+      {
+        "given": "Nariman",
+        "family": "Farsad"
+      },
+      {
+        "given": "Ali",
+        "family": "Farshchian"
+      },
+      {
+        "given": "Randy",
+        "family": "Feliz"
+      },
+      {
+        "given": "Jake",
+        "family": "Fine"
+      },
+      {
+        "given": "Emanuele",
+        "family": "Formento"
+      },
+      {
+        "given": "Dustin",
+        "family": "Freeman"
+      },
+      {
+        "given": "Jianing",
+        "family": "Fu"
+      },
+      {
+        "given": "Jean-Christophe",
+        "family": "Gagnon-Audet"
+      },
+      {
+        "given": "Rupesh",
+        "family": "Gajurel"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Gamutan"
+      },
+      {
+        "given": "Sida",
+        "family": "Gao"
+      },
+      {
+        "given": "Jonateal",
+        "family": "Garcia"
+      },
+      {
+        "given": "Nathalie Therese Helene",
+        "family": "Gayraud"
+      },
+      {
+        "given": "Minha",
+        "family": "Ghani"
+      },
+      {
+        "given": "Sayan",
+        "family": "Ghosh"
+      },
+      {
+        "given": "Vickram",
+        "family": "Gidwani"
+      },
+      {
+        "given": "Danny",
+        "family": "Giebisch"
+      },
+      {
+        "given": "Greg",
+        "family": "Gimler"
+      },
+      {
+        "given": "Alexandre",
+        "family": "Gramfort"
+      },
+      {
+        "given": "Lauren",
+        "family": "Grosberg"
+      },
+      {
+        "given": "Bryn",
+        "family": "Gunther"
+      },
+      {
+        "given": "Ning",
+        "family": "Guo"
+      },
+      {
+        "given": "Chetan",
+        "family": "Gupta"
+      },
+      {
+        "given": "Sinem Guven",
+        "family": "Kaya"
+      },
+      {
+        "given": "Austin",
+        "family": "Ha"
+      },
+      {
+        "given": "Katarina",
+        "family": "Hadjer"
+      },
+      {
+        "given": "Carlos Xavier",
+        "family": "Hernández"
+      },
+      {
+        "given": "Stav",
+        "family": "Hertz"
+      },
+      {
+        "given": "Carl",
+        "family": "Hewitt"
+      },
+      {
+        "given": "Daniel N.",
+        "family": "Hill"
+      },
+      {
+        "given": "Kirak",
+        "family": "Hong"
+      },
+      {
+        "given": "Lillian",
+        "family": "Hong"
+      },
+      {
+        "given": "Helen",
+        "family": "Hou"
+      },
+      {
+        "given": "Stepan",
+        "family": "Hruda"
+      },
+      {
+        "given": "Alex",
+        "family": "Hsieh"
+      },
+      {
+        "given": "Vivian",
+        "family": "Hsiung"
+      },
+      {
+        "given": "Rongqing",
+        "family": "Huang"
+      },
+      {
+        "given": "Yue",
+        "family": "Hui"
+      },
+      {
+        "given": "Hazel",
+        "family": "Hulet"
+      },
+      {
+        "given": "Shaker",
+        "family": "Islam"
+      },
+      {
+        "given": "Vinay",
+        "family": "Jayaram"
+      },
+      {
+        "given": "Connie",
+        "family": "Jiang"
+      },
+      {
+        "given": "Xiaodong",
+        "family": "Jiang"
+      },
+      {
+        "given": "Brooke",
+        "family": "Juarez"
+      },
+      {
+        "given": "James Jaeyoon",
+        "family": "Jun"
+      },
+      {
+        "given": "Na Young",
+        "family": "Jun"
+      },
+      {
+        "given": "Nirag",
+        "family": "Kadakia"
+      },
+      {
+        "given": "Nishant",
+        "family": "Kakar"
+      },
+      {
+        "given": "Ajay",
+        "family": "Kamdar"
+      },
+      {
+        "given": "Ta-Chu",
+        "family": "Kao"
+      },
+      {
+        "given": "Steven",
+        "family": "Kober"
+      },
+      {
+        "given": "TW",
+        "family": "Koh"
+      },
+      {
+        "given": "Christina Shabu",
+        "family": "Koshy"
+      },
+      {
+        "given": "Andrzej",
+        "family": "Lawn"
+      },
+      {
+        "given": "Claire",
+        "family": "Lee"
+      },
+      {
+        "given": "Jennifer",
+        "family": "Lee"
+      },
+      {
+        "given": "JinHyung",
+        "family": "Lee"
+      },
+      {
+        "given": "Juheui Amy",
+        "family": "Lee"
+      },
+      {
+        "given": "Tiffanie",
+        "family": "Li"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Liao"
+      },
+      {
+        "given": "Yingru",
+        "family": "Liu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Liu"
+      },
+      {
+        "given": "Saar",
+        "family": "Lively"
+      },
+      {
+        "given": "Kati",
+        "family": "London"
+      },
+      {
+        "given": "Roddy",
+        "family": "Louie"
+      },
+      {
+        "given": "Francisco",
+        "family": "Luongo"
+      },
+      {
+        "given": "Attila",
+        "family": "Maczak"
+      },
+      {
+        "given": "Niru",
+        "family": "Maheswaranathan"
+      },
+      {
+        "given": "Michael",
+        "family": "Mandel"
+      },
+      {
+        "given": "Jesse",
+        "family": "Marshall"
+      },
+      {
+        "given": "Najja",
+        "family": "Marshall"
+      },
+      {
+        "given": "Mirek",
+        "family": "Martincik"
+      },
+      {
+        "given": "Nicolas Yvan",
+        "family": "Masse"
+      },
+      {
+        "given": "Stephen",
+        "family": "McAnearney"
+      },
+      {
+        "given": "Ashley",
+        "family": "McHugh"
+      },
+      {
+        "given": "Jorge Aurelio",
+        "family": "Menendez"
+      },
+      {
+        "given": "Josh",
+        "family": "Merel"
+      },
+      {
+        "given": "David",
+        "family": "Miller"
+      },
+      {
+        "given": "Ilya",
+        "family": "Milyavskiy"
+      },
+      {
+        "given": "Ricardo Pio",
+        "family": "Monti"
+      },
+      {
+        "given": "Sean",
+        "family": "Moore"
+      },
+      {
+        "given": "Yonathan",
+        "family": "Morin"
+      },
+      {
+        "given": "Brock",
+        "family": "Morrell"
+      },
+      {
+        "given": "Dano",
+        "family": "Morrison"
+      },
+      {
+        "given": "Anthony",
+        "family": "Moschella"
+      },
+      {
+        "given": "Suman",
+        "family": "Mulumudi"
+      },
+      {
+        "given": "Conner",
+        "family": "Muth"
+      },
+      {
+        "given": "Krunal",
+        "family": "Naik"
+      },
+      {
+        "given": "Norris",
+        "family": "Nakagaki"
+      },
+      {
+        "given": "Ajay",
+        "family": "Nathan"
+      },
+      {
+        "given": "Romario",
+        "family": "Nelson"
+      },
+      {
+        "given": "Jimson",
+        "family": "Ngeo"
+      },
+      {
+        "given": "Keven",
+        "family": "Nguyen"
+      },
+      {
+        "given": "Luke",
+        "family": "O’Connor"
+      },
+      {
+        "given": "Shay",
+        "family": "Ohayon"
+      },
+      {
+        "given": "Garrick",
+        "family": "Orchard"
+      },
+      {
+        "given": "Chris",
+        "family": "Osborn"
+      },
+      {
+        "given": "Timothy M.",
+        "family": "Otchy"
+      },
+      {
+        "given": "Emmanuella",
+        "family": "Owolabi"
+      },
+      {
+        "given": "Adam M.",
+        "family": "Packer"
+      },
+      {
+        "given": "Tejaswy",
+        "family": "Pailla"
+      },
+      {
+        "given": "Julia",
+        "family": "Paredes"
+      },
+      {
+        "given": "Sean",
+        "family": "Parker"
+      },
+      {
+        "given": "Diogo",
+        "family": "Peixoto"
+      },
+      {
+        "given": "Matias",
+        "family": "Perez"
+      },
+      {
+        "given": "Zavion",
+        "family": "Perez"
+      },
+      {
+        "given": "Adrien",
+        "family": "Piérard"
+      },
+      {
+        "given": "Stephen M.",
+        "family": "Plaza"
+      },
+      {
+        "given": "Natalie",
+        "family": "Plotkin"
+      },
+      {
+        "given": "Eftychios",
+        "family": "Pnevmatikakis"
+      },
+      {
+        "given": "Brandon",
+        "family": "Pool"
+      },
+      {
+        "given": "Shanil",
+        "family": "Puri"
+      },
+      {
+        "given": "Sunaina",
+        "family": "Rajani"
+      },
+      {
+        "given": "Jose Ramirez",
+        "family": "Fuentes"
+      },
+      {
+        "given": "Julian Ramos",
+        "family": "Rojas"
+      },
+      {
+        "given": "Tanvi",
+        "family": "Ranjan"
+      },
+      {
+        "given": "Devin",
+        "family": "Reardon"
+      },
+      {
+        "given": "Jonathan",
+        "family": "Reid"
+      },
+      {
+        "given": "Jason",
+        "family": "Reisman"
+      },
+      {
+        "given": "Lain Warawao Nemo Mora y",
+        "family": "Rivera"
+      },
+      {
+        "given": "Sebi",
+        "family": "Rolotti"
+      },
+      {
+        "given": "Andrew",
+        "family": "Rosenkranz"
+      },
+      {
+        "given": "Ian",
+        "family": "Roth"
+      },
+      {
+        "given": "Likhon",
+        "family": "Roy"
+      },
+      {
+        "given": "Ran",
+        "family": "Rubin"
+      },
+      {
+        "given": "Alexander",
+        "family": "Rudnicki"
+      },
+      {
+        "given": "Sam",
+        "family": "Russell"
+      },
+      {
+        "given": "Abby",
+        "family": "Russo"
+      },
+      {
+        "given": "James",
+        "family": "Sacra"
+      },
+      {
+        "given": "Amir",
+        "family": "Sadoughi"
+      },
+      {
+        "given": "Roxanna",
+        "family": "Salim"
+      },
+      {
+        "given": "Aichatou",
+        "family": "Savane"
+      },
+      {
+        "given": "Collin",
+        "family": "Schlager"
+      },
+      {
+        "given": "David",
+        "family": "Schwab"
+      },
+      {
+        "given": "Jeffrey",
+        "family": "Seely"
+      },
+      {
+        "given": "Mike",
+        "family": "Seltzer"
+      },
+      {
+        "given": "Nurettin Dorukhan",
+        "family": "Sergin"
+      },
+      {
+        "given": "Ami",
+        "family": "Shah"
+      },
+      {
+        "given": "Anish",
+        "family": "Shah"
+      },
+      {
+        "given": "Philip",
+        "family": "Shamash"
+      },
+      {
+        "given": "Vandita",
+        "family": "Sharma"
+      },
+      {
+        "given": "Stephie",
+        "family": "Shen"
+      },
+      {
+        "given": "Kevin",
+        "family": "Shi"
+      },
+      {
+        "given": "Olivia",
+        "family": "Shiah"
+      },
+      {
+        "given": "Yasmin",
+        "family": "Siahpoosh"
+      },
+      {
+        "given": "Noor",
+        "family": "Siddiqi"
+      },
+      {
+        "given": "Jeremy",
+        "family": "Simpson"
+      },
+      {
+        "given": "Gagandip",
+        "family": "Singh"
+      },
+      {
+        "given": "Viswanath",
+        "family": "Sivakumar"
+      },
+      {
+        "given": "Jeff",
+        "family": "Smith"
+      },
+      {
+        "given": "Seyyid Emre",
+        "family": "Sofuoglu"
+      },
+      {
+        "given": "Ivy Jiyoung",
+        "family": "Song"
+      },
+      {
+        "given": "Morgan",
+        "family": "Springer"
+      },
+      {
+        "given": "Adrian",
+        "family": "Spurr"
+      },
+      {
+        "given": "Fabio",
+        "family": "Stefanini"
+      },
+      {
+        "given": "Connor",
+        "family": "Stout"
+      },
+      {
+        "given": "Emanuel",
+        "family": "Strauss"
+      },
+      {
+        "given": "Swetha",
+        "family": "Suresh"
+      },
+      {
+        "given": "Ananya",
+        "family": "Suri"
+      },
+      {
+        "given": "David",
+        "family": "Sussillo"
+      },
+      {
+        "given": "Ziyi",
+        "family": "Tang"
+      },
+      {
+        "given": "Vikram",
+        "family": "Tank"
+      },
+      {
+        "given": "Jesslyn",
+        "family": "Tannady"
+      },
+      {
+        "given": "Aliqyan",
+        "family": "Tapia"
+      },
+      {
+        "given": "Tugce",
+        "family": "Tasci"
+      },
+      {
+        "given": "Tiberiu",
+        "family": "Tesileanu"
+      },
+      {
+        "given": "Aman",
+        "family": "Tiwari"
+      },
+      {
+        "given": "Anoushka",
+        "family": "Tiwari"
+      },
+      {
+        "given": "Calvin",
+        "family": "Tong"
+      },
+      {
+        "given": "Blizelle",
+        "family": "Tormis"
+      },
+      {
+        "given": "Julia",
+        "family": "Trabulsi"
+      },
+      {
+        "given": "Migmar",
+        "family": "Tsering"
+      },
+      {
+        "given": "Kyle",
+        "family": "Urquhart"
+      },
+      {
+        "given": "Peter",
+        "family": "Walkington"
+      },
+      {
+        "given": "Megan",
+        "family": "Wang"
+      },
+      {
+        "given": "Renxiong",
+        "family": "Wang"
+      },
+      {
+        "given": "Zhuo",
+        "family": "Wang"
+      },
+      {
+        "given": "Christy",
+        "family": "Warden"
+      },
+      {
+        "given": "Richard",
+        "family": "Warren"
+      },
+      {
+        "given": "Claire L.",
+        "family": "Warriner"
+      },
+      {
+        "given": "Ron J.",
+        "family": "Weiss"
+      },
+      {
+        "given": "Daniel Z.",
+        "family": "Wetmore"
+      },
+      {
+        "given": "Ezri",
+        "family": "White"
+      },
+      {
+        "given": "Christopher",
+        "family": "Wiebe"
+      },
+      {
+        "given": "Steve",
+        "family": "Williams"
+      },
+      {
+        "given": "Yuguan",
+        "family": "Xing"
+      },
+      {
+        "given": "Chris",
+        "family": "Ye"
+      },
+      {
+        "given": "Akshay",
+        "family": "Yembarwar"
+      },
+      {
+        "given": "Shuibenyang",
+        "family": "Yuan"
+      },
+      {
+        "given": "Michael",
+        "family": "Zawadzki"
+      },
+      {
+        "given": "Mingrui",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiesi",
+        "family": "Zhao"
+      },
+      {
+        "given": "Kevin",
+        "family": "Zheng"
+      },
+      {
+        "given": "Joseph",
+        "family": "Zhong"
+      },
+      {
+        "given": "Lei",
+        "family": "Zhou"
+      },
+      {
+        "given": "Danny",
+        "family": "Zlobinsky"
+      }
+    ],
+    "container-title": "Nature",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "645",
+    "issue": "8081",
+    "page": "702-711",
+    "URL": "https://doi.org/10.1038/s41586-025-09255-w",
+    "DOI": "10.1038/s41586-025-09255-w"
+  },
+  {
+    "id": "a109",
+    "type": "article-journal",
+    "title": "Resolving the Limb Position Effect in Myoelectric Pattern Recognition",
+    "author": [
+      {
+        "given": "Anders",
+        "family": "Fougner"
+      },
+      {
+        "given": "Erik",
+        "family": "Scheme"
+      },
+      {
+        "given": "Adrian D. C.",
+        "family": "Chan"
+      },
+      {
+        "given": "Kevin",
+        "family": "Englehart"
+      },
+      {
+        "given": "Øyvind",
+        "family": "Stavdahl"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2011
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "6",
+    "page": "644-651",
+    "URL": "https://doi.org/10.1109/tnsre.2011.2163529",
+    "DOI": "10.1109/tnsre.2011.2163529"
+  },
+  {
+    "id": "a118",
+    "type": "article-journal",
+    "title": "A Consecutive Multi-Day High-Density Surface Electromyography Dataset Comprising 7 Grasps and 11 Gestures",
+    "author": [
+      {
+        "given": "Shutian",
+        "family": "Yang"
+      },
+      {
+        "given": "Chen",
+        "family": "Chen"
+      },
+      {
+        "given": "Dongxuan",
+        "family": "Li"
+      },
+      {
+        "given": "Xiangyang",
+        "family": "Zhu"
+      }
+    ],
+    "container-title": "Scientific Data",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "1",
+    "page": "1420",
+    "URL": "https://doi.org/10.1038/s41597-025-05733-y",
+    "DOI": "10.1038/s41597-025-05733-y"
+  },
+  {
+    "id": "o44",
+    "type": "article-journal",
+    "title": "What is the Bereitschaftspotential?",
+    "author": [
+      {
+        "given": "Hiroshi",
+        "family": "Shibasaki"
+      },
+      {
+        "given": "Mark",
+        "family": "Hallett"
+      }
+    ],
+    "container-title": "Clinical Neurophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "volume": "117",
+    "issue": "11",
+    "page": "2341-2356",
+    "URL": "https://doi.org/10.1016/j.clinph.2006.04.025",
+    "DOI": "10.1016/j.clinph.2006.04.025"
+  },
+  {
+    "id": "o49",
+    "type": "article-journal",
+    "title": "Event-related EEG/MEG synchronization and desynchronization: basic principles",
+    "author": [
+      {
+        "given": "G.",
+        "family": "Pfurtscheller"
+      },
+      {
+        "given": "F.H.",
+        "family": "Lopes da Silva"
+      }
+    ],
+    "container-title": "Clinical Neurophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          1999
+        ]
+      ]
+    },
+    "volume": "110",
+    "issue": "11",
+    "page": "1842-1857",
+    "URL": "https://doi.org/10.1016/s1388-2457(99)00141-8",
+    "DOI": "10.1016/s1388-2457(99)00141-8"
+  },
+  {
+    "id": "o45",
+    "type": "article-journal",
+    "title": "Enhancing Visual-Guided Motor Imagery Performance via Sensory Threshold Somatosensory Electrical Stimulation Training",
+    "author": [
+      {
+        "given": "Lei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Long",
+        "family": "Chen"
+      },
+      {
+        "given": "Zhongpeng",
+        "family": "Wang"
+      },
+      {
+        "given": "Xin",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xiuyun",
+        "family": "Liu"
+      },
+      {
+        "given": "Dong",
+        "family": "Ming"
+      }
+    ],
+    "container-title": "IEEE Transactions on Biomedical Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "70",
+    "issue": "2",
+    "page": "756-765",
+    "URL": "https://doi.org/10.1109/tbme.2022.3202189",
+    "DOI": "10.1109/tbme.2022.3202189"
+  },
+  {
+    "id": "o50",
+    "type": "article-journal",
+    "title": "Brain-computer interfaces for communication and control",
+    "author": [
+      {
+        "given": "Jonathan R",
+        "family": "Wolpaw"
+      },
+      {
+        "given": "Niels",
+        "family": "Birbaumer"
+      },
+      {
+        "given": "Dennis J",
+        "family": "McFarland"
+      },
+      {
+        "given": "Gert",
+        "family": "Pfurtscheller"
+      },
+      {
+        "given": "Theresa M",
+        "family": "Vaughan"
+      }
+    ],
+    "container-title": "Clinical Neurophysiology",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "113",
+    "issue": "6",
+    "page": "767-791",
+    "URL": "https://doi.org/10.1016/s1388-2457(02)00057-3",
+    "DOI": "10.1016/s1388-2457(02)00057-3"
+  },
+  {
+    "id": "o51",
+    "type": "article-journal",
+    "title": "Brain Computer Interfaces, a Review",
+    "author": [
+      {
+        "given": "Luis Fernando",
+        "family": "Nicolas-Alonso"
+      },
+      {
+        "given": "Jaime",
+        "family": "Gomez-Gil"
+      }
+    ],
+    "container-title": "Sensors",
+    "issued": {
+      "date-parts": [
+        [
+          2012
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "2",
+    "page": "1211-1279",
+    "URL": "https://doi.org/10.3390/s120201211",
+    "DOI": "10.3390/s120201211"
+  },
+  {
+    "id": "o46",
+    "type": "article-journal",
+    "title": "SSVEP-Based Brain Computer Interface Controlled Soft Robotic Glove for Post-Stroke Hand Function Rehabilitation",
+    "author": [
+      {
+        "given": "Ning",
+        "family": "Guo"
+      },
+      {
+        "given": "Xiaojun",
+        "family": "Wang"
+      },
+      {
+        "given": "Dehao",
+        "family": "Duanmu"
+      },
+      {
+        "given": "Xin",
+        "family": "Huang"
+      },
+      {
+        "given": "Xiaodong",
+        "family": "Li"
+      },
+      {
+        "given": "Yunli",
+        "family": "Fan"
+      },
+      {
+        "given": "Hailan",
+        "family": "Li"
+      },
+      {
+        "given": "Yongquan",
+        "family": "Liu"
+      },
+      {
+        "given": "Eric Hiu Kwong",
+        "family": "Yeung"
+      },
+      {
+        "given": "Michael Kai Tsun",
+        "family": "To"
+      },
+      {
+        "given": "Jianxiong",
+        "family": "Gu"
+      },
+      {
+        "given": "Feng",
+        "family": "Wan"
+      },
+      {
+        "given": "Yong",
+        "family": "Hu"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "30",
+    "issue": "",
+    "page": "1737-1744",
+    "URL": "https://doi.org/10.1109/tnsre.2022.3185262",
+    "DOI": "10.1109/tnsre.2022.3185262"
+  },
+  {
+    "id": "o47",
+    "type": "article-journal",
+    "title": "State-Based Decoding of Continuous Hand Movements Using EEG Signals",
+    "author": [
+      {
+        "given": "Seyyed Moosa",
+        "family": "Hosseini"
+      },
+      {
+        "given": "Vahid",
+        "family": "Shalchyan"
+      }
+    ],
+    "container-title": "IEEE Access",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "",
+    "page": "42764-42778",
+    "URL": "https://doi.org/10.1109/access.2023.3270803",
+    "DOI": "10.1109/access.2023.3270803"
+  },
+  {
+    "id": "a96",
+    "type": "article-journal",
+    "title": "Combining brain-computer interfaces and assistive technologies: state-of-the-art and challenges",
+    "author": [
+      {
+        "given": "J D R",
+        "family": "Millán"
+      },
+      {
+        "given": "R",
+        "family": "Rupp"
+      },
+      {
+        "given": "G R",
+        "family": "Müller-Putz"
+      },
+      {
+        "given": "R",
+        "family": "Murray-Smith"
+      },
+      {
+        "given": "C",
+        "family": "Giugliemma"
+      },
+      {
+        "given": "M",
+        "family": "Tangermann"
+      },
+      {
+        "given": "C",
+        "family": "Vidaurre"
+      },
+      {
+        "given": "F",
+        "family": "Cincotti"
+      },
+      {
+        "given": "A",
+        "family": "Kübler"
+      },
+      {
+        "given": "R",
+        "family": "Leeb"
+      },
+      {
+        "given": "C",
+        "family": "Neuper"
+      },
+      {
+        "given": "K-R",
+        "family": "Müller"
+      },
+      {
+        "given": "D",
+        "family": "Mattia"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "",
+    "page": "161",
+    "URL": "https://doi.org/10.3389/fnins.2010.00161",
+    "DOI": "10.3389/fnins.2010.00161"
+  },
+  {
+    "id": "a50",
+    "type": "article-journal",
+    "title": "Brain-machine interface in chronic stroke rehabilitation: A controlled study",
+    "author": [
+      {
+        "given": "Ander",
+        "family": "Ramos-Murguialday"
+      },
+      {
+        "given": "Doris",
+        "family": "Broetz"
+      },
+      {
+        "given": "Massimiliano",
+        "family": "Rea"
+      },
+      {
+        "given": "Leonhard",
+        "family": "Läer"
+      },
+      {
+        "given": "Özge",
+        "family": "Yilmaz"
+      },
+      {
+        "given": "Fabricio L.",
+        "family": "Brasil"
+      },
+      {
+        "given": "Giulia",
+        "family": "Liberati"
+      },
+      {
+        "given": "Marco R.",
+        "family": "Curado"
+      },
+      {
+        "given": "Eliana",
+        "family": "Garcia-Cossio"
+      },
+      {
+        "given": "Alexandros",
+        "family": "Vyziotis"
+      },
+      {
+        "given": "Woosang",
+        "family": "Cho"
+      },
+      {
+        "given": "Manuel",
+        "family": "Agostini"
+      },
+      {
+        "given": "Ernesto",
+        "family": "Soares"
+      },
+      {
+        "given": "Surjo",
+        "family": "Soekadar"
+      },
+      {
+        "given": "Andrea",
+        "family": "Caria"
+      },
+      {
+        "given": "Leonardo G.",
+        "family": "Cohen"
+      },
+      {
+        "given": "Niels",
+        "family": "Birbaumer"
+      }
+    ],
+    "container-title": "Annals of Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "volume": "74",
+    "issue": "1",
+    "page": "100-108",
+    "URL": "https://doi.org/10.1002/ana.23879",
+    "DOI": "10.1002/ana.23879"
+  },
+  {
+    "id": "a51",
+    "type": "article-journal",
+    "title": "Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke",
+    "author": [
+      {
+        "given": "A.",
+        "family": "Biasiucci"
+      },
+      {
+        "given": "R.",
+        "family": "Leeb"
+      },
+      {
+        "given": "I.",
+        "family": "Iturrate"
+      },
+      {
+        "given": "S.",
+        "family": "Perdikis"
+      },
+      {
+        "given": "A.",
+        "family": "Al-Khodairy"
+      },
+      {
+        "given": "T.",
+        "family": "Corbet"
+      },
+      {
+        "given": "A.",
+        "family": "Schnider"
+      },
+      {
+        "given": "T.",
+        "family": "Schmidlin"
+      },
+      {
+        "given": "H.",
+        "family": "Zhang"
+      },
+      {
+        "given": "M.",
+        "family": "Bassolino"
+      },
+      {
+        "given": "D.",
+        "family": "Viceic"
+      },
+      {
+        "given": "P.",
+        "family": "Vuadens"
+      },
+      {
+        "given": "A. G.",
+        "family": "Guggisberg"
+      },
+      {
+        "given": "J. d. R.",
+        "family": "Millán"
+      }
+    ],
+    "container-title": "Nature Communications",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "2421",
+    "URL": "https://doi.org/10.1038/s41467-018-04673-z",
+    "DOI": "10.1038/s41467-018-04673-z"
+  },
+  {
+    "id": "a117",
+    "type": "article-journal",
+    "title": "The ReHand-BCI trial: a randomized controlled trial of a brain-computer interface for upper extremity stroke neurorehabilitation",
+    "author": [
+      {
+        "given": "Jessica",
+        "family": "Cantillo-Negrete"
+      },
+      {
+        "given": "Martín Emiliano",
+        "family": "Rodríguez-García"
+      },
+      {
+        "given": "Paul",
+        "family": "Carrillo-Mora"
+      },
+      {
+        "given": "Oscar",
+        "family": "Arias-Carrión"
+      },
+      {
+        "given": "Emmanuel",
+        "family": "Ortega-Robles"
+      },
+      {
+        "given": "Marlene A",
+        "family": "Galicia-Alvarado"
+      },
+      {
+        "given": "Raquel",
+        "family": "Valdés-Cristerna"
+      },
+      {
+        "given": "Ana G",
+        "family": "Ramirez-Nava"
+      },
+      {
+        "given": "Claudia",
+        "family": "Hernandez-Arenas"
+      },
+      {
+        "given": "Jimena",
+        "family": "Quinzaños-Fresnedo"
+      },
+      {
+        "given": "Ma del Refugio",
+        "family": "Pacheco-Gallegos"
+      },
+      {
+        "given": "Norma",
+        "family": "Marín-Arriaga"
+      },
+      {
+        "given": "Ruben I",
+        "family": "Carino-Escobar"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "19",
+    "issue": "",
+    "page": "1579988",
+    "URL": "https://doi.org/10.3389/fnins.2025.1579988",
+    "DOI": "10.3389/fnins.2025.1579988"
+  },
+  {
+    "id": "o53",
+    "type": "paper-conference",
+    "title": "EEG-EMG Correlation Analysis with Linear and Nonlinear Coupling Methods Across Four Motor Tasks",
+    "author": [
+      {
+        "given": "Nyi Nyi",
+        "family": "Tun"
+      },
+      {
+        "given": "Fumiya",
+        "family": "Sanuki"
+      },
+      {
+        "given": "Keiji",
+        "family": "Iramina"
+      }
+    ],
+    "container-title": "2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "2021",
+    "issue": "",
+    "page": "783-786",
+    "URL": "https://doi.org/10.1109/embc46164.2021.9629969",
+    "DOI": "10.1109/embc46164.2021.9629969"
+  },
+  {
+    "id": "o54",
+    "type": "article-journal",
+    "title": "Fine-Grained Upper Limb Force Control Relies on Distributed Functional Connectivity During Motor Planning: A Scalp EEG Study",
+    "author": [
+      {
+        "given": "Chunli",
+        "family": "Chen"
+      },
+      {
+        "given": "Jiaxin",
+        "family": "Zhao"
+      },
+      {
+        "given": "Xiabing",
+        "family": "Zhang"
+      },
+      {
+        "given": "Bin",
+        "family": "Lu"
+      },
+      {
+        "given": "Dezhong",
+        "family": "Yao"
+      },
+      {
+        "given": "Jing",
+        "family": "Lu"
+      },
+      {
+        "given": "Yangsong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Peng",
+        "family": "Xu"
+      },
+      {
+        "given": "Xuntai",
+        "family": "Ma"
+      },
+      {
+        "given": "Fali",
+        "family": "Li"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "34",
+    "issue": "",
+    "page": "2428-2437",
+    "URL": "https://doi.org/10.1109/tnsre.2026.3691778",
+    "DOI": "10.1109/tnsre.2026.3691778"
+  },
+  {
+    "id": "a52",
+    "type": "article-journal",
+    "title": "A Randomized Controlled Trial of EEG-Based Motor Imagery Brain-Computer Interface Robotic Rehabilitation for Stroke",
+    "author": [
+      {
+        "given": "Kai Keng",
+        "family": "Ang"
+      },
+      {
+        "given": "Karen Sui Geok",
+        "family": "Chua"
+      },
+      {
+        "given": "Kok Soon",
+        "family": "Phua"
+      },
+      {
+        "given": "Chuanchu",
+        "family": "Wang"
+      },
+      {
+        "given": "Zheng Yang",
+        "family": "Chin"
+      },
+      {
+        "given": "Christopher Wee Keong",
+        "family": "Kuah"
+      },
+      {
+        "given": "Wilson",
+        "family": "Low"
+      },
+      {
+        "given": "Cuntai",
+        "family": "Guan"
+      }
+    ],
+    "container-title": "Clinical EEG and Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "volume": "46",
+    "issue": "4",
+    "page": "310-320",
+    "URL": "https://doi.org/10.1177/1550059414522229",
+    "DOI": "10.1177/1550059414522229"
+  },
+  {
+    "id": "o60",
+    "type": "article-journal",
+    "title": "A Function-Structure-Integrated Optical Fingertip with Rigid-Soft Coupling Enabling Self-Decoupled Multimodal Underwater Sensing",
+    "author": [
+      {
+        "given": "Baijin",
+        "family": "Mao"
+      },
+      {
+        "given": "Yuyaocen",
+        "family": "Xiang"
+      },
+      {
+        "given": "Yuzhu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yedong",
+        "family": "Huang"
+      },
+      {
+        "given": "Peizheng",
+        "family": "Chen"
+      },
+      {
+        "given": "Guangming",
+        "family": "Cui"
+      },
+      {
+        "given": "Juntian",
+        "family": "Qu"
+      }
+    ],
+    "container-title": "Advanced Functional Materials",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "36",
+    "issue": "26",
+    "page": "e22722",
+    "URL": "https://doi.org/10.1002/adfm.202522722",
+    "DOI": "10.1002/adfm.202522722"
+  },
+  {
+    "id": "o61",
+    "type": "article-journal",
+    "title": "A Bioinspired 3D Tactile Force Sensor under Deep-Sea High Hydrostatic Pressure Environments for Underwater Robotic Adaptive Grasping",
+    "author": [
+      {
+        "given": "Yuchao",
+        "family": "Liu"
+      },
+      {
+        "given": "Yibin",
+        "family": "Chen"
+      },
+      {
+        "given": "Zijie",
+        "family": "Liu"
+      },
+      {
+        "given": "Haihong",
+        "family": "Qin"
+      },
+      {
+        "given": "Jiajie",
+        "family": "Guo"
+      }
+    ],
+    "container-title": "ACS Applied Materials & Interfaces",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "18",
+    "issue": "1",
+    "page": "2662-2674",
+    "URL": "https://doi.org/10.1021/acsami.5c20573",
+    "DOI": "10.1021/acsami.5c20573"
+  },
+  {
+    "id": "a27",
+    "type": "article-journal",
+    "title": "Tactile Sensing Enables Shared Control of Prosthetic Hand with Multi-Stage Grasping and Force Level Switching Functions",
+    "author": [
+      {
+        "given": "Ziming",
+        "family": "Chen"
+      },
+      {
+        "given": "Boao",
+        "family": "Li"
+      },
+      {
+        "given": "Huasong",
+        "family": "Min"
+      },
+      {
+        "given": "Fuchun",
+        "family": "Sun"
+      },
+      {
+        "given": "Cheng",
+        "family": "Fang"
+      },
+      {
+        "given": "Bin",
+        "family": "Fang"
+      }
+    ],
+    "container-title": "Tsinghua Science and Technology",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "31",
+    "issue": "1",
+    "page": "639-657",
+    "URL": "https://doi.org/10.26599/tst.2025.9010070",
+    "DOI": "10.26599/tst.2025.9010070"
+  },
+  {
+    "id": "a28",
+    "type": "paper-conference",
+    "title": "Closed-Loop Shared Proportional Position Control of a Prosthetic Hand Using Sonomyography",
+    "author": [
+      {
+        "given": "Shriniwas",
+        "family": "Patwardhan"
+      },
+      {
+        "given": "Ahmed",
+        "family": "Bashatah"
+      },
+      {
+        "given": "Wilsaan M.",
+        "family": "Joiner"
+      },
+      {
+        "given": "Jonathon",
+        "family": "Schofield"
+      },
+      {
+        "given": "Siddhartha",
+        "family": "Sikdar"
+      }
+    ],
+    "container-title": "2024 10th IEEE RAS/EMBS International Conference for Biomedical Robotics and Biomechatronics (BioRob)",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "1256-1262",
+    "URL": "https://doi.org/10.1109/biorob60516.2024.10719773",
+    "DOI": "10.1109/biorob60516.2024.10719773"
+  },
+  {
+    "id": "a34",
+    "type": "article-journal",
+    "title": "Trust in Automation: Designing for Appropriate Reliance",
+    "author": [
+      {
+        "given": "John D.",
+        "family": "Lee"
+      },
+      {
+        "given": "Katrina A.",
+        "family": "See"
+      }
+    ],
+    "container-title": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "issued": {
+      "date-parts": [
+        [
+          2004
+        ]
+      ]
+    },
+    "volume": "46",
+    "issue": "1",
+    "page": "50-80",
+    "URL": "https://doi.org/10.1518/hfes.46.1.50.30392",
+    "DOI": "10.1518/hfes.46.1.50.30392"
+  },
+  {
+    "id": "a97",
+    "type": "article-journal",
+    "title": "Transparency improves the accuracy of automation use, but automation confidence information does not",
+    "author": [
+      {
+        "given": "Monica",
+        "family": "Tatasciore"
+      },
+      {
+        "given": "Luke",
+        "family": "Strickland"
+      },
+      {
+        "given": "Shayne",
+        "family": "Loft"
+      }
+    ],
+    "container-title": "Cognitive Research: Principles and Implications",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "67",
+    "URL": "https://doi.org/10.1186/s41235-024-00599-x",
+    "DOI": "10.1186/s41235-024-00599-x"
+  },
+  {
+    "id": "a116",
+    "type": "article-journal",
+    "title": "Assessing the Effect of DESC-Feedback on Cognitive Load, Gaze Behavior, and Motor Performance During Manipulation Tasks Performed With Hand Prosthesis",
+    "author": [
+      {
+        "given": "Virna",
+        "family": "Marliani"
+      },
+      {
+        "given": "Tommaso",
+        "family": "Mori"
+      },
+      {
+        "given": "Marco",
+        "family": "Anselmi"
+      },
+      {
+        "given": "Leonardo",
+        "family": "Cappello"
+      },
+      {
+        "given": "Enzo",
+        "family": "Mastinu"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      }
+    ],
+    "container-title": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "34",
+    "issue": "",
+    "page": "3621-3632",
+    "URL": "https://doi.org/10.1109/tnsre.2026.3719427",
+    "DOI": "10.1109/tnsre.2026.3719427"
+  },
+  {
+    "id": "a120",
+    "type": "article-journal",
+    "title": "Autonomous Slip-Prevention Grip Force Control and Its Potential in Shared Control of Robotic Prosthetic Hands",
+    "author": [
+      {
+        "given": "Joseph",
+        "family": "Berman"
+      },
+      {
+        "given": "Varun",
+        "family": "Nalam"
+      },
+      {
+        "given": "Jie",
+        "family": "Yin"
+      },
+      {
+        "given": "He",
+        "family": "Huang"
+      }
+    ],
+    "container-title": "IEEE Transactions on Medical Robotics and Bionics",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "1",
+    "page": "430-441",
+    "URL": "https://doi.org/10.1109/tmrb.2025.3644009",
+    "DOI": "10.1109/tmrb.2025.3644009"
+  },
+  {
+    "id": "a119",
+    "type": "article-journal",
+    "title": "Examining the physical and psychological effects of combining multimodal feedback with continuous control in prosthetic hands",
+    "author": [
+      {
+        "given": "Digby",
+        "family": "Chappell"
+      },
+      {
+        "given": "Zeyu",
+        "family": "Yang"
+      },
+      {
+        "given": "Angus B.",
+        "family": "Clark"
+      },
+      {
+        "given": "Alexandre",
+        "family": "Berkovic"
+      },
+      {
+        "given": "Colin",
+        "family": "Laganier"
+      },
+      {
+        "given": "Weston",
+        "family": "Baxter"
+      },
+      {
+        "given": "Fernando",
+        "family": "Bello"
+      },
+      {
+        "given": "Petar",
+        "family": "Kormushev"
+      },
+      {
+        "given": "Nicolas",
+        "family": "Rojas"
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "15",
+    "issue": "1",
+    "page": "3690",
+    "URL": "https://doi.org/10.1038/s41598-025-87048-x",
+    "DOI": "10.1038/s41598-025-87048-x"
+  },
+  {
+    "id": "a49",
+    "type": "article-journal",
+    "title": "A comparison of the real-time controllability of pattern recognition to conventional myoelectric control for discrete and simultaneous movements",
+    "author": [
+      {
+        "given": "Aaron J",
+        "family": "Young"
+      },
+      {
+        "given": "Lauren H",
+        "family": "Smith"
+      },
+      {
+        "given": "Elliott J",
+        "family": "Rouse"
+      },
+      {
+        "given": "Levi J",
+        "family": "Hargrove"
+      }
+    ],
+    "container-title": "Journal of NeuroEngineering and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "1",
+    "page": "5",
+    "URL": "https://doi.org/10.1186/1743-0003-11-5",
+    "DOI": "10.1186/1743-0003-11-5"
+  },
+  {
+    "id": "a04",
+    "type": "article-journal",
+    "title": "Restoring Natural Sensory Feedback in Real-Time Bidirectional Hand Prostheses",
+    "author": [
+      {
+        "given": "Stanisa",
+        "family": "Raspopovic"
+      },
+      {
+        "given": "Marco",
+        "family": "Capogrosso"
+      },
+      {
+        "given": "Francesco Maria",
+        "family": "Petrini"
+      },
+      {
+        "given": "Marco",
+        "family": "Bonizzato"
+      },
+      {
+        "given": "Jacopo",
+        "family": "Rigosa"
+      },
+      {
+        "given": "Giovanni",
+        "family": "Di Pino"
+      },
+      {
+        "given": "Jacopo",
+        "family": "Carpaneto"
+      },
+      {
+        "given": "Marco",
+        "family": "Controzzi"
+      },
+      {
+        "given": "Tim",
+        "family": "Boretius"
+      },
+      {
+        "given": "Eduardo",
+        "family": "Fernandez"
+      },
+      {
+        "given": "Giuseppe",
+        "family": "Granata"
+      },
+      {
+        "given": "Calogero Maria",
+        "family": "Oddo"
+      },
+      {
+        "given": "Luca",
+        "family": "Citi"
+      },
+      {
+        "given": "Anna Lisa",
+        "family": "Ciancio"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      },
+      {
+        "given": "Maria Chiara",
+        "family": "Carrozza"
+      },
+      {
+        "given": "Winnie",
+        "family": "Jensen"
+      },
+      {
+        "given": "Eugenio",
+        "family": "Guglielmelli"
+      },
+      {
+        "given": "Thomas",
+        "family": "Stieglitz"
+      },
+      {
+        "given": "Paolo Maria",
+        "family": "Rossini"
+      },
+      {
+        "given": "Silvestro",
+        "family": "Micera"
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "222",
+    "page": "222ra19",
+    "URL": "https://doi.org/10.1126/scitranslmed.3006820",
+    "DOI": "10.1126/scitranslmed.3006820"
+  },
+  {
+    "id": "a05",
+    "type": "article-journal",
+    "title": "A neural interface provides long-term stable natural touch perception",
+    "author": [
+      {
+        "given": "Daniel W.",
+        "family": "Tan"
+      },
+      {
+        "given": "Matthew A.",
+        "family": "Schiefer"
+      },
+      {
+        "given": "Michael W.",
+        "family": "Keith"
+      },
+      {
+        "given": "James Robert",
+        "family": "Anderson"
+      },
+      {
+        "given": "Joyce",
+        "family": "Tyler"
+      },
+      {
+        "given": "Dustin J.",
+        "family": "Tyler"
+      }
+    ],
+    "container-title": "Science Translational Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2014
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "257",
+    "page": "257ra138",
+    "URL": "https://doi.org/10.1126/scitranslmed.3008669",
+    "DOI": "10.1126/scitranslmed.3008669"
+  },
+  {
+    "id": "a12",
+    "type": "article-journal",
+    "title": "Sensory Feedback in Hand Prostheses: A Prospective Study of Everyday Use",
+    "author": [
+      {
+        "given": "Ulrika",
+        "family": "Wijk"
+      },
+      {
+        "given": "Ingela K.",
+        "family": "Carlsson"
+      },
+      {
+        "given": "Christian",
+        "family": "Antfolk"
+      },
+      {
+        "given": "Anders",
+        "family": "Björkman"
+      },
+      {
+        "given": "Birgitta",
+        "family": "Rosén"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "",
+    "page": "663",
+    "URL": "https://doi.org/10.3389/fnins.2020.00663",
+    "DOI": "10.3389/fnins.2020.00663"
+  },
+  {
+    "id": "a13",
+    "type": "article-journal",
+    "title": "Long-Term Home-Use of Sensory-Motor-Integrated Bidirectional Bionic Prosthetic Arms Promotes Functional, Perceptual, and Cognitive Changes",
+    "author": [
+      {
+        "given": "Jonathon S.",
+        "family": "Schofield"
+      },
+      {
+        "given": "Courtney E.",
+        "family": "Shell"
+      },
+      {
+        "given": "Dylan T.",
+        "family": "Beckler"
+      },
+      {
+        "given": "Zachary C.",
+        "family": "Thumser"
+      },
+      {
+        "given": "Paul D.",
+        "family": "Marasco"
+      }
+    ],
+    "container-title": "Frontiers in Neuroscience",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "14",
+    "issue": "",
+    "page": "120",
+    "URL": "https://doi.org/10.3389/fnins.2020.00120",
+    "DOI": "10.3389/fnins.2020.00120"
+  },
+  {
+    "id": "a14",
+    "type": "article-journal",
+    "title": "Home Use of a Neural-connected Sensory Prosthesis Provides the Functional and Psychosocial Experience of Having a Hand Again",
+    "author": [
+      {
+        "given": "Emily L.",
+        "family": "Graczyk"
+      },
+      {
+        "given": "Linda",
+        "family": "Resnik"
+      },
+      {
+        "given": "Matthew A.",
+        "family": "Schiefer"
+      },
+      {
+        "given": "Melissa S.",
+        "family": "Schmitt"
+      },
+      {
+        "given": "Dustin J.",
+        "family": "Tyler"
+      }
+    ],
+    "container-title": "Scientific Reports",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "1",
+    "page": "9866",
+    "URL": "https://doi.org/10.1038/s41598-018-26952-x",
+    "DOI": "10.1038/s41598-018-26952-x"
+  },
+  {
+    "id": "a10",
+    "type": "article-journal",
+    "title": "Self-Contained Neuromusculoskeletal Arm Prostheses",
+    "author": [
+      {
+        "given": "Max",
+        "family": "Ortiz-Catalan"
+      },
+      {
+        "given": "Enzo",
+        "family": "Mastinu"
+      },
+      {
+        "given": "Paolo",
+        "family": "Sassu"
+      },
+      {
+        "given": "Oskar",
+        "family": "Aszmann"
+      },
+      {
+        "given": "Rickard",
+        "family": "Brånemark"
+      }
+    ],
+    "container-title": "New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "382",
+    "issue": "18",
+    "page": "1732-1738",
+    "URL": "https://doi.org/10.1056/nejmoa1917537",
+    "DOI": "10.1056/nejmoa1917537"
+  },
+  {
+    "id": "a11",
+    "type": "article-journal",
+    "title": "A highly integrated bionic hand with neural control and feedback for use in daily life",
+    "author": [
+      {
+        "given": "Max",
+        "family": "Ortiz-Catalan"
+      },
+      {
+        "given": "Jan",
+        "family": "Zbinden"
+      },
+      {
+        "given": "Jason",
+        "family": "Millenaar"
+      },
+      {
+        "given": "Daniele",
+        "family": "D’Accolti"
+      },
+      {
+        "given": "Marco",
+        "family": "Controzzi"
+      },
+      {
+        "given": "Francesco",
+        "family": "Clemente"
+      },
+      {
+        "given": "Leonardo",
+        "family": "Cappello"
+      },
+      {
+        "given": "Eric J.",
+        "family": "Earley"
+      },
+      {
+        "given": "Enzo",
+        "family": "Mastinu"
+      },
+      {
+        "given": "Justyna",
+        "family": "Kolankowska"
+      },
+      {
+        "given": "Maria",
+        "family": "Munoz-Novoa"
+      },
+      {
+        "given": "Stewe",
+        "family": "Jönsson"
+      },
+      {
+        "given": "Christian",
+        "family": "Cipriani"
+      },
+      {
+        "given": "Paolo",
+        "family": "Sassu"
+      },
+      {
+        "given": "Rickard",
+        "family": "Brånemark"
+      }
+    ],
+    "container-title": "Science Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "83",
+    "page": "eadf7360",
+    "URL": "https://doi.org/10.1126/scirobotics.adf7360",
+    "DOI": "10.1126/scirobotics.adf7360"
+  },
+  {
+    "id": "o48",
+    "type": "article-journal",
+    "title": "Applying Action Observation During a Brain-Computer Interface on Upper Limb Recovery in Chronic Stroke Patients",
+    "author": [
+      {
+        "given": "Nuttawat",
+        "family": "Rungsirisilp"
+      },
+      {
+        "given": "Pakaratee",
+        "family": "Chaiyawat"
+      },
+      {
+        "given": "Sakaowrat",
+        "family": "Techataweesub"
+      },
+      {
+        "given": "Aungsunee",
+        "family": "Meesrisuk"
+      },
+      {
+        "given": "Yodchanan",
+        "family": "Wongsawat"
+      }
+    ],
+    "container-title": "IEEE Access",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "",
+    "page": "4931-4943",
+    "URL": "https://doi.org/10.1109/access.2023.3236182",
+    "DOI": "10.1109/access.2023.3236182"
+  },
+  {
+    "id": "o58",
+    "type": "article-journal",
+    "title": "Effect of Robot-Assisted Training on EEG-Derived Movement-Related Cortical Potentials for Post-Stroke Rehabilitation-A Case Series Study",
+    "author": [
+      {
+        "given": "Maryam",
+        "family": "Butt"
+      },
+      {
+        "given": "Golshah",
+        "family": "Naghdy"
+      },
+      {
+        "given": "Fazel",
+        "family": "Naghdy"
+      },
+      {
+        "given": "Geoffrey",
+        "family": "Murray"
+      },
+      {
+        "given": "Haiping",
+        "family": "Du"
+      }
+    ],
+    "container-title": "IEEE Access",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "",
+    "page": "154143-154155",
+    "URL": "https://doi.org/10.1109/access.2021.3127939",
+    "DOI": "10.1109/access.2021.3127939"
+  },
+  {
+    "id": "a53",
+    "type": "article-journal",
+    "title": "Brain-computer interfaces for post-stroke motor rehabilitation: a meta-analysis",
+    "author": [
+      {
+        "given": "María A.",
+        "family": "Cervera"
+      },
+      {
+        "given": "Surjo R.",
+        "family": "Soekadar"
+      },
+      {
+        "given": "Junichi",
+        "family": "Ushiba"
+      },
+      {
+        "given": "José del R.",
+        "family": "Millán"
+      },
+      {
+        "given": "Meigen",
+        "family": "Liu"
+      },
+      {
+        "given": "Niels",
+        "family": "Birbaumer"
+      },
+      {
+        "given": "Gangadhar",
+        "family": "Garipelli"
+      }
+    ],
+    "container-title": "Annals of Clinical and Translational Neurology",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "5",
+    "page": "651-663",
+    "URL": "https://doi.org/10.1002/acn3.544",
+    "DOI": "10.1002/acn3.544"
+  },
+  {
+    "id": "o57",
+    "type": "article-journal",
+    "title": "Recommendations for Upper Limb Motor Recovery: An Overview of the UK and European Rehabilitation after Stroke Guidelines (2023)",
+    "author": [
+      {
+        "given": "Daniel",
+        "family": "O’Flaherty"
+      },
+      {
+        "given": "Khalid",
+        "family": "Ali"
+      }
+    ],
+    "container-title": "Healthcare",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "14",
+    "page": "1433",
+    "URL": "https://doi.org/10.3390/healthcare12141433",
+    "DOI": "10.3390/healthcare12141433"
+  },
+  {
+    "id": "a107",
+    "type": "article-journal",
+    "title": "Effects and neural mechanisms of a brain-computer interface-controlled soft robotic glove on upper limb function in patients with subacute stroke: a randomized controlled fNIRS study",
+    "author": [
+      {
+        "given": "Xiang",
+        "family": "Ji"
+      },
+      {
+        "given": "Xia",
+        "family": "Lu"
+      },
+      {
+        "given": "Yi",
+        "family": "Xu"
+      },
+      {
+        "given": "Wenbin",
+        "family": "Zhang"
+      },
+      {
+        "given": "Han",
+        "family": "Yang"
+      },
+      {
+        "given": "Chenghui",
+        "family": "Yin"
+      },
+      {
+        "given": "Hewei",
+        "family": "Wang"
+      },
+      {
+        "given": "Caili",
+        "family": "Ren"
+      },
+      {
+        "given": "Yingying",
+        "family": "Ji"
+      },
+      {
+        "given": "Yongqiang",
+        "family": "Li"
+      },
+      {
+        "given": "Guilan",
+        "family": "Huang"
+      },
+      {
+        "given": "Ying",
+        "family": "Shen"
+      }
+    ],
+    "container-title": "Journal of NeuroEngineering and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "22",
+    "issue": "1",
+    "page": "171",
+    "URL": "https://doi.org/10.1186/s12984-025-01704-x",
+    "DOI": "10.1186/s12984-025-01704-x"
+  },
+  {
+    "id": "a58",
+    "type": "article-journal",
+    "title": "Robot assisted training for the upper limb after stroke (RATULS): a multicentre randomised controlled trial",
+    "author": [
+      {
+        "given": "Helen",
+        "family": "Rodgers"
+      },
+      {
+        "given": "Helen",
+        "family": "Bosomworth"
+      },
+      {
+        "given": "Hermano I",
+        "family": "Krebs"
+      },
+      {
+        "given": "Frederike",
+        "family": "van Wijck"
+      },
+      {
+        "given": "Denise",
+        "family": "Howel"
+      },
+      {
+        "given": "Nina",
+        "family": "Wilson"
+      },
+      {
+        "given": "Lydia",
+        "family": "Aird"
+      },
+      {
+        "given": "Natasha",
+        "family": "Alvarado"
+      },
+      {
+        "given": "Sreeman",
+        "family": "Andole"
+      },
+      {
+        "given": "David L",
+        "family": "Cohen"
+      },
+      {
+        "given": "Jesse",
+        "family": "Dawson"
+      },
+      {
+        "given": "Cristina",
+        "family": "Fernandez-Garcia"
+      },
+      {
+        "given": "Tracy",
+        "family": "Finch"
+      },
+      {
+        "given": "Gary A",
+        "family": "Ford"
+      },
+      {
+        "given": "Richard",
+        "family": "Francis"
+      },
+      {
+        "given": "Steven",
+        "family": "Hogg"
+      },
+      {
+        "given": "Niall",
+        "family": "Hughes"
+      },
+      {
+        "given": "Christopher I",
+        "family": "Price"
+      },
+      {
+        "given": "Laura",
+        "family": "Ternent"
+      },
+      {
+        "given": "Duncan L",
+        "family": "Turner"
+      },
+      {
+        "given": "Luke",
+        "family": "Vale"
+      },
+      {
+        "given": "Scott",
+        "family": "Wilkes"
+      },
+      {
+        "given": "Lisa",
+        "family": "Shaw"
+      }
+    ],
+    "container-title": "The Lancet",
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "volume": "394",
+    "issue": "10192",
+    "page": "51-62",
+    "URL": "https://doi.org/10.1016/s0140-6736(19)31055-4",
+    "DOI": "10.1016/s0140-6736(19)31055-4"
+  },
+  {
+    "id": "a57",
+    "type": "article-journal",
+    "title": "Robot-Assisted Therapy for Long-Term Upper-Limb Impairment after Stroke",
+    "author": [
+      {
+        "given": "Albert C.",
+        "family": "Lo"
+      },
+      {
+        "given": "Peter D.",
+        "family": "Guarino"
+      },
+      {
+        "given": "Lorie G.",
+        "family": "Richards"
+      },
+      {
+        "given": "Jodie K.",
+        "family": "Haselkorn"
+      },
+      {
+        "given": "George F.",
+        "family": "Wittenberg"
+      },
+      {
+        "given": "Daniel G.",
+        "family": "Federman"
+      },
+      {
+        "given": "Robert J.",
+        "family": "Ringer"
+      },
+      {
+        "given": "Todd H.",
+        "family": "Wagner"
+      },
+      {
+        "given": "Hermano I.",
+        "family": "Krebs"
+      },
+      {
+        "given": "Bruce T.",
+        "family": "Volpe"
+      },
+      {
+        "given": "Christopher T.",
+        "family": "Bever"
+      },
+      {
+        "given": "Dawn M.",
+        "family": "Bravata"
+      },
+      {
+        "given": "Pamela W.",
+        "family": "Duncan"
+      },
+      {
+        "given": "Barbara H.",
+        "family": "Corn"
+      },
+      {
+        "given": "Alysia D.",
+        "family": "Maffucci"
+      },
+      {
+        "given": "Stephen E.",
+        "family": "Nadeau"
+      },
+      {
+        "given": "Susan S.",
+        "family": "Conroy"
+      },
+      {
+        "given": "Janet M.",
+        "family": "Powell"
+      },
+      {
+        "given": "Grant D.",
+        "family": "Huang"
+      },
+      {
+        "given": "Peter",
+        "family": "Peduzzi"
+      }
+    ],
+    "container-title": "New England Journal of Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "volume": "362",
+    "issue": "19",
+    "page": "1772-1783",
+    "URL": "https://doi.org/10.1056/nejmoa0911341",
+    "DOI": "10.1056/nejmoa0911341"
+  },
+  {
+    "id": "a59",
+    "type": "article-journal",
+    "title": "Electromechanical and robot-assisted arm training for improving activities of daily living, arm function, and arm muscle strength after stroke",
+    "author": [
+      {
+        "given": "Jan",
+        "family": "Mehrholz"
+      },
+      {
+        "given": "Marcus",
+        "family": "Pohl"
+      },
+      {
+        "given": "Thomas",
+        "family": "Platz"
+      },
+      {
+        "given": "Joachim",
+        "family": "Kugler"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Elsner"
+      }
+    ],
+    "container-title": "Cochrane Database of Systematic Reviews",
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "9",
+    "page": "CD006876",
+    "URL": "https://doi.org/10.1002/14651858.CD006876.pub5",
+    "DOI": "10.1002/14651858.cd006876.pub5"
+  },
+  {
+    "id": "o59",
+    "type": "article-journal",
+    "title": "Exploring planet geology through force-feedback telemanipulation from orbit",
+    "author": [
+      {
+        "given": "Michael",
+        "family": "Panzirsch"
+      },
+      {
+        "given": "Aaron",
+        "family": "Pereira"
+      },
+      {
+        "given": "Harsimran",
+        "family": "Singh"
+      },
+      {
+        "given": "Bernhard",
+        "family": "Weber"
+      },
+      {
+        "given": "Edmundo",
+        "family": "Ferreira"
+      },
+      {
+        "given": "Andrei",
+        "family": "Gherghescu"
+      },
+      {
+        "given": "Lukas",
+        "family": "Hann"
+      },
+      {
+        "given": "Emiel",
+        "family": "den Exter"
+      },
+      {
+        "given": "Frank",
+        "family": "van der Hulst"
+      },
+      {
+        "given": "Levin",
+        "family": "Gerdes"
+      },
+      {
+        "given": "Leonardo",
+        "family": "Cencetti"
+      },
+      {
+        "given": "Kjetil",
+        "family": "Wormnes"
+      },
+      {
+        "given": "Jessica",
+        "family": "Grenouilleau"
+      },
+      {
+        "given": "William",
+        "family": "Carey"
+      },
+      {
+        "given": "Ribin",
+        "family": "Balachandran"
+      },
+      {
+        "given": "Thomas",
+        "family": "Hulin"
+      },
+      {
+        "given": "Christian",
+        "family": "Ott"
+      },
+      {
+        "given": "Daniel",
+        "family": "Leidner"
+      },
+      {
+        "given": "Alin",
+        "family": "Albu-Schäffer"
+      },
+      {
+        "given": "Neal Y.",
+        "family": "Lii"
+      },
+      {
+        "given": "Thomas",
+        "family": "Krüger"
+      }
+    ],
+    "container-title": "Science Robotics",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "65",
+    "page": "eabl6307",
+    "URL": "https://doi.org/10.1126/scirobotics.abl6307",
+    "DOI": "10.1126/scirobotics.abl6307"
+  },
+  {
+    "id": "o56",
+    "type": "article-journal",
+    "title": "Brain-Computer Interface Controlled Functional Electrical Stimulation: Evaluation With Healthy Subjects and Spinal Cord Injury Patients",
+    "author": [
+      {
+        "given": "Luis G.",
+        "family": "Hernandez-Rojas"
+      },
+      {
+        "given": "Jessica",
+        "family": "Cantillo-Negrete"
+      },
+      {
+        "given": "Omar",
+        "family": "Mendoza-Montoya"
+      },
+      {
+        "given": "Ruben I.",
+        "family": "Carino-Escobar"
+      },
+      {
+        "given": "Ismael",
+        "family": "Leyva-Martinez"
+      },
+      {
+        "given": "Ana V.",
+        "family": "Aguirre-Guemez"
+      },
+      {
+        "given": "Aida",
+        "family": "Barrera-Ortiz"
+      },
+      {
+        "given": "Paul",
+        "family": "Carrillo-Mora"
+      },
+      {
+        "given": "Javier M.",
+        "family": "Antelis"
+      }
+    ],
+    "container-title": "IEEE Access",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "",
+    "page": "46834-46852",
+    "URL": "https://doi.org/10.1109/access.2022.3170906",
+    "DOI": "10.1109/access.2022.3170906"
+  },
+  {
+    "id": "a36",
+    "type": "chapter",
+    "title": "Development of NASA-TLX (Task Load Index): Results of Empirical and Theoretical Research",
+    "author": [
+      {
+        "given": "Sandra G.",
+        "family": "Hart"
+      },
+      {
+        "given": "Lowell E.",
+        "family": "Staveland"
+      }
+    ],
+    "container-title": "Human Mental Workload, Advances in Psychology",
+    "issued": {
+      "date-parts": [
+        [
+          1988
+        ]
+      ]
+    },
+    "volume": "52",
+    "issue": "",
+    "page": "139-183",
+    "URL": "https://doi.org/10.1016/s0166-4115(08)62386-9",
+    "DOI": "10.1016/s0166-4115(08)62386-9"
+  },
+  {
+    "id": "a61",
+    "type": "article-journal",
+    "title": "Establishing a standardized clinical assessment tool of pathologic and prosthetic hand function: Normative data, reliability, and validity",
+    "author": [
+      {
+        "given": "Colin M.",
+        "family": "Light"
+      },
+      {
+        "given": "Paul H.",
+        "family": "Chappell"
+      },
+      {
+        "given": "Peter J.",
+        "family": "Kyberd"
+      }
+    ],
+    "container-title": "Archives of Physical Medicine and Rehabilitation",
+    "issued": {
+      "date-parts": [
+        [
+          2002
+        ]
+      ]
+    },
+    "volume": "83",
+    "issue": "6",
+    "page": "776-783",
+    "URL": "https://doi.org/10.1053/apmr.2002.32737",
+    "DOI": "10.1053/apmr.2002.32737"
+  },
+  {
+    "id": "a62",
+    "type": "article-journal",
+    "title": "Adult Norms for the Box and Block Test of Manual Dexterity",
+    "author": [
+      {
+        "given": "Virgil",
+        "family": "Mathiowetz"
+      },
+      {
+        "given": "Gloria",
+        "family": "Volland"
+      },
+      {
+        "given": "Nancy",
+        "family": "Kashman"
+      },
+      {
+        "given": "Karen",
+        "family": "Weber"
+      }
+    ],
+    "container-title": "American Journal of Occupational Therapy",
+    "issued": {
+      "date-parts": [
+        [
+          1985
+        ]
+      ]
+    },
+    "volume": "39",
+    "issue": "6",
+    "page": "386-391",
+    "URL": "https://doi.org/10.5014/ajot.39.6.386",
+    "DOI": "10.5014/ajot.39.6.386"
+  },
+  {
+    "id": "a63",
+    "type": "article-journal",
+    "title": "The post-stroke hemiplegic patient. 1. a method for evaluation of physical performance",
+    "author": [
+      {
+        "given": "AR",
+        "family": "Fugl-Meyer"
+      },
+      {
+        "given": "L",
+        "family": "Jääskö"
+      },
+      {
+        "given": "I",
+        "family": "Leyman"
+      },
+      {
+        "given": "S",
+        "family": "Olsson"
+      },
+      {
+        "given": "S.",
+        "family": "Steglind"
+      }
+    ],
+    "container-title": "Scandinavian Journal of Rehabilitation Medicine",
+    "issued": {
+      "date-parts": [
+        [
+          1975
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "1",
+    "page": "13-31",
+    "URL": "https://doi.org/10.2340/1650197771331",
+    "DOI": "10.2340/1650197771331"
+  },
+  {
+    "id": "a64",
+    "type": "article-journal",
+    "title": "A performance test for assessment of upper limb function in physical rehabilitation treatment and research",
+    "author": [
+      {
+        "given": "Ronald C.",
+        "family": "Lyle"
+      }
+    ],
+    "container-title": "International Journal of Rehabilitation Research",
+    "issued": {
+      "date-parts": [
+        [
+          1981
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "483-492",
+    "URL": "https://doi.org/10.1097/00004356-198112000-00001",
+    "DOI": "10.1097/00004356-198112000-00001"
+  },
+  {
+    "id": "o63",
+    "type": "manuscript",
+    "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
+    "author": [
+      {
+        "given": "Qixiu",
+        "family": "Li"
+      },
+      {
+        "given": "Yaobo",
+        "family": "Liang"
+      },
+      {
+        "given": "Zeyu",
+        "family": "Wang"
+      },
+      {
+        "given": "Lin",
+        "family": "Luo"
+      },
+      {
+        "given": "Xi",
+        "family": "Chen"
+      },
+      {
+        "given": "Mozheng",
+        "family": "Liao"
+      },
+      {
+        "given": "Fangyun",
+        "family": "Wei"
+      },
+      {
+        "given": "Yu",
+        "family": "Deng"
+      },
+      {
+        "given": "Sicheng",
+        "family": "Xu"
+      },
+      {
+        "given": "Yizhong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xiaofan",
+        "family": "Wang"
+      },
+      {
+        "given": "Bei",
+        "family": "Liu"
+      },
+      {
+        "given": "Jianlong",
+        "family": "Fu"
+      },
+      {
+        "given": "Jianmin",
+        "family": "Bao"
+      },
+      {
+        "given": "Dong",
+        "family": "Chen"
+      },
+      {
+        "given": "Yuanchun",
+        "family": "Shi"
+      },
+      {
+        "given": "Jiaolong",
+        "family": "Yang"
+      },
+      {
+        "given": "Baining",
+        "family": "Guo"
+      }
+    ],
+    "container-title": "arXiv preprint arXiv:2411.19650",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "URL": "https://arxiv.org/abs/2411.19650"
+  },
+  {
+    "id": "a69",
+    "type": "article-journal",
+    "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+    "author": [
+      {
+        "given": "Cheng",
+        "family": "Chi"
+      },
+      {
+        "given": "Zhenjia",
+        "family": "Xu"
+      },
+      {
+        "given": "Siyuan",
+        "family": "Feng"
+      },
+      {
+        "given": "Eric",
+        "family": "Cousineau"
+      },
+      {
+        "given": "Yilun",
+        "family": "Du"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Burchfiel"
+      },
+      {
+        "given": "Russ",
+        "family": "Tedrake"
+      },
+      {
+        "given": "Shuran",
+        "family": "Song"
+      }
+    ],
+    "container-title": "The International Journal of Robotics Research",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "44",
+    "issue": "10-11",
+    "page": "1684-1704",
+    "URL": "https://doi.org/10.1177/02783649241273668",
+    "DOI": "10.1177/02783649241273668"
+  }
+]

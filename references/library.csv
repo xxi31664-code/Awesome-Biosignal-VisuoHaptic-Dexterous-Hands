@@ -1,0 +1,145 @@
+number,source_id,title,year,doi,evidence_access,source_url
+1,o03,Upper-Limb Prosthetics: Critical Factors in Device Abandonment,2007,10.1097/phm.0b013e3181587f6c,primary_abstract,https://doi.org/10.1097/phm.0b013e3181587f6c
+2,o04,Literature Review on Needs of Upper Limb Prosthesis Users,2016,10.3389/fnins.2016.00209,targeted_full_text_checked,https://doi.org/10.3389/fnins.2016.00209
+3,o28,Myoelectric forearm prostheses: State of the art from a user-centered perspective,2011,10.1682/jrrd.2010.08.0161,primary_abstract,https://doi.org/10.1682/jrrd.2010.08.0161
+4,o20,Tactile Sensing-From Humans to Humanoids,2010,10.1109/tro.2009.2033627,author_abstract_browser,https://doi.org/10.1109/tro.2009.2033627
+5,o21,Tactile sensing in dexterous robot hands - Review,2015,10.1016/j.robot.2015.07.015,publisher_abstract_browser,https://doi.org/10.1016/j.robot.2015.07.015
+6,o24,"Wearable Haptic Systems for the Fingertip and the Hand: Taxonomy, Review, and Perspectives",2017,10.1109/toh.2017.2689006,primary_abstract,https://doi.org/10.1109/toh.2017.2689006
+7,a01,Sensory feedback in upper limb prosthetics,2013,10.1586/erd.12.68,primary_abstract,https://doi.org/10.1586/erd.12.68
+8,o08,Mechanical design and performance specifications of anthropomorphic prosthetic hands: A review,2013,10.1682/jrrd.2011.10.0188,primary_abstract,https://doi.org/10.1682/jrrd.2011.10.0188
+9,o22,A review on sensory perception for dexterous robotic manipulation,2022,10.1177/17298806221095974,publisher_deposited_abstract,https://doi.org/10.1177/17298806221095974
+10,o27,Tactile and Vision Perception for Intelligent Humanoids,2022,10.1002/aisy.202100074,publisher_deposited_abstract,https://doi.org/10.1002/aisy.202100074
+11,o25,"Electrotactile Feedback Applications for Hand and Arm Interactions: A Systematic Review, Meta-Analysis, and Future Directions",2022,10.1109/toh.2022.3189866,primary_abstract,https://doi.org/10.1109/toh.2022.3189866
+12,o26,When to use vibrotactile displays? A meta-analysis for the role of vibrotactile displays in human-computer interaction,2022,10.1016/j.apergo.2022.103802,primary_abstract,https://doi.org/10.1016/j.apergo.2022.103802
+13,o36,Electromyogram pattern recognition for control of powered upper-limb prostheses: State of the art and challenges for clinical use,2011,10.1682/jrrd.2010.09.0177,primary_abstract,https://doi.org/10.1682/jrrd.2010.09.0177
+14,o43,Advances in HD-EMG interfaces and spatial algorithms for upper limb prosthetic control,2025,10.3389/fnins.2025.1655257,targeted_full_text_checked,https://doi.org/10.3389/fnins.2025.1655257
+15,o52,A review on EMG/EEG based control scheme of upper limb rehabilitation robots for stroke patients,2023,10.1016/j.heliyon.2023.e18308,targeted_full_text_checked,https://doi.org/10.1016/j.heliyon.2023.e18308
+16,o62,A Survey on Vision-Language-Action Models for Embodied AI,2026,10.1109/tnnls.2025.3650584,primary_abstract,https://doi.org/10.1109/tnnls.2025.3650584
+17,a65,SANRA-a scale for the quality assessment of narrative review articles,2019,10.1186/s41073-019-0064-8,targeted_full_text_checked,https://doi.org/10.1186/s41073-019-0064-8
+18,o02,"On grasp choice, grasp models, and the design of hands for manufacturing tasks",1989,10.1109/70.34763,targeted_full_text_checked,https://doi.org/10.1109/70.34763
+19,o05,Wearable Robots: Biomechatronic Exoskeletons,2008,10.1002/9780470987667,publisher_book_overview,https://doi.org/10.1002/9780470987667
+20,o06,Exo-Glove: A Wearable Robot for the Hand with a Soft Tendon Routing System,2015,10.1109/mra.2014.2362863,institutional_author_abstract,https://doi.org/10.1109/mra.2014.2362863
+21,o07,Multisensory five-finger dexterous hand: The DLR/HIT Hand II,2008,10.1109/iros.2008.4650624,institutional_repository_record,https://doi.org/10.1109/iros.2008.4650624
+22,a71,"The SoftHand Pro: Functional evaluation of a novel, flexible, and robust myoelectric prosthesis",2018,10.1371/journal.pone.0205653,targeted_full_text_checked,https://doi.org/10.1371/journal.pone.0205653
+23,a99,The Hannes hand prosthesis replicates the key biological properties of the human hand,2020,10.1126/scirobotics.abb0467,primary_abstract,https://doi.org/10.1126/scirobotics.abb0467
+24,o01,CRAFT: A Tendon-Driven Hand with Hybrid Hard-Soft Compliance,2026,10.15607/rss.2026.xxii.192,official_proceedings_abstract,https://doi.org/10.15607/rss.2026.xxii.192
+25,o09,Soft robotic glove for combined assistance and at-home rehabilitation,2015,10.1016/j.robot.2014.08.014,publisher_abstract_browser,https://doi.org/10.1016/j.robot.2014.08.014
+26,a104,The Application of Soft Robotic Gloves in Stroke Patients: A Systematic Review and Meta-Analysis of Randomized Controlled Trials,2023,10.3390/brainsci13060900,targeted_full_text_checked,https://doi.org/10.3390/brainsci13060900
+27,a106,Efficacy of a soft robotic exoskeleton for upper-limb rehabilitation in subacute stroke inpatient rehabilitation: a randomised controlled trial,2026,10.1186/s12984-026-02133-0,targeted_full_text_checked,https://doi.org/10.1186/s12984-026-02133-0
+28,o10,Design of a SMA-based soft composite structure for wearable rehabilitation gloves,2023,10.3389/fnbot.2023.1047493,targeted_full_text_checked,https://doi.org/10.3389/fnbot.2023.1047493
+29,o11,Numerical and Experimental Study of a Wearable Exo-Glove for Telerehabilitation Application Using Shape Memory Alloy Actuators,2024,10.3390/act13100409,publisher_deposited_abstract,https://doi.org/10.3390/act13100409
+30,o12,A soft wearable exoglove for rehabilitation assistance: a novel application of knitted shape-memory alloy as a flexible actuator,2024,10.1186/s40691-024-00377-9,publisher_deposited_abstract,https://doi.org/10.1186/s40691-024-00377-9
+31,o13,Design of soft glove for stroke patient rehabilitation using pretrained SMA actuators,2026,10.1016/j.sna.2025.117414,publisher_abstract_browser,https://doi.org/10.1016/j.sna.2025.117414
+32,o55,A lightweight prosthetic hand with 19-DOF dexterity and human-level functions,2025,10.1038/s41467-025-56352-5,primary_abstract,https://doi.org/10.1038/s41467-025-56352-5
+33,o14,Shape memory alloys actuated upper limb devices: A review,2023,10.1016/j.snr.2023.100160,publisher_abstract_browser,https://doi.org/10.1016/j.snr.2023.100160
+34,o15,"A review of shape memory alloy research, applications and opportunities",2014,10.1016/j.matdes.2013.11.084,publisher_abstract_browser,https://doi.org/10.1016/j.matdes.2013.11.084
+35,a02,Sensory Feedback for Upper-Limb Prostheses: Opportunities and Barriers,2022,10.1109/tnsre.2022.3159186,primary_abstract,https://doi.org/10.1109/tnsre.2022.3159186
+36,a85,Grasp Pre-shape Selection by Synthetic Training: Eye-in-hand Shared Control on the Hannes Prosthesis,2022,10.1109/iros47612.2022.9981035,targeted_full_text_checked,https://doi.org/10.1109/iros47612.2022.9981035
+37,o17,The Power of the Senses: Generalizable Manipulation from Vision and Touch through Masked Multimodal Learning,2024,10.1109/iros58592.2024.10802719,targeted_full_text_checked,https://doi.org/10.1109/iros58592.2024.10802719
+38,o23,GelSight: High-Resolution Robot Tactile Sensors for Estimating Geometry and Force,2017,10.3390/s17122762,targeted_full_text_checked,https://doi.org/10.3390/s17122762
+39,a70,DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor With Application to In-Hand Manipulation,2020,10.1109/lra.2020.2977257,author_abstract_browser,https://doi.org/10.1109/lra.2020.2977257
+40,o16,Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity,2026,10.1126/scirobotics.ady2869,primary_abstract,https://doi.org/10.1126/scirobotics.ady2869
+41,o19,Transferable Tactile Transformers for Representation Learning Across Diverse Sensors and Tasks,2025,,targeted_full_text_checked,https://proceedings.mlr.press/v270/zhao25c.html
+42,o18,ViTacFormer: Learning Cross-Modal Representation for Visuo-Tactile Dexterous Manipulation,2026,10.15607/rss.2026.xxii.129,official_proceedings_abstract,https://doi.org/10.15607/rss.2026.xxii.129
+43,a73,Vibro- and Electrotactile User Feedback on Hand Opening for Myoelectric Forearm Prostheses,2012,10.1109/tbme.2012.2200678,primary_abstract,https://doi.org/10.1109/tbme.2012.2200678
+44,a74,Vibrotactile grasping force and hand aperture feedback for myoelectric forearm prosthesis users,2015,10.1177/0309364614522260,primary_abstract,https://doi.org/10.1177/0309364614522260
+45,a77,EMG Biofeedback for online predictive control of grasping force in a myoelectric prosthesis,2015,10.1186/s12984-015-0047-z,targeted_full_text_checked,https://doi.org/10.1186/s12984-015-0047-z
+46,a78,Electrotactile EMG feedback improves the control of prosthesis grasping force,2016,10.1088/1741-2560/13/5/056010,primary_abstract,https://doi.org/10.1088/1741-2560/13/5/056010
+47,a79,Integrated and flexible multichannel interface for electrotactile stimulation,2016,10.1088/1741-2560/13/4/046014,primary_abstract,https://doi.org/10.1088/1741-2560/13/4/046014
+48,a80,Multichannel Electrotactile Feedback With Spatial and Mixed Coding for Closed-Loop Control of Grasping Force in Hand Prostheses,2017,10.1109/tnsre.2016.2550864,primary_abstract,https://doi.org/10.1109/tnsre.2016.2550864
+49,a18,Electrotactile feedback improves performance and facilitates learning in the routine grasping task,2016,10.4081/ejtm.2016.6069,targeted_full_text_checked,https://doi.org/10.4081/ejtm.2016.6069
+50,a83,Substitutive proprioception feedback of a prosthetic wrist by electrotactile stimulation,2023,10.3389/fnins.2023.1135687,targeted_full_text_checked,https://doi.org/10.3389/fnins.2023.1135687
+51,a113,The Impact of Size and Position of Reference Electrode on the Localization of Biphasic Electrotactile Stimulation on the Fingertips,2022,10.1109/toh.2022.3141187,primary_abstract,https://doi.org/10.1109/toh.2022.3141187
+52,a114,The Impact of Stimulation Intensity on Spatial Discrimination with Multi-Pad Finger Electrode,2021,10.3390/app112110231,publisher_deposited_abstract,https://doi.org/10.3390/app112110231
+53,a111,Design and Evaluation of Electrotactile Rendering Effects for Finger-Based Interactions in Virtual Reality,2022,10.1145/3562939.3565634,institutional_author_abstract,https://doi.org/10.1145/3562939.3565634
+54,a112,"Design, evaluation and calibration of wearable electrotactile interfaces for enhancing contact information in virtual reality",2023,10.1016/j.cag.2023.01.013,institutional_author_abstract,https://doi.org/10.1016/j.cag.2023.01.013
+55,a84,The impact of the stimulation frequency on closed-loop control with electrotactile feedback,2015,10.1186/s12984-015-0022-8,targeted_full_text_checked,https://doi.org/10.1186/s12984-015-0022-8
+56,a89,Humans can integrate feedback of discrete events in their sensorimotor control of a robotic hand,2014,10.1007/s00221-014-4024-8,primary_abstract,https://doi.org/10.1007/s00221-014-4024-8
+57,a87,"Non-Invasive, Temporally Discrete Feedback of Object Contact and Release Improves Grasp Control of Closed-Loop Myoelectric Transradial Prostheses",2016,10.1109/tnsre.2015.2500586,primary_abstract,https://doi.org/10.1109/tnsre.2015.2500586
+58,a88,Discrete Vibro-Tactile Feedback Prevents Object Slippage in Hand Prostheses More Intuitively Than Other Modalities,2018,10.1109/tnsre.2018.2851617,primary_abstract,https://doi.org/10.1109/tnsre.2018.2851617
+59,a86,A cosmetic prosthetic digit with bioinspired embedded touch feedback,2017,10.1109/icorr.2017.8009402,primary_abstract,https://doi.org/10.1109/icorr.2017.8009402
+60,a06,The neural basis of perceived intensity in natural and artificial touch,2016,10.1126/scitranslmed.aaf5187,primary_abstract,https://doi.org/10.1126/scitranslmed.aaf5187
+61,a07,Biomimetic sensory feedback through peripheral nerve stimulation improves dexterous use of a bionic hand,2019,10.1126/scirobotics.aax2352,primary_abstract,https://doi.org/10.1126/scirobotics.aax2352
+62,a08,Restoring the sense of touch with a prosthetic hand through a brain interface,2013,10.1073/pnas.1221113110,primary_abstract,https://doi.org/10.1073/pnas.1221113110
+63,a09,A brain-computer interface that evokes tactile sensations improves robotic arm control,2021,10.1126/science.abd0380,primary_abstract,https://doi.org/10.1126/science.abd0380
+64,a23,Augmented reality improves myoelectric prosthesis training,2014,10.1515/ijdhd-2014-0327,publisher_abstract_browser,https://doi.org/10.1515/ijdhd-2014-0327
+65,a82,Development and Assessment of an Augmented Reality Feedback System for Prosthesis Users,2024,10.57922/mec.2499,conference_deposited_abstract,https://doi.org/10.57922/mec.2499
+66,a122,Augmented reality for advanced prosthetic training in non-amputees,2026,10.1371/journal.pone.0338607,targeted_full_text_checked,https://doi.org/10.1371/journal.pone.0338607
+67,a115,Humans Can Integrate Augmented Reality Feedback in Their Sensorimotor Control of a Robotic Hand,2017,10.1109/thms.2016.2611998,institutional_author_abstract,https://doi.org/10.1109/thms.2016.2611998
+68,a76,Building an internal model of a myoelectric prosthesis via closed-loop control for consistent and routine grasping,2015,10.1007/s00221-015-4257-1,primary_abstract,https://doi.org/10.1007/s00221-015-4257-1
+69,a16,The clinical relevance of advanced artificial feedback in the control of a multi-functional myoelectric prosthesis,2018,10.1186/s12984-018-0371-1,targeted_full_text_checked,https://doi.org/10.1186/s12984-018-0371-1
+70,a15,Closed-Loop Control of Grasping With a Myoelectric Hand Prosthesis: Which Are the Relevant Feedback Variables for Force Control?,2014,10.1109/tnsre.2014.2318431,primary_abstract,https://doi.org/10.1109/tnsre.2014.2318431
+71,a75,Sensory Feedback in Prosthetics: A Standardized Test Bench for Closed-Loop Control,2015,10.1109/tnsre.2014.2371238,primary_abstract,https://doi.org/10.1109/tnsre.2014.2371238
+72,a25,Shared human-robot proportional control of a dexterous myoelectric prosthesis,2019,10.1038/s42256-019-0093-5,publisher_abstract_browser,https://doi.org/10.1038/s42256-019-0093-5
+73,a81,A Review of Sensory Feedback in Upper-Limb Prostheses From the Perspective of Human Motor Control,2020,10.3389/fnins.2020.00345,targeted_full_text_checked,https://doi.org/10.3389/fnins.2020.00345
+74,o34,A new strategy for multifunction myoelectric control,1993,10.1109/10.204774,primary_abstract,https://doi.org/10.1109/10.204774
+75,o35,"A robust, real-time control scheme for multifunction myoelectric control",2003,10.1109/tbme.2003.813539,primary_abstract,https://doi.org/10.1109/tbme.2003.813539
+76,o40,Feature reduction and selection for EMG signal classification,2012,10.1016/j.eswa.2012.01.102,publisher_abstract_browser,https://doi.org/10.1016/j.eswa.2012.01.102
+77,o42,Myoelectric control of prosthetic hands: state-of-the-art review,2016,10.2147/mder.s91102,targeted_full_text_checked,https://doi.org/10.2147/mder.s91102
+78,o33,A feature-free deep learning approach for midair hand gesture recognition from surface electromyogram (sEMG) data,2025,10.55730/1300-0632.4152,publisher_deposited_abstract,https://doi.org/10.55730/1300-0632.4152
+79,o41,Surface EMG in advanced hand prosthetics,2009,10.1007/s00422-008-0278-1,primary_abstract,https://doi.org/10.1007/s00422-008-0278-1
+80,o31,A Novel TCN-LSTM Hybrid Model for sEMG-Based Continuous Estimation of Wrist Joint Angles,2024,10.3390/s24175631,targeted_full_text_checked,https://doi.org/10.3390/s24175631
+81,o29,Proportional and Simultaneous Real-Time Control of the Full Human Hand From High-Density Electromyography,2023,10.1109/tnsre.2023.3295060,targeted_full_text_checked,https://doi.org/10.1109/tnsre.2023.3295060
+82,o30,Simultaneous and proportional control of wrist and hand movements by decoding motor unit discharges in real time,2021,10.1088/1741-2552/abf186,primary_abstract,https://doi.org/10.1088/1741-2552/abf186
+83,o37,The Extraction of Neural Information from the Surface EMG for the Control of Upper-Limb Prostheses: Emerging Avenues and Challenges,2014,10.1109/tnsre.2014.2305111,primary_abstract,https://doi.org/10.1109/tnsre.2014.2305111
+84,o38,Characterization of a Benchmark Database for Myoelectric Movement Classification,2015,10.1109/tnsre.2014.2328495,primary_abstract,https://doi.org/10.1109/tnsre.2014.2328495
+85,o39,Building the Ninapro database: A resource for the biorobotics community,2012,10.1109/biorob.2012.6290287,official_dataset_documentation,https://doi.org/10.1109/biorob.2012.6290287
+86,a41,Long term stability of surface EMG pattern classification for prosthetic control,2013,10.1109/embc.2013.6610327,primary_abstract,https://doi.org/10.1109/embc.2013.6610327
+87,a103,Multiday Evaluation of Techniques for EMG-Based Classification of Hand Motions,2019,10.1109/jbhi.2018.2864335,primary_abstract,https://doi.org/10.1109/jbhi.2018.2864335
+88,a43,Adaptive Pattern Recognition of Myoelectric Signals: Exploration of Conceptual Framework and Practical Algorithms,2009,10.1109/tnsre.2009.2023282,primary_abstract,https://doi.org/10.1109/tnsre.2009.2023282
+89,o32,Reducing user training burden for myoelectric prosthetic hand control with CNN-LDA temporal-spectral transfer learning,2026,10.1016/j.birob.2026.100291,publisher_methods_browser,https://doi.org/10.1016/j.birob.2026.100291
+90,a38,Real-Time and Offline Evaluation of Myoelectric Pattern Recognition for the Decoding of Hand Movements,2021,10.3390/s21165677,targeted_full_text_checked,https://doi.org/10.3390/s21165677
+91,a108,Offline Evaluation Matters: Investigation of the Influence of Offline Performance on Real-Time Operation of Electromyography-Based Neural-Machine Interfaces,2023,10.1109/tnsre.2022.3226229,primary_abstract,https://doi.org/10.1109/tnsre.2022.3226229
+92,a110,"Offline Evaluation Matters: Investigation of the Influence of Offline Performance of EMG-Based Neural-Machine Interfaces on User Adaptation, Cognitive Load, and Physical Efforts in a Real-Time Application",2023,10.1109/tnsre.2023.3297448,primary_abstract,https://doi.org/10.1109/tnsre.2023.3297448
+93,a47,Big data in myoelectric control: large multi-user models enable robust zero-shot EMG-based discrete gesture recognition,2024,10.3389/fbioe.2024.1463377,targeted_full_text_checked,https://doi.org/10.3389/fbioe.2024.1463377
+94,a48,A generic non-invasive neuromotor interface for human-computer interaction,2025,10.1038/s41586-025-09255-w,targeted_full_text_checked,https://doi.org/10.1038/s41586-025-09255-w
+95,a109,Resolving the Limb Position Effect in Myoelectric Pattern Recognition,2011,10.1109/tnsre.2011.2163529,primary_abstract,https://doi.org/10.1109/tnsre.2011.2163529
+96,a118,A Consecutive Multi-Day High-Density Surface Electromyography Dataset Comprising 7 Grasps and 11 Gestures,2025,10.1038/s41597-025-05733-y,targeted_full_text_checked,https://doi.org/10.1038/s41597-025-05733-y
+97,o44,What is the Bereitschaftspotential?,2006,10.1016/j.clinph.2006.04.025,primary_abstract,https://doi.org/10.1016/j.clinph.2006.04.025
+98,o49,Event-related EEG/MEG synchronization and desynchronization: basic principles,1999,10.1016/s1388-2457(99)00141-8,primary_abstract,https://doi.org/10.1016/s1388-2457(99)00141-8
+99,o45,Enhancing Visual-Guided Motor Imagery Performance via Sensory Threshold Somatosensory Electrical Stimulation Training,2023,10.1109/tbme.2022.3202189,primary_abstract,https://doi.org/10.1109/tbme.2022.3202189
+100,o50,Brain-computer interfaces for communication and control,2002,10.1016/s1388-2457(02)00057-3,primary_abstract,https://doi.org/10.1016/s1388-2457(02)00057-3
+101,o51,"Brain Computer Interfaces, a Review",2012,10.3390/s120201211,targeted_full_text_checked,https://doi.org/10.3390/s120201211
+102,o46,SSVEP-Based Brain Computer Interface Controlled Soft Robotic Glove for Post-Stroke Hand Function Rehabilitation,2022,10.1109/tnsre.2022.3185262,primary_abstract,https://doi.org/10.1109/tnsre.2022.3185262
+103,o47,State-Based Decoding of Continuous Hand Movements Using EEG Signals,2023,10.1109/access.2023.3270803,metadata_only,https://doi.org/10.1109/access.2023.3270803
+104,a96,Combining brain-computer interfaces and assistive technologies: state-of-the-art and challenges,2010,10.3389/fnins.2010.00161,primary_abstract,https://doi.org/10.3389/fnins.2010.00161
+105,a50,Brain-machine interface in chronic stroke rehabilitation: A controlled study,2013,10.1002/ana.23879,primary_abstract,https://doi.org/10.1002/ana.23879
+106,a51,Brain-actuated functional electrical stimulation elicits lasting arm motor recovery after stroke,2018,10.1038/s41467-018-04673-z,targeted_full_text_checked,https://doi.org/10.1038/s41467-018-04673-z
+107,a117,The ReHand-BCI trial: a randomized controlled trial of a brain-computer interface for upper extremity stroke neurorehabilitation,2025,10.3389/fnins.2025.1579988,targeted_full_text_checked,https://doi.org/10.3389/fnins.2025.1579988
+108,o53,EEG-EMG Correlation Analysis with Linear and Nonlinear Coupling Methods Across Four Motor Tasks,2021,10.1109/embc46164.2021.9629969,primary_abstract,https://doi.org/10.1109/embc46164.2021.9629969
+109,o54,Fine-Grained Upper Limb Force Control Relies on Distributed Functional Connectivity During Motor Planning: A Scalp EEG Study,2026,10.1109/tnsre.2026.3691778,primary_abstract,https://doi.org/10.1109/tnsre.2026.3691778
+110,a52,A Randomized Controlled Trial of EEG-Based Motor Imagery Brain-Computer Interface Robotic Rehabilitation for Stroke,2015,10.1177/1550059414522229,primary_abstract,https://doi.org/10.1177/1550059414522229
+111,o60,A Function-Structure-Integrated Optical Fingertip with Rigid-Soft Coupling Enabling Self-Decoupled Multimodal Underwater Sensing,2026,10.1002/adfm.202522722,publisher_deposited_abstract,https://doi.org/10.1002/adfm.202522722
+112,o61,A Bioinspired 3D Tactile Force Sensor under Deep-Sea High Hydrostatic Pressure Environments for Underwater Robotic Adaptive Grasping,2026,10.1021/acsami.5c20573,primary_abstract,https://doi.org/10.1021/acsami.5c20573
+113,a27,Tactile Sensing Enables Shared Control of Prosthetic Hand with Multi-Stage Grasping and Force Level Switching Functions,2026,10.26599/tst.2025.9010070,primary_abstract_with_targeted_methods_browser,https://doi.org/10.26599/tst.2025.9010070
+114,a28,Closed-Loop Shared Proportional Position Control of a Prosthetic Hand Using Sonomyography,2024,10.1109/biorob60516.2024.10719773,publisher_abstract_browser,https://doi.org/10.1109/biorob60516.2024.10719773
+115,a34,Trust in Automation: Designing for Appropriate Reliance,2004,10.1518/hfes.46.1.50.30392,prior_targeted_full_text_check_reassessed,https://doi.org/10.1518/hfes.46.1.50.30392
+116,a97,"Transparency improves the accuracy of automation use, but automation confidence information does not",2024,10.1186/s41235-024-00599-x,targeted_full_text_checked,https://doi.org/10.1186/s41235-024-00599-x
+117,a116,"Assessing the Effect of DESC-Feedback on Cognitive Load, Gaze Behavior, and Motor Performance During Manipulation Tasks Performed With Hand Prosthesis",2026,10.1109/tnsre.2026.3719427,prior_targeted_full_text_check_reassessed,https://doi.org/10.1109/tnsre.2026.3719427
+118,a120,Autonomous Slip-Prevention Grip Force Control and Its Potential in Shared Control of Robotic Prosthetic Hands,2026,10.1109/tmrb.2025.3644009,publisher_abstract_browser,https://doi.org/10.1109/tmrb.2025.3644009
+119,a119,Examining the physical and psychological effects of combining multimodal feedback with continuous control in prosthetic hands,2025,10.1038/s41598-025-87048-x,targeted_full_text_checked,https://doi.org/10.1038/s41598-025-87048-x
+120,a49,A comparison of the real-time controllability of pattern recognition to conventional myoelectric control for discrete and simultaneous movements,2014,10.1186/1743-0003-11-5,primary_abstract,https://doi.org/10.1186/1743-0003-11-5
+121,a04,Restoring Natural Sensory Feedback in Real-Time Bidirectional Hand Prostheses,2014,10.1126/scitranslmed.3006820,primary_abstract,https://doi.org/10.1126/scitranslmed.3006820
+122,a05,A neural interface provides long-term stable natural touch perception,2014,10.1126/scitranslmed.3008669,primary_abstract,https://doi.org/10.1126/scitranslmed.3008669
+123,a12,Sensory Feedback in Hand Prostheses: A Prospective Study of Everyday Use,2020,10.3389/fnins.2020.00663,targeted_full_text_checked,https://doi.org/10.3389/fnins.2020.00663
+124,a13,"Long-Term Home-Use of Sensory-Motor-Integrated Bidirectional Bionic Prosthetic Arms Promotes Functional, Perceptual, and Cognitive Changes",2020,10.3389/fnins.2020.00120,targeted_full_text_checked,https://doi.org/10.3389/fnins.2020.00120
+125,a14,Home Use of a Neural-connected Sensory Prosthesis Provides the Functional and Psychosocial Experience of Having a Hand Again,2018,10.1038/s41598-018-26952-x,targeted_full_text_checked,https://doi.org/10.1038/s41598-018-26952-x
+126,a10,Self-Contained Neuromusculoskeletal Arm Prostheses,2020,10.1056/nejmoa1917537,targeted_full_text_checked,https://doi.org/10.1056/nejmoa1917537
+127,a11,A highly integrated bionic hand with neural control and feedback for use in daily life,2023,10.1126/scirobotics.adf7360,primary_abstract,https://doi.org/10.1126/scirobotics.adf7360
+128,o48,Applying Action Observation During a Brain-Computer Interface on Upper Limb Recovery in Chronic Stroke Patients,2023,10.1109/access.2023.3236182,metadata_only,https://doi.org/10.1109/access.2023.3236182
+129,o58,Effect of Robot-Assisted Training on EEG-Derived Movement-Related Cortical Potentials for Post-Stroke Rehabilitation-A Case Series Study,2021,10.1109/access.2021.3127939,publisher_abstract_browser,https://doi.org/10.1109/access.2021.3127939
+130,a53,Brain-computer interfaces for post-stroke motor rehabilitation: a meta-analysis,2018,10.1002/acn3.544,targeted_full_text_checked,https://doi.org/10.1002/acn3.544
+131,o57,Recommendations for Upper Limb Motor Recovery: An Overview of the UK and European Rehabilitation after Stroke Guidelines (2023),2024,10.3390/healthcare12141433,targeted_full_text_checked,https://doi.org/10.3390/healthcare12141433
+132,a107,Effects and neural mechanisms of a brain-computer interface-controlled soft robotic glove on upper limb function in patients with subacute stroke: a randomized controlled fNIRS study,2025,10.1186/s12984-025-01704-x,targeted_full_text_checked,https://doi.org/10.1186/s12984-025-01704-x
+133,a58,Robot assisted training for the upper limb after stroke (RATULS): a multicentre randomised controlled trial,2019,10.1016/s0140-6736(19)31055-4,targeted_full_text_checked,https://doi.org/10.1016/s0140-6736(19)31055-4
+134,a57,Robot-Assisted Therapy for Long-Term Upper-Limb Impairment after Stroke,2010,10.1056/nejmoa0911341,primary_abstract,https://doi.org/10.1056/nejmoa0911341
+135,a59,"Electromechanical and robot-assisted arm training for improving activities of daily living, arm function, and arm muscle strength after stroke",2018,10.1002/14651858.cd006876.pub5,primary_abstract_and_version_relation,https://doi.org/10.1002/14651858.CD006876.pub5
+136,o59,Exploring planet geology through force-feedback telemanipulation from orbit,2022,10.1126/scirobotics.abl6307,primary_abstract,https://doi.org/10.1126/scirobotics.abl6307
+137,o56,Brain-Computer Interface Controlled Functional Electrical Stimulation: Evaluation With Healthy Subjects and Spinal Cord Injury Patients,2022,10.1109/access.2022.3170906,metadata_only,https://doi.org/10.1109/access.2022.3170906
+138,a36,Development of NASA-TLX (Task Load Index): Results of Empirical and Theoretical Research,1988,10.1016/s0166-4115(08)62386-9,targeted_full_text_checked,https://doi.org/10.1016/s0166-4115(08)62386-9
+139,a61,"Establishing a standardized clinical assessment tool of pathologic and prosthetic hand function: Normative data, reliability, and validity",2002,10.1053/apmr.2002.32737,primary_abstract,https://doi.org/10.1053/apmr.2002.32737
+140,a62,Adult Norms for the Box and Block Test of Manual Dexterity,1985,10.5014/ajot.39.6.386,primary_abstract,https://doi.org/10.5014/ajot.39.6.386
+141,a63,The post-stroke hemiplegic patient. 1. a method for evaluation of physical performance,1975,10.2340/1650197771331,primary_abstract,https://doi.org/10.2340/1650197771331
+142,a64,A performance test for assessment of upper limb function in physical rehabilitation treatment and research,1981,10.1097/00004356-198112000-00001,bibliographic_instrument_provenance,https://doi.org/10.1097/00004356-198112000-00001
+143,o63,CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation,2024,,targeted_full_text_checked,https://arxiv.org/abs/2411.19650
+144,a69,Diffusion policy: Visuomotor policy learning via action diffusion,2025,10.1177/02783649241273668,publisher_deposited_abstract,https://doi.org/10.1177/02783649241273668

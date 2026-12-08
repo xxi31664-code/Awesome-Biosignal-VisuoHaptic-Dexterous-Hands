@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390pt" height="267pt" viewBox="0 0 390 267"><rect width="100%" height="100%" fill="white"/>
+<text x="12" y="21" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#111111" text-anchor="start">Closed-loop grasping across task phases</text>
+<text x="12" y="38" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#555555" text-anchor="start">Sensor, controller, actuator, and user-cue delays differ.</text>
+<rect x="12" y="57" width="167" height="72" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="21" y="75" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="start">1  Pre-contact vision</text>
+<text x="21" y="95" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Object geometry and pose</text>
+<text x="21" y="111" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Grasp candidate; pre-shaping</text>
+<rect x="211" y="57" width="167" height="72" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="220" y="75" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="start">2  Local contact sensing</text>
+<text x="220" y="95" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Contact onset; force; shear</text>
+<text x="220" y="111" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Slip estimate and validity</text>
+<rect x="211" y="171" width="167" height="72" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="220" y="189" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="start">3  Corrective control</text>
+<text x="220" y="209" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Force or position update</text>
+<text x="220" y="225" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Within the allowed envelope</text>
+<rect x="12" y="171" width="167" height="72" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="21" y="189" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="start">4  Physical state check</text>
+<text x="21" y="209" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Actuator response and limits</text>
+<text x="21" y="225" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="start">Stop, hold, or safe fallback</text>
+<polyline points="179,93 211,93" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="211,93 205.59731738588394,95.60979320466738 205.59731738588394,90.39020679533262" fill="#111111"/>
+<polyline points="294,129 294,171" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="294,171 291.39020679533263,165.59731738588394 296.60979320466737,165.59731738588394" fill="#111111"/>
+<polyline points="211,207 179,207" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="179,207 184.40268261411606,204.39020679533263 184.40268261411606,209.60979320466737" fill="#111111"/>
+<polyline points="96,171 96,129" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="96,129 98.60979320466738,134.40268261411606 93.39020679533262,134.40268261411606" fill="#111111"/>
+<text x="194" y="153" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">Re-estimate state during manipulation</text>
+</svg>

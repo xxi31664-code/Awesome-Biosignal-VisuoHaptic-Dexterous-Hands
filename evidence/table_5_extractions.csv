@@ -1,0 +1,17 @@
+Study and cohort,Interface and comparison,Main finding,Design interpretation,source_ids
+"Dosen et al. (2015) [45]
+10 able-bodied; 2 amputees",Visual EMG plus force feedback versus force feedback; routine grasping.,Able-bodied routine-grasp force error was 5 ± 4% versus 10 ± 8%.,The displayed command can aid prediction. Screen-based tasks and two amputees limit daily-use inference.,a77
+"Witteveen et al. (2015) [44]
+10 participants with upper-limb loss","Vibrotactile aperture/force feedback, no feedback, and vision in a virtual task.",Vibration improved correct responses versus no feedback; vision performed better.,State information was useful when vision was unavailable. Added value during unrestricted vision needs a separate test.,a74
+"Markovic et al. (2018) [69]
+6 amputees",Multivariable vibration; repeated prosthetic manipulation with and without feedback.,Task-dependent benefits; median workload 24% to 32% (P = .023); embodiment ratings increased.,"Performance, practice, workload, and embodiment can move differently.",a16
+"Zhuang et al. (2019) [72]
+Able-bodied and amputee experiments",Proportional myoelectric control with contact-based robotic assistance.,Reported greater grasp success and object hold times in virtual and physical tasks.,The assistance regulates contact. Abstract-level evidence does not isolate a user-display contribution.,a25
+"Chen et al. (2026) [113]
+8 able-bodied; 3 amputees",Tactile-enabled multistage grasping and force switching versus existing myoelectric control.,"Faster selected grasp-and-place tasks, higher force-adjustment success, and reduced muscle use were reported.",Defined phase-dependent assistance can reduce command effort. Selected laboratory tasks and three prosthesis users constrain generalization to daily use.,a27
+"Marliani et al. (2026) [117]
+6 non-disabled; 1 prosthesis user","Contact/release vibration; manipulation, gaze, and cognitive-load measures.",Some task scores improved; visual reliance did not consistently decrease.,Measure gaze directly. The prosthesis-user condition order was fixed and the cohort small.,a116
+"Chappell et al. (2025) [119]
+28 non-disabled; 10 upper-limb-difference cases",Discrete/continuous and open/closed-loop comparisons; haptic armband.,Position/force matching improved; dexterity group differences were not significant.,Isolated control and contextual dexterity are distinct outcomes. The ten cases did not complete all four controller conditions.,a119
+"Deus et al. (2026) [66]
+32 randomized; 31 analyzed",AR training versus no training with a body-powered bypass prosthesis.,"JHFT group-by-time interaction P = .435, despite an overall group difference.",The study did not establish greater training-related improvement. Practice exposure and non-amputee simulation constrain transfer.,a122

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390pt" height="326pt" viewBox="0 0 390 326"><rect width="100%" height="100%" fill="white"/>
+<text x="12" y="21" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#111111" text-anchor="start">Retrieval archive and evidence checking</text>
+<text x="12" y="38" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#555555" text-anchor="start">Completed public-database retrieval through 4 December 2026</text>
+<rect x="12" y="55" width="108" height="59" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="66" y="71" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">PubMed</text>
+<text x="66" y="89" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">5 search streams</text>
+<text x="66" y="103" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">1,706 unique PMIDs</text>
+<polyline points="66,114 66,126 195,126" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="141" y="55" width="108" height="59" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="195" y="71" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">Europe PMC</text>
+<text x="195" y="89" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">5 search streams</text>
+<text x="195" y="103" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">1,737 unique IDs</text>
+<polyline points="195,114 195,126 195,126" fill="none" stroke="#111111" stroke-width="1.5"/>
+<rect x="270" y="55" width="108" height="59" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="324" y="71" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">OpenAlex</text>
+<text x="324" y="89" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">Shared-control stream</text>
+<text x="324" y="103" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">72 exported records</text>
+<polyline points="324,114 324,126 195,126" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polyline points="195,126 195,142" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="195,142 192.39020679533263,136.59731738588394 197.60979320466737,136.59731738588394" fill="#111111"/>
+<rect x="49" y="142" width="292" height="43" rx="5" fill="#F5F5F5" stroke="#111111" stroke-width="0.8"/>
+<text x="195" y="159" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">1,886 records after cross-source deduplication</text>
+<text x="195" y="175" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">DOI, PMID/PMCID, and normalized title-year matching</text>
+<polyline points="195,185 195,203" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="195,203 192.39020679533263,197.59731738588394 197.60979320466737,197.59731738588394" fill="#111111"/>
+<rect x="49" y="203" width="292" height="38" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="195" y="218" font-family="Arial, Helvetica, sans-serif" font-size="9.8" font-weight="700" fill="#111111" text-anchor="middle">Archived queries, exports, and duplicate mapping</text>
+<text x="195" y="233" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">Retrieval record; full eligibility screening remains incomplete</text>
+<rect x="12" y="260" width="173" height="50" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="98.5" y="277" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">Cited library</text>
+<text x="98.5" y="294" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">144 sources = 63 original + 81 added</text>
+<rect x="213" y="260" width="165" height="50" rx="5" fill="#FFFFFF" stroke="#111111" stroke-width="0.8"/>
+<text x="295.5" y="277" font-family="Arial, Helvetica, sans-serif" font-size="9.6" font-weight="700" fill="#111111" text-anchor="middle">Targeted full-text claim checks</text>
+<text x="295.5" y="294" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="400" fill="#111111" text-anchor="middle">44 sources; scope recorded</text>
+<polyline points="185,285 213,285" fill="none" stroke="#111111" stroke-width="1.5"/>
+<polygon points="213,285 207.59731738588394,287.60979320466737 207.59731738588394,282.39020679533263" fill="#111111"/>
+</svg>

@@ -1,0 +1,17 @@
+Study and population,Design and intervention,Reported outcome,Interpretation and limitation,source_ids
+"Non-invasive home use [123]
+7 forearm amputees enrolled",Four-week case series; mechanotactile phantom-hand-map feedback.,Interview accounts of touch/completeness coexisted with nonuniform questionnaire and functional findings.,"Socket fit, prototype geometry, and training confound before/after attribution.",a12
+"Schofield et al. [124]
+2 touch-enabled; 1 control",Long-term take-home comparison; participant-specific use and sensorimotor measures.,Functional and embodiment changes were heterogeneous.,Tiny nonrandom comparison; individual exposure and device discomfort differed.,a13
+"Ramos-Murguialday et al. (2013) [105]
+32 chronic stroke; 16/16",Contingent versus random orthosis feedback; both groups received physiotherapy.,"The abstract reports a significant combined hand/modified-arm cFMA group-by-time interaction, with greater improvement in the contingent-feedback group.",Proof-of-concept protocol with combined hand and modified-arm impairment scores. A separate hand-specific activity outcome is needed to establish functional transfer.,a50
+"Ang et al. (2015) [110]
+26 allocated; 11/15",MI-BCI with shoulder-elbow robot versus robot therapy; four weeks.,Both groups improved; intergroup FMMA comparison P = .51.,Proximal-arm robot evidence. One control participant withdrew; primary abstract used here.,a52
+"Biasiucci et al. (2018) [106]
+27 chronic stroke; 14/13","BCI-FES versus sham; sequential, covariate-balanced allocation.","FMA-UE time-by-group P = .04; BCI-group gain 6.6 ± 5.6, retained at follow-up.","Controlled study, not randomized allocation. The gain is within group; the interaction tests the between-group change.",a51
+"Ji et al. (2025) [132]
+40 randomized; 39 clinical; 35 fNIRS",BCI-controlled versus non-BCI soft glove; 20 sessions over four weeks.,Change-score ARAT P = .032; FMA-UL P = .010. Terminal ARAT P = .091.,Retrospective registration and short follow-up. Change-score and terminal-score tests answer different questions.,a107
+"Tay et al. (2026) [27]
+61 randomized; 58 in mITT",Soft robotic exoskeleton versus supervised GRASP; assessor-blinded trial.,"Adjusted FMA-UE difference 2.27 points; 95% CI [-2.64, 7.18]; P = .357.",Superiority was not demonstrated. Early recruitment stop and two device-fit exclusions affect interpretation.,a106
+"ReHand-BCI (2025) [107]
+23 enrolled; 19 final analysis",Contingent versus sham orthosis feedback; 30 sessions over six weeks.,No significant intergroup FMA-UE or ARAT differences at reported assessments.,Small complete-case analysis; reported attrition counts do not fully reconcile. Within-group ARAT change is a separate result.,a117

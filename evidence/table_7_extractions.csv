@@ -1,0 +1,9 @@
+Level and question,Measures to report,Discriminating comparison,Representative evidence,source_ids
+"1. Intention input
+Can the user issue a stable command?",Held-out days/users; false activations; correction effort; calibration and setup time.,Fixed decoder across feedback conditions; report the target-session labels available.,"Offline/online comparisons and multiday resources [90, 91, 92, 96]",a38;a108;a110;a118
+"2. Machine regulation
+Does the device maintain the intended contact?",Contact/slip errors; sensor-to-correction and actuator delays; physical limits; recovery after missing data.,Same command with and without stabilization; include stale-sensor and intervention trials.,"Shared proportional and tactile-enabled control [72, 113, 118]",a25;a27;a120
+"3. Display and human
+Which information changes the user's decision?",State discrimination; missed cues; gaze; workload; comfort; learning and retention.,"Same controller and task with matched training, varying the displayed variable or modality.","EMG biofeedback, multivariable vibration, attention, and AR comparisons [45, 69, 117, 66]",a77;a16;a116;a122
+"4. Functional/clinical outcome
+What benefit is retained in the intended population?",Dexterity; daily wearing/use; activity or impairment change; follow-up; withdrawals and device-related events.,"Population-specific, dose-matched comparator and prespecified outcome; distinguish within- and between-group change.","Contextual control, home use, and glove trials [119, 123, 27, 132, 107]",a119;a12;a106;a107;a117
